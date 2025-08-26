@@ -199,7 +199,7 @@ h1 {
 .player-x,
 .player-o {
   position: absolute;
-  top: 280px;
+  top: 380px;
   z-index: 999;
   transform: translatey(0px);
   -webkit-animation: float 5s ease-in-out infinite;
