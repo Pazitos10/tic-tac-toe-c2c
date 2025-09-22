@@ -187,6 +187,10 @@ h1 {
   position: absolute;
 }
 
+.game-information {
+  position: relative;
+}
+
 .player-x {
   margin-left: 3rem;
 }
@@ -199,8 +203,7 @@ h1 {
 .player-x,
 .player-o {
   position: absolute;
-  top: 380px;
-  z-index: 999;
+  top: -152px;
   transform: translatey(0px);
   -webkit-animation: float 5s ease-in-out infinite;
   animation: float 5s ease-in-out infinite;
@@ -219,7 +222,6 @@ h1 {
 
 .player-x:after,
 .player-o:after {
-  z-index: 998;
   transform: translatey(0px);
   -webkit-animation: float2 5s ease-in-out infinite;
   animation: float2 5s ease-in-out infinite;
