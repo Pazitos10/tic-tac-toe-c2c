@@ -1,0 +1,56 @@
+25-10-07 16:08 Session started
+----------------------------------------
+16:14:31 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:14:43 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:53 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+16:15:07 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:15:26 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+16:15:33 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:15:57 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:16:34 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:16:45 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\README.md
+----------------------------------------
+16:16:55 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:18:40 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:18:49 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+16:19:17 071:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+16:19:35 075:008 > <div data-c2c="index.js|div#37"  className="title">
+          <div data-c2c="index.js|div#38"  className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+        </div>
+16:20:00 061:008 > <div data-c2c="index.js|div#37"  className="title">
+          <div data-c2c="index.js|div#38"  className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+        </div>
+16:20:20 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:21:05 172:009 > l
+16:21:05 172:010 > le
+16:21:05 172:011 > lef
+16:21:05 172:012 > left
+16:21:15 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:22:15 073:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
