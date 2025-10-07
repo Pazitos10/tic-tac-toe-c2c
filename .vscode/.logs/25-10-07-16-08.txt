@@ -73,3 +73,265 @@
 16:27:01 327:017 > yell
 16:27:01 327:018 > yello
 16:27:01 327:019 > yellow
+16:30:39 327:000 > background: yellow;
+16:30:41 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:30:57 078:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+16:31:03 078:018 > "
+16:31:06 078:046 > ""
+16:31:06 078:045 > """
+16:31:29 078:040 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+16:31:35 078:019 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+16:31:46 078:077 > R
+16:31:47 078:078 > Re
+16:31:47 078:079 > Reg
+16:31:47 078:080 > Regl
+16:31:47 078:081 > Regla
+16:31:47 078:082 > Reglas
+16:31:48 078:084 > Reglas d
+16:31:48 078:085 > Reglas de
+16:31:48 078:086 > Reglas del
+16:31:48 078:088 > Reglas del J
+16:31:49 078:089 > Reglas del Ju
+16:31:49 078:090 > Reglas del Jue
+16:31:49 078:091 > Reglas del Jueg
+16:31:49 078:092 > Reglas del Juego
+16:31:54 078:013 > Reglas del Juego c
+16:31:54 078:014 > Reglas del Juego cl
+16:31:54 078:015 > Reglas del Juego cla
+16:31:54 078:016 > Reglas del Juego clas
+16:31:54 078:017 > Reglas del Juego class
+16:31:56 078:018 > Reglas del Juego class=
+16:31:56 078:019 > ""
+16:31:57 078:020 > r
+16:31:57 078:021 > ru
+16:31:57 078:022 > rul
+16:31:57 078:023 > rule
+16:31:57 078:024 > rules
+16:32:00 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:32:03 336:000 > .
+16:32:03 336:001 > .r
+16:32:03 336:002 > .ru
+16:32:04 336:003 > .rul
+16:32:04 336:004 > .rule
+16:32:04 336:005 > .rules
+16:32:05 336:006 > {}
+
+16:32:07 337:002 > b
+16:32:07 337:003 > ba
+16:32:08 337:004 > bac
+16:32:08 337:002 > background-color: ;
+16:32:14 337:020 > l
+16:32:15 337:021 > li
+16:32:15 337:022 > lig
+16:32:16 337:020 > lightblue
+16:32:18 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:32:42 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:32:44 338:002 > f
+16:32:44 338:003 > fl
+16:32:45 338:004 > flo
+16:32:45 338:005 > floa
+16:32:45 338:006 > float
+16:32:46 338:007 > float:
+16:32:46 338:008 > float:r
+16:32:46 338:009 > float:ri
+16:32:46 338:010 > float:rig
+16:32:46 338:011 > float:righ
+16:32:47 338:012 > float:right
+16:32:47 338:013 > float:right,
+16:32:48 338:013 > float:right,;
+
+16:33:29 336:001 > w
+16:33:29 336:002 > wi
+16:33:29 336:003 > wik
+16:33:30 336:004 > wiki
+16:33:30 336:005 > wikip
+16:33:30 336:006 > wikipe
+16:33:30 336:007 > wikiped
+16:33:31 336:008 > wikipedi
+16:33:31 336:009 > wikipedia
+16:33:33 339:002 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+16:33:38 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+16:33:40 078:025 > w
+16:33:40 078:026 > wi
+16:33:40 078:027 > wik
+16:33:41 078:028 > wiki
+16:33:43 078:020 > wikiw
+16:33:43 078:021 > wikiwi
+16:33:43 078:022 > wikiwik
+16:33:43 078:023 > wikiwiki
+16:33:43 078:024 > wikiwikip
+16:33:43 078:025 > wikiwikipe
+16:33:44 078:026 > wikiwikiped
+16:33:44 078:027 > wikiwikipedi
+16:33:44 078:028 > wikiwikipedia
+16:34:25 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:34:35 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:34:38 079:000 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+16:34:48 080:010 > R
+16:34:48 080:011 > Re
+16:34:48 080:012 > Reg
+16:34:48 080:013 > Regl
+16:34:48 080:014 > Regla
+16:34:48 080:015 > Reglas
+16:34:49 080:017 > Reglas d
+16:34:49 080:018 > Reglas de
+16:34:49 080:019 > Reglas del
+16:34:49 080:021 > Reglas del j
+16:34:50 080:022 > Reglas del ju
+16:34:50 080:023 > Reglas del jue
+16:34:50 080:024 > Reglas del jueg
+16:34:50 080:025 > Reglas del juego
+
+16:34:55 079:026 > i
+16:34:56 079:027 > in
+16:34:56 079:028 > ind
+16:34:56 079:029 > inde
+16:34:56 079:030 > index
+16:35:01 079:041 > indexw
+16:35:01 079:042 > indexwi
+16:35:01 079:043 > indexwik
+16:35:01 079:044 > indexwiki
+16:35:07 079:059 > indexwikiw
+16:35:07 079:060 > indexwikiwi
+16:35:07 079:061 > indexwikiwik
+16:35:07 079:062 > indexwikiwiki
+16:35:07 079:063 > indexwikiwikip
+16:35:07 079:064 > indexwikiwikipe
+16:35:08 079:065 > indexwikiwikiped
+16:35:08 079:066 > indexwikiwikipedi
+16:35:08 079:067 > indexwikiwikipedia
+16:35:19 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:35:27 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:35:42 080:010 > <a class="wikipedia" href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">
+16:35:42 080:087 > </a>
+16:35:50 080:103 > </a>
+16:36:32 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:36:38 338:002 > m
+16:36:38 338:003 > ma
+16:36:38 338:004 > mar
+16:36:38 338:005 > marg
+16:36:38 338:006 > margi
+16:36:38 338:007 > margin
+16:36:39 338:008 > margin-
+16:36:40 338:009 > margin-r
+16:36:40 338:010 > margin-ri
+16:36:40 338:011 > margin-rig
+16:36:40 338:012 > margin-righ
+16:36:40 338:013 > margin-right
+16:36:43 338:015 > margin-right1
+16:36:43 338:016 > margin-right10
+16:36:43 338:017 > margin-right10p
+16:36:44 338:018 > margin-right10px
+16:38:24 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:39:05 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:39:10 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:40:05 337:009 > l
+16:40:05 337:010 > le
+16:40:05 337:011 > lef
+16:40:05 337:012 > left
+16:40:08 337:014 > left3
+16:40:08 337:015 > left30
+16:40:36 337:009 > left30r
+16:40:36 337:010 > left30ri
+16:40:36 337:011 > left30rig
+16:40:36 337:012 > left30righ
+16:40:37 337:013 > left30right
+16:40:39 337:015 > left30right-
+16:40:39 337:016 > left30right-1
+16:40:40 337:017 > left30right-1p
+16:40:40 337:018 > left30right-1px
+16:40:47 337:017 > left30right-1pxp
+16:40:47 337:018 > left30right-1pxpx
+16:41:35 337:020 > position: relative;
+16:41:52 337:015 > 2
+16:41:52 337:016 > 20
+
+16:41:57 338:002 > f
+16:41:57 338:003 > fl
+16:41:57 338:004 > flo
+16:41:57 338:005 > floa
+16:41:57 338:006 > float
+16:41:58 338:007 > float:
+16:41:58 338:008 > float:r
+16:41:58 338:009 > float:ri
+16:41:59 338:008 > right
+16:41:59 338:013 > ;
+16:43:51 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:44:03 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:44:09 019:006 > <button data-c2c="index.js|buttonwiki"  className="wikipedia">
+                <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">Reglas del juego</a>
+              </button>
+
+16:44:13 019:024 > G
+16:44:13 019:025 > Ga
+16:44:14 019:026 > Gam
+16:44:14 019:027 > Game
+16:44:14 019:028 > GameI
+16:44:14 019:029 > GameIn
+16:44:14 019:030 > GameIno
+16:44:15 019:030 > GameInof
+16:44:15 019:031 > GameInofo
+16:44:24 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:44:37 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:44:53 336:011 > margin-right:20px;
+  float:right;
+  position: relative;
+
+16:44:55 337:015 > 1
+16:44:56 337:016 > 10
+
+16:45:03 338:002 > m
+16:45:03 338:003 > ma
+16:45:03 338:004 > mar
+16:45:03 338:005 > mart
+16:45:03 338:006 > marti
+16:45:04 338:005 > martig
+16:45:04 338:006 > martigi
+16:45:04 338:007 > martigin
+16:45:05 338:008 > martigin_
+16:45:06 338:008 > martigin_-
+16:45:06 338:009 > martigin_-t
+16:45:06 338:010 > martigin_-to
+16:45:06 338:011 > martigin_-top
+16:45:07 338:012 > martigin_-top:
+16:45:08 338:014 > martigin_-top:  1
+16:45:08 338:015 > martigin_-top:  10
+16:45:09 338:016 > martigin_-top:  100
+16:45:09 338:017 > martigin_-top:  100p
+16:45:09 338:018 > martigin_-top:  100px
+16:45:10 338:019 > martigin_-top:  100px;
