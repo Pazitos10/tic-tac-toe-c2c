@@ -25,3 +25,149 @@
 17:27:54 327:017 > yell
 17:27:54 327:018 > yello
 17:27:54 327:019 > yellow
+17:29:31 327:000 > background: yellow;
+17:29:44 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:29:55 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:30:02 078:010 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+17:30:27 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:30:32 019:008 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+17:30:38 021:008 > E
+17:30:39 021:009 > Ee
+17:30:39 021:010 > Eeg
+17:30:40 021:008 > EegR
+17:30:40 021:009 > EegRe
+17:30:40 021:010 > EegReg
+17:30:41 021:011 > EegRegl
+17:30:41 021:012 > EegRegla
+17:30:41 021:013 > EegReglas
+17:30:41 021:015 > EegReglas d
+17:30:41 021:016 > EegReglas de
+17:30:41 021:017 > EegReglas del
+17:30:42 021:019 > EegReglas del j
+17:30:42 021:020 > EegReglas del ju
+17:30:42 021:021 > EegReglas del jue
+17:30:42 021:022 > EegReglas del jueg
+17:30:43 021:023 > EegReglas del juego
+
+17:30:45 020:024 > G
+17:30:45 020:025 > Ga
+17:30:45 020:026 > Gam
+17:30:46 020:027 > Game
+17:30:46 020:028 > GameI
+17:30:46 020:029 > GameIn
+17:30:46 020:030 > GameInf
+17:30:46 020:031 > GameInfo
+17:30:58 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:31:09 047:003 > jumpTo(step) {
+    console.log(step)
+    this.setState({
+      stepNumber: step,
+      xIsNext: step % 2 === 0,
+    })
+  }
+
+17:31:12 049:002 > g
+17:31:12 049:003 > go
+17:31:12 049:004 > goW
+17:31:13 049:005 > goWi
+17:31:13 049:006 > goWik
+17:31:13 049:007 > goWiki
+17:31:13 049:008 > goWikip
+17:31:13 049:009 > goWikipe
+17:31:13 049:010 > goWikiped
+17:31:14 049:011 > goWikipedi
+17:31:14 049:012 > goWikipedia
+
+17:31:52 050:004 > w
+17:31:53 050:005 > wi
+17:31:53 050:006 > win
+17:31:53 050:007 > wind
+17:31:53 050:008 > windo
+17:31:54 050:009 > window
+17:31:54 050:004 > window
+17:31:54 050:010 > .
+17:31:54 050:011 > .o
+17:31:54 050:012 > .op
+17:31:55 050:013 > .ope
+17:31:55 050:014 > .open
+17:31:55 050:010 > .open
+17:31:55 050:015 > ()
+17:31:56 050:016 > ""
+17:31:58 050:017 > w
+17:31:58 050:018 > wi
+17:31:58 050:019 > wik
+17:31:58 050:020 > wiki
+17:31:59 050:021 > wikip
+17:31:59 050:022 > wikipe
+17:31:59 050:023 > wikiped
+17:31:59 050:024 > wikipedi
+17:32:00 050:025 > wikipedia
+17:32:00 050:026 > wikipedia.
+17:32:00 050:027 > wikipedia.c
+17:32:00 050:028 > wikipedia.co
+17:32:01 050:029 > wikipedia.com
+17:32:01 050:030 > wikipedia.com/
+17:32:02 050:031 > wikipedia.com/T
+17:32:02 050:032 > wikipedia.com/Tr
+17:32:02 050:033 > wikipedia.com/Tre
+17:32:03 050:034 > wikipedia.com/Tres
+17:32:03 050:035 > wikipedia.com/Tres_
+17:32:04 050:036 > wikipedia.com/Tres_e
+17:32:04 050:037 > wikipedia.com/Tres_en
+17:32:04 050:038 > wikipedia.com/Tres_enR
+17:32:05 050:038 > wikipedia.com/Tres_enR_
+17:32:06 050:039 > wikipedia.com/Tres_enR_R
+17:32:06 050:040 > wikipedia.com/Tres_enR_Ra
+17:32:06 050:041 > wikipedia.com/Tres_enR_Ray
+17:32:07 050:042 > wikipedia.com/Tres_enR_Raya
+17:32:08 050:043 > wikipedia.com/Tres_enR_Raya!
+17:32:11 050:044 > wikipedia.com/Tres_enR_Raya!,
+17:32:12 050:046 > ""
+17:32:12 050:047 > _
+17:32:13 050:048 > _b
+17:32:13 050:049 > _bl
+17:32:13 050:050 > _bla
+17:32:13 050:051 > _blan
+17:32:13 050:052 > _blank
+17:32:16 050:055 > _blank;
+17:32:19 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:32:22 020:083 > goWikipedia
+17:32:32 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:32:40 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:32:44 002:000 > goWikipedia() {
+    window.open("wikipedia.com/Tres_en_Raya", "_blank");
+  }
+17:32:48 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:32:53 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:32:59 006:002 > goWikipedia() {
+    window.open("wikipedia.com/Tres_en_Raya", "_blank");
+  }
+17:33:12 020:000 > goWikipedia() {
+    window.open("wikipedia.com/Tres_en_Raya", "_blank");
+  }
+17:33:22 021:083 > window.open("wikipedia.com/Tres_en_Raya", "_blank")
+
+17:33:47 021:096 > h
+17:33:47 021:097 > ht
+17:33:47 021:098 > htt
+17:33:47 021:099 > http
+17:33:47 021:100 > http:
+17:33:48 021:101 > http:/
+17:33:48 021:102 > http://
+17:34:07 021:012 > <button data-c2c="GameInfo.js|button#26"  className="restart" onClick={() => window.open("http://wikipedia.com/Tres_en_Raya", "_blank")}>
+        Reglas del juego
+      </button>

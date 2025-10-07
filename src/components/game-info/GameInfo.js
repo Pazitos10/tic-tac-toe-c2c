@@ -1,6 +1,8 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
 import Player2 from '../../assets/images/astronauta-2.webp'
 
+
+  
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
     <section data-c2c="GameInfo.js|section#27"  className="game-information">
@@ -16,7 +18,11 @@ const GameInfo = ({ status, winner, xIsNext }) => {
       <div data-c2c="GameInfo.js|div#32"  className='friends'>
         <img src={Player1}/>
         <img src={Player2}/>
+        
       </div>
+      <button data-c2c="GameInfo.js|button#26"  className="restart" onClick={() => window.open("http://wikipedia.com/Tres_en_Raya", "_blank")}>
+        Reglas del juego
+      </button>
     </section>
   )
 }
