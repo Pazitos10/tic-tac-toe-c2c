@@ -335,3 +335,33 @@
 16:45:09 338:017 > martigin_-top:  100p
 16:45:09 338:018 > martigin_-top:  100px
 16:45:10 338:019 > martigin_-top:  100px;
+16:48:32 336:000 > .wikipedia{
+  margin-right:100px;
+  margin-top: 100px;
+  float:right;
+  position: relative;
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+16:48:50 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:48:57 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+16:49:10 001:053 > -
+16:49:10 001:054 > -n
+16:49:11 001:055 > -na
+16:49:11 001:056 > -nar
+16:49:11 001:057 > -nara
+16:49:11 001:058 > -naran
+16:49:12 001:059 > -naranj
+16:49:12 001:060 > -naranje
+16:49:12 001:060 > -naranjea
