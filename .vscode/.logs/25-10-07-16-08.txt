@@ -54,3 +54,22 @@
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
+16:26:11 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+16:26:14 Document switched to: c:\Users\alumno\Downloads\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:27:00 327:014 > y
+16:27:00 327:015 > ye
+16:27:01 327:016 > yel
+16:27:01 327:017 > yell
+16:27:01 327:018 > yello
+16:27:01 327:019 > yellow
