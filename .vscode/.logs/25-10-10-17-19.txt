@@ -176,3 +176,7 @@
 18:25:40 129:031 > purple
 18:27:08 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
 ----------------------------------------
+19:52:38 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:52:47 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/.vscode/.logs/25-10-10-17-19.txt
+----------------------------------------
