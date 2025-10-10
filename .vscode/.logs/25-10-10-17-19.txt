@@ -62,3 +62,95 @@
 17:55:23 333:007 > 2356
 17:55:30 333:007 > 23568
 17:56:06 327:014 > rgb(224, 255, 49)
+17:58:57 327:000 > background: rgb(224, 255, 49);
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 80px;
+18:01:59 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:02:15 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+18:03:13 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:03:40 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:03:52 019:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+18:04:04 020:010 > g
+18:04:04 020:011 > gl
+18:04:05 020:012 > gla
+18:04:05 020:013 > glas
+18:04:05 020:015 > glas d
+18:04:05 020:016 > glas de
+18:04:06 020:017 > glas del
+18:04:06 020:019 > glas del j
+18:04:06 020:020 > glas del ju
+18:04:07 020:021 > glas del jue
+18:04:07 020:022 > glas del jueg
+18:04:07 020:023 > glas del juego
+
+18:04:18 019:057 > u
+18:04:18 019:058 > ul
+18:04:19 019:059 > ule
+18:04:19 019:060 > ules
+18:04:35 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+18:04:39 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:05:00 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:05:59 019:061 > ules2
+18:06:01 019:061 > ules2"
+18:07:12 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+18:07:31 127:000 > .
+18:07:31 127:001 > .r
+18:07:32 127:002 > .ru
+18:07:32 127:003 > .rue
+18:07:33 127:003 > .ruel
+18:07:33 127:004 > .ruele
+18:07:33 127:005 > .rueles
+18:07:35 127:006 > {}
+18:07:51 128:002 > background-color: var(--dark-purple);
+18:08:14 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:08:20 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:09:07 128:024 > --dark-blue
+18:11:54 129:002 > border: 1px solid var(--dark-purple);
+
+18:12:00 129:031 > b
+18:12:00 129:032 > bl
+18:12:00 129:033 > blu
+18:12:00 129:034 > blue
+18:12:22 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:12:44 018:008 > <button data-c2c="Board.js|button#26"  className="rules">
+        Reglas del juego
+      </button>
+18:13:17 019:006 > <button data-c2c="Board.js|button#26"  className="rules">
+          Reglas del juego
+        </button>
+18:16:00 015:006 > <div className="friends-container">
+18:16:00 015:041 > </div>
+18:16:10 016:000 > <div data-c2c="GameInfo.js|div#32"  className='friends'>
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+      <button data-c2c="Board.js|button#26"  className="rules">
+        Reglas del juego
+      </button>
+18:16:43 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:17:06 180:000 > .friends-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centra horizontalmente */
+  gap: 10px; /* espacio entre imágenes y botón */
+}

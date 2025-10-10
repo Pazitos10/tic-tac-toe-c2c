@@ -13,10 +13,16 @@ const GameInfo = ({ status, winner, xIsNext }) => {
       ) : (
         <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
       )}
-      <div data-c2c="GameInfo.js|div#32"  className='friends'>
-        <img src={Player1}/>
-        <img src={Player2}/>
+      <div className="friends-container">
+        <div data-c2c="GameInfo.js|div#32"  className='friends'>
+          <img src={Player1}/>
+          <img src={Player2}/>
+        </div>
+        <button data-c2c="Board.js|button#26"  className="rules">
+          Reglas del juego
+        </button>
       </div>
+
     </section>
   )
 }
