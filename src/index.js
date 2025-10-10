@@ -59,20 +59,20 @@ class Game extends React.Component {
     }
     return (
       <React.Fragment data-c2c="index.js|React.Fragment#41" >
-        <div data-c2c="index.js|div#37"  className="title">
-          <div data-c2c="index.js|div#38"  className="shadow"></div>
-          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
-        </div>
         <section data-c2c="index.js|section#40"  className="game">
-          <GameInfo
-            status={status}
-            winner={winner}
-            xIsNext={this.state.xIsNext}
-          />
           <Board
             squares={current.squares}
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
+          />
+          <div data-c2c="index.js|div#37"  className="title">
+            <div data-c2c="index.js|div#38"  className="shadow"></div>
+            <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+          </div>
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
           />
         </section>
       </React.Fragment>
