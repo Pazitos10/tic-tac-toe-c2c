@@ -126,8 +126,8 @@ h1 {
   transition: all ease-in-out 0.3s;
 }
 .rules{
-  background-color: var(--dark-blue);
-  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-purple);
+  border: 1px solid var(--dark-purple);
 }
 
 .status {

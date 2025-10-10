@@ -154,3 +154,25 @@
   align-items: center; /* centra horizontalmente */
   gap: 10px; /* espacio entre imágenes y botón */
 }
+18:22:40 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:23:42 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+18:24:05 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:24:41 001:041 > l
+18:24:42 001:042 > lu
+18:24:42 001:043 > luc
+18:24:42 001:044 > luch
+18:24:42 001:045 > lucha
+18:24:42 001:046 > luchad
+18:24:42 001:047 > luchado
+18:24:43 001:048 > luchador
+18:24:48 001:041 > luchador.png
+18:25:19 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:25:39 128:031 > purple
+18:25:40 129:031 > purple
+18:27:08 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
