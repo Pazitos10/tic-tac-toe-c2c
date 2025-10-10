@@ -351,3 +351,32 @@ h1 {
 .rules {
   text-decoration: none;
 }
+
+.rules-link {
+  /* 1. POSICIONAMIENTO (CLAVE para moverlo debajo de los astronautas) */
+  position: absolute; 
+  bottom: 0px;       /* Ajusta la distancia desde el fondo del contenedor */
+  left: 0;
+  right: 0;
+  margin: 0 auto;     /* Centra el elemento horizontalmente */
+  width: 150px;       /* Define el ancho (ajusta para que el texto encaje) */
+
+  /* 2. APARIENCIA VISUAL (Botón Azul Oscuro) */
+  background-color: #3f689f; /* Un color azul oscuro similar al de la imagen */
+  color: white;              /* Color de texto blanco */
+  padding: 8px 15px;         /* Espacio interno */
+  border-radius: 5px;        /* Bordes ligeramente redondeados */
+  
+  /* 3. ESTILOS DE TEXTO */
+  text-decoration: none;     /* Elimina el subrayado predeterminado del enlace */
+  text-align: center;        /* Centra el texto dentro del botón */
+  font-size: 0.9rem;         /* Tamaño de fuente */
+  cursor: pointer;           /* Indica que es clickable */
+}
+
+.rules-link:hover {
+  background-color: #5185c7; /* Un tono más claro al pasar el mouse */
+}
+
+
+

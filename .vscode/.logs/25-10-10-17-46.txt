@@ -61,3 +61,296 @@
 18:08:49 333:007 > 20105
 18:09:15 333:007 > 201051
 18:09:15 333:008 > 2010510
+18:12:20 327:000 > background: #FFFF00;
+18:14:49 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:23:19 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:23:30 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+18:23:50 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:25:04 077:010 > <a 
+  className="reset-button" 
+  href="https://mi-juego-tic-tac-toe.com/home" // <--- Aquí va tu URL de destino
+  // Si es un enlace externo, añade target="_blank"
+  target="_blank" 
+  rel="noopener noreferrer" 
+>
+  Ir al Inicio
+</a>
+18:27:07 077:022 > "link-start"
+18:28:46 076:000 > <a
+            className= "link-start"
+            href="https://mi-juego-tic-tac-toe.com/home" // <--- Aquí va tu URL de destino
+            // Si es un enlace externo, añade target="_blank"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Ir al Inicio
+          </a>
+
+18:29:00 083:012 > R
+18:29:01 083:013 > Re
+18:29:01 083:014 > Reg
+18:29:01 083:015 > Regl
+18:29:01 083:016 > Regla
+18:29:01 083:017 > Reglas
+18:29:01 083:019 > Reglas d
+18:29:01 083:020 > Reglas de
+18:29:02 083:021 > Reglas del
+18:29:02 083:023 > Reglas del J
+18:29:02 083:024 > Reglas del Ju
+18:29:02 083:025 > Reglas del Jue
+18:29:03 083:026 > Reglas del Jueg
+18:29:03 083:027 > Reglas del Juego
+18:43:37 071:000 > <div className="game-info">
+      <GameInfo
+        status={status}
+        winner={winner}
+        xIsNext={this.state.xIsNext}
+      />
+
+      {/* 🔹 Botón Reglas del Juego debajo de los astronautas */}
+      <a
+        className="rules-button"
+        href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Reglas del juego
+      </a>
+    </div>
+18:44:17 071:000 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+          <a
+            className= "link-start"
+            href="https://mi-juego-tic-tac-toe.com/home" // <--- Aquí va tu URL de destino
+            // Si es un enlace externo, añade target="_blank"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Reglas del Juego
+          </a>
+18:45:23 076:000 > <a
+      className="rules-button"
+      href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Reglas del juego
+    </a>
+18:45:52 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:45:56 354:000 > .rules-button {
+  display: block;
+  margin: 20px auto 0; /* centrado y separado del contenido anterior */
+  background-color: #6dbdf3;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.rules-button:hover {
+  background-color: #4aa1e0;
+}
+18:47:39 354:000 > .game {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 60px;
+}
+
+/* Esto posiciona el botón debajo del GameInfo (astronautas) */
+.rules-button {
+  align-self: flex-end;      /* lo empuja al lado derecho (junto a los astronautas) */
+  margin-right: 90px;        /* ajustá este valor según necesites */
+  margin-top: 20px;
+  background-color: #6dbdf3;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.rules-button:hover {
+  background-color: #4aa1e0;
+}
+18:47:59 354:000 > .rules-button {
+  display: block;
+  margin: 20px auto 0; /* centrado y separado del contenido anterior */
+  background-color: #6dbdf3;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.rules-button:hover {
+  background-color: #4aa1e0;
+}
+18:48:32 354:000 > .rules-button {
+  position: absolute;
+  right: 20%;        /* mueve el botón hacia la zona de los astronautas */
+  bottom: 15%;       /* ajustá este valor según la altura que quieras */
+  background-color: #6dbdf3;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.rules-button:hover {
+  background-color: #4aa1e0;
+}
+18:49:19 354:000 > .rules {
+  position: absolute;
+  right: 5%;
+  bottom: 8%;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+}
+18:49:55 354:000 > .rules {
+  position: absolute;
+  bottom: 5%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.8rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+}
+18:51:09 354:000 > .rules {
+  grid-column: 1 / -1; /* ocupa el ancho total del grid */
+  justify-self: center; /* centra horizontalmente */
+  margin-top: 2rem;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.8rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+}
+18:51:52 354:000 > .rules {
+  position: relative;
+  display: inline-block;
+  margin-top: 2rem;
+  left: 50%;
+  transform: translateX(50%); /* mueve el botón hacia el centro derecho del grid */
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.8rem 2.5rem;
+  border: none;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  font-size: 1rem;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+}
+18:52:48 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:53:07 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:54:02 020:006 > <a
+        className="rules-link" 
+        href="URL_DE_REGLAS" // Coloca tu URL real
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Reglas del Juego
+      </a>
+18:54:40 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:54:54 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:55:43 354:000 > .rules-link {
+  /* 1. POSICIONAMIENTO (CLAVE para moverlo debajo de los astronautas) */
+  position: absolute; 
+  bottom: 20px;       /* Ajusta la distancia desde el fondo del contenedor */
+  left: 0;
+  right: 0;
+  margin: 0 auto;     /* Centra el elemento horizontalmente */
+  width: 150px;       /* Define el ancho (ajusta para que el texto encaje) */
+
+  /* 2. APARIENCIA VISUAL (Botón Azul Oscuro) */
+  background-color: #3f689f; /* Un color azul oscuro similar al de la imagen */
+  color: white;              /* Color de texto blanco */
+  padding: 8px 15px;         /* Espacio interno */
+  border-radius: 5px;        /* Bordes ligeramente redondeados */
+  
+  /* 3. ESTILOS DE TEXTO */
+  text-decoration: none;     /* Elimina el subrayado predeterminado del enlace */
+  text-align: center;        /* Centra el texto dentro del botón */
+  font-size: 0.9rem;         /* Tamaño de fuente */
+  cursor: pointer;           /* Indica que es clickable */
+}
+
+.rules-link:hover {
+  background-color: #5185c7; /* Un tono más claro al pasar el mouse */
+}
+
+18:56:53 357:010 > 5
+18:56:53 357:011 > 50
+18:57:01 357:010 > 501
+18:57:02 357:011 > 5010
+18:57:11 357:010 > 50100
+18:58:25 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+18:58:30 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+18:58:35 022:014 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
