@@ -1,0 +1,11 @@
+25-10-10 16:28 Session started
+----------------------------------------
+16:29:23 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:29:46 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:30:14 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
