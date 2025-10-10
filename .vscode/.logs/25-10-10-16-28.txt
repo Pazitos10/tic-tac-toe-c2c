@@ -9,3 +9,41 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+16:34:08 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+16:34:42 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\.vscode\.logs\25-10-10-16-28.txt
+----------------------------------------
+16:34:55 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\.vscode\settings.json
+----------------------------------------
+16:34:58 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\.vscode\.logs\25-10-10-16-13.txt
+----------------------------------------
+16:35:00 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\.vscode\.logs\25-10-10-16-28.txt
+----------------------------------------
+16:39:22 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:39:37 Document switched to: c:\Users\leomo\code\tic-tac-toe-c2c\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:41:05 327:014 > y
+16:41:05 327:015 > yw
+16:41:05 327:016 > ywl
+16:41:05 327:017 > ywll
+16:41:07 327:015 > ywllw
+16:41:07 327:014 > yellow
+
+16:41:37 333:008 > 2
+16:41:42 333:008 > 25
+16:41:50 333:007 > 253
+16:41:51 333:008 > 2530
+16:41:58 333:007 > 25305
+16:41:59 333:008 > 253050
+16:42:13 333:007 > 2530501
