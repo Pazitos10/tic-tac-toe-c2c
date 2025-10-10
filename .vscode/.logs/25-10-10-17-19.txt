@@ -1,0 +1,11 @@
+25-10-10 17:19 Session started
+----------------------------------------
+17:34:40 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:36:13 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:36:53 072:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
