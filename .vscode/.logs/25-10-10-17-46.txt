@@ -29,3 +29,35 @@
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
+17:58:36 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+17:58:48 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+18:04:49 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+18:06:06 327:014 > FFFFE0
+
+18:06:11 327:014 > #
+18:07:05 327:015 > FFFF00
+
+18:08:09 333:007 > 2
+18:08:09 333:008 > 20
+18:08:19 333:007 > 201
+18:08:19 333:008 > 2010
+18:08:49 333:007 > 20105
+18:09:15 333:007 > 201051
+18:09:15 333:008 > 2010510
