@@ -180,3 +180,16 @@
 ----------------------------------------
 19:52:47 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/.vscode/.logs/25-10-10-17-19.txt
 ----------------------------------------
+20:03:10 000:000 > "
+20:03:11 000:001 > "R
+20:03:12 000:002 > "R5
+20:03:13 000:003 > "R5"
+20:03:23 178:000 > 19:52:38 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:52:47 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/.vscode/.logs/25-10-10-17-19.txt
+----------------------------------------
+20:03:42 000:000 > "
+20:03:43 000:001 > "R
+20:03:46 000:002 > "R6
+20:03:46 000:003 > "R6!
+20:03:48 000:003 > "R6!"
