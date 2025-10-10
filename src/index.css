@@ -90,7 +90,7 @@ h1 {
   color: var(--dark-purple);
   font-size: 6vw;
   letter-spacing: 1px;
-  padding: 1rem 1rem 6rem 1rem;
+  padding: 1rem 1rem 1rem 1rem;
 }
 .game-board {
   position: relative;
@@ -320,18 +320,18 @@ h1 {
 .title h1 {
   z-index: 1;
   position: relative;
-  top: -50px;
+  top: -100px;
   padding-bottom: 20px;
 }
 
 .title .shadow{
-  background: orange;
+  background: rgb(255, 153, 0) ;
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
   width: 100%;
   z-index: 0;
   position: relative;
-  top: 73px;
+  top: 20px;
 }
 
 .game-info {
