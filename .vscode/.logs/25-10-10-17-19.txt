@@ -9,3 +9,56 @@
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
+17:42:09 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+17:43:12 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+17:48:48 062:010 > <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+17:49:05 063:010 > <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+17:49:53 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+17:50:36 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+17:50:56 062:039 > 9
+17:51:11 062:039 > 98
+17:52:15 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:52:44 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:53:27 066:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+17:53:36 072:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+17:53:47 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:53:57 Document switched to: /home/mauro/Descargas/Repositorios/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+17:54:21 327:014 > rgb(217, 255, 0)
+
+17:54:48 333:007 > 2
+17:55:01 333:007 > 23
+17:55:10 333:007 > 235
+17:55:23 333:007 > 2356
+17:55:30 333:007 > 23568
+17:56:06 327:014 > rgb(224, 255, 49)
