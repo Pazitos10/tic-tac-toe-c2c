@@ -320,7 +320,7 @@ h1 {
 .title h1 {
   z-index: 1;
   position: relative;
-  top: -150px;
+  top: -50px;
   padding-bottom: 20px;
 }
 
@@ -331,7 +331,7 @@ h1 {
   width: 100%;
   z-index: 0;
   position: relative;
-  top: 10px;
+  top: 73px;
 }
 
 .game-info {
