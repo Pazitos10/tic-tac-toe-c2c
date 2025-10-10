@@ -1,0 +1,31 @@
+25-10-10 17:46 Session started
+----------------------------------------
+17:49:00 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:49:04 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+17:49:05 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:49:58 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:50:12 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:50:39 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+17:51:21 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:52:14 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:52:27 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+17:52:51 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:53:27 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+17:53:42 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+17:54:01 071:000 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
