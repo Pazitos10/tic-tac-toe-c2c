@@ -17,6 +17,11 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas" target="_blank" rel="noreferrer">
+        <button  className="rules go-to-rules">
+          Reglas del juego
+        </button>
+      </a>
     </section>
   )
 }

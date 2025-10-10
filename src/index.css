@@ -189,8 +189,16 @@ h1 {
 
 .game-information {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+
 }
 
+.go-to-rules {
+  background-color: var(--dark-blue);
+}
 .player-x {
   margin-left: 3rem;
 }
