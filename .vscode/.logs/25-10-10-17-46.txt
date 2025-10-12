@@ -354,3 +354,38 @@
 18:58:30 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
 ----------------------------------------
 18:58:35 022:014 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+19:00:59 005:000 > <section data-c2c="GameInfo.js|section#27" className="game-information">
+      {xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#28" className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#29" className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 data-c2c="GameInfo.js|h3#30" className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 data-c2c="GameInfo.js|h3#31" className="player-o">Wohoo! I made it!</h3>
+      )}
+      <div data-c2c="GameInfo.js|div#32" className='friends'>
+        <img src={Player1} />
+        <img src={Player2} />
+      </div>
+
+      <a
+        className="rules-link"
+        href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" // Coloca tu URL real
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Reglas del Juego
+      </a>
+19:05:44 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+19:06:22 Document switched to: /home/sklautaro/.cache/typescript/5.9/node_modules/@types/react/index.d.ts
+----------------------------------------
+19:06:38 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:06:53 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/public/manifest.json
+----------------------------------------
+19:07:12 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:07:18 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------

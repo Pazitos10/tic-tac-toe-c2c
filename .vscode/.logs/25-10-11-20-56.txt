@@ -1,0 +1,25 @@
+25-10-11 20:56 Session started
+----------------------------------------
+20:56:37 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+20:58:10 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:59:04 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:59:19 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+21:03:34 Document switched to: /home/sklautaro/Documentos/taller_herramientas_front/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+21:04:22 001:041 > l
+21:04:22 001:042 > lu
+21:04:22 001:043 > luc
+21:04:22 001:044 > luch
+21:04:23 001:045 > lucha
+21:04:23 001:046 > luchad
+21:04:23 001:047 > luchado
+21:04:23 001:048 > luchador
+21:04:24 001:049 > luchador.
+21:04:24 001:050 > luchador.p
+21:04:25 001:051 > luchador.pn
+21:04:25 001:052 > luchador.png
