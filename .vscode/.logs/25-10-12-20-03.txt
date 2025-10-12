@@ -58,3 +58,18 @@
 20:23:40 327:014 > rgb(255, 238, 0)
 20:23:42 327:014 > rgb(255, 238, 0)
 20:24:03 327:014 > rgb(0, 0, 0)
+20:27:39 327:000 > background: rgb(0, 0, 0);
+20:28:15 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+20:28:21 026:000 > /
+20:28:21 026:001 > //
+20:28:22 026:002 > https://docs.google.com/forms/d/e/1FAIpQLScixRT5EYTUj-54LqT1HtvUAPOVLPoyvJnjic_oyn3QAAO9dw/formResponse?pli=1
+20:28:37 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+20:28:46 327:014 > rgb(0, 0, 0)
+20:28:47 327:014 > rgb(230, 255, 10)
+20:28:51 327:014 > rgb(239, 255, 10)
+20:28:53 327:014 > rgb(238, 255, 0)
+20:30:28 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------

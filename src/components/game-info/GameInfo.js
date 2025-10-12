@@ -22,3 +22,6 @@ const GameInfo = ({ status, winner, xIsNext }) => {
 }
 
 export default GameInfo
+
+
+//https://docs.google.com/forms/d/e/1FAIpQLScixRT5EYTUj-54LqT1HtvUAPOVLPoyvJnjic_oyn3QAAO9dw/formResponse?pli=1
