@@ -39,3 +39,22 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+20:22:39 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:22:39 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+20:22:43 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+20:23:07 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+20:23:40 327:014 > rgb(255, 238, 0)
+20:23:42 327:014 > rgb(255, 238, 0)
+20:24:03 327:014 > rgb(0, 0, 0)
