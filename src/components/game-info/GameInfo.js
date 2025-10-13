@@ -17,7 +17,10 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
     </section>
+    
+    
   )
 }
 

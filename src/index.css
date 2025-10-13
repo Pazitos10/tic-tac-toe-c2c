@@ -142,8 +142,8 @@ h1 {
   margin-top: -1px;
   padding: 0;
   text-align: center;
-  width: 8rem;
   color: var(--dark-purple);
+  width: 8rem;
   font-family: var(--game-font);
 }
 
@@ -325,7 +325,7 @@ h1 {
 }
 
 .title .shadow{
-  background: rgb(238, 255, 0);
+  background: lab(95.87% -28.49 92.98);
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
   width: 100%;
@@ -350,4 +350,32 @@ h1 {
 
 .rules {
   text-decoration: none;
+}
+
+.button-rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid lab(57.11% -2.21 -49.88);
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+  position: relative;
+  top: 30px;
+  margin-left: 190px;
+  
+}
+.status {
+  margin-bottom: 10px;
+}
+
+@media (hover: hover) {
+  .button-rules:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-purple);
+    border-color: var(--dark-blue);
+  }
 }

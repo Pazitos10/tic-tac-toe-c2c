@@ -73,3 +73,377 @@
 20:28:53 327:014 > rgb(238, 255, 0)
 20:30:28 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
 ----------------------------------------
+20:30:41 024:000 > //https://docs.google.com/forms/d/e/1FAIpQLScixRT5EYTUj-54LqT1HtvUAPOVLPoyvJnjic_oyn3QAAO9dw/formResponse?pli=1
+22:27:36 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:27:43 327:014 > #eeff00
+22:27:44 327:014 > hsl(64, 100%, 50%)
+22:27:45 327:014 > hwb(64 0% 0%)
+22:27:45 327:014 > lab(95.87% -28.49 92.98)
+22:28:53 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:29:14 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:17 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:22 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+22:29:27 018:011 > >
+22:29:31 020:004 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:37 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:40 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:45 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:29:57 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:30:13 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+22:30:27 019:006 > <a href=”http://una_url_valida_aqui”>
+
+22:30:38 019:075 > a
+22:30:39 019:075 > </a>
+
+22:30:51 020:004 > <
+
+22:31:07 019:014 > @
+22:31:08 019:014 > @;
+22:31:08 019:014 > @;'
+22:31:11 019:041 > @;''
+22:31:27 019:051 > @;'' c
+22:31:27 019:052 > @;'' cl
+22:31:27 019:053 > @;'' cla
+22:31:27 019:054 > @;'' clas
+22:31:28 019:051 > className=''
+22:31:30 019:062 > b
+22:31:30 019:063 > bo
+22:31:30 019:064 > bor
+22:31:30 019:065 > boro
+22:31:31 019:064 > borot
+22:31:31 019:065 > boroto
+22:31:31 019:066 > boroton
+22:31:36 019:067 > boroton-
+22:31:36 019:068 > boroton-r
+22:31:36 019:069 > boroton-re
+22:31:36 019:070 > boroton-reg
+22:31:36 019:071 > boroton-rego
+22:31:36 019:072 > boroton-regol
+22:31:36 019:073 > boroton-regola
+22:31:36 019:074 > boroton-regolas
+22:31:38 019:071 > boroton-regolasl
+22:31:38 019:072 > boroton-regolasla
+22:31:38 019:073 > boroton-regolaslas
+22:34:00 019:076 > boroton-regolaslasR
+22:34:00 019:077 > boroton-regolaslasRe
+22:34:00 019:078 > boroton-regolaslasReg
+22:34:00 019:079 > boroton-regolaslasRegl
+22:34:01 019:080 > boroton-regolaslasRegla
+22:34:01 019:081 > boroton-regolaslasReglas
+22:34:02 019:083 > boroton-regolaslasReglas d
+22:34:02 019:084 > boroton-regolaslasReglas de
+22:34:02 019:085 > boroton-regolaslasReglas del
+22:34:03 019:087 > boroton-regolaslasReglas del j
+22:34:03 019:088 > boroton-regolaslasReglas del ju
+22:34:03 019:089 > boroton-regolaslasReglas del jue
+22:34:03 019:090 > boroton-regolaslasReglas del jueg
+22:34:03 019:091 > boroton-regolaslasReglas del juego
+22:34:13 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+22:34:19 354:000 > .
+22:34:20 354:001 > .b
+22:34:21 354:002 > .bi
+22:34:21 354:003 > .bit
+22:34:21 354:004 > .biti
+22:34:21 354:005 > .bitin
+22:34:22 354:003 > .bitino
+22:34:22 354:003 > .bitinot
+22:34:22 354:004 > .bitinoto
+22:34:22 354:005 > .bitinoton
+22:34:23 354:002 > .bitinotono
+22:34:24 354:003 > .bitinotonot
+22:34:24 354:004 > .bitinotonoto
+22:34:24 354:005 > .bitinotonoton
+22:34:25 354:006 > .bitinotonoton-
+22:34:25 354:007 > .bitinotonoton-r
+22:34:25 354:008 > .bitinotonoton-re
+22:34:25 354:009 > .bitinotonoton-reg
+22:34:25 354:010 > .bitinotonoton-regl
+22:34:26 354:011 > .bitinotonoton-regla
+22:34:26 354:012 > .bitinotonoton-reglas
+22:34:27 354:014 > []
+22:35:28 144:000 > color: var(--dark-purple);
+22:35:39 354:000 > .restart, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.status {
+  margin-bottom: 10px;
+}
+22:35:49 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+22:35:54 019:062 > r
+22:35:54 019:063 > ru
+22:35:54 019:064 > rul
+22:35:54 019:065 > rule
+22:35:54 019:066 > rules
+22:35:59 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+22:36:13 354:001 > b
+22:36:13 354:002 > bo
+22:36:13 354:003 > bot
+22:36:13 354:004 > bott
+22:36:13 354:005 > botto
+22:36:14 354:006 > botton
+22:36:15 354:007 > botton-
+22:36:18 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+22:36:21 019:062 > b
+22:36:21 019:063 > bo
+22:36:21 019:064 > bot
+22:36:21 019:065 > bott
+22:36:21 019:066 > botto
+22:36:21 019:067 > bottom
+22:36:22 019:067 > bottomn
+22:36:24 019:068 > bottomn-
+22:36:34 019:063 > bottomn-u
+22:36:36 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+22:36:39 354:002 > u
+
+22:37:10 359:020 > #
+22:37:43 359:020 > lab(95.87% -28.49 92.98)
+22:37:57 359:021 > lab(64.21% -1.67 -55.7)
+22:38:13 359:021 > lab(57.11% -2.21 -49.88)
+22:38:26 359:021 > lab(53.77% -1.89 -47.9)
+22:38:37 359:021 > lab(47.22% -2.16 -42.87)
+22:38:50 363:000 > border-radius: 5px;
+
+22:39:33 362:002 > ?
+22:39:34 362:003 > ??
+22:39:34 362:002 > ??/
+22:39:35 362:003 > ??//
+
+22:39:55 360:000 > }
+22:39:57 360:002 > font-family: var(--speech-font);
+  font-weight: 400;
+  transition: all ease-in-out 0.3s;
+}
+22:40:17 359:000 > color: var(--white);
+22:40:25 362:002 > //
+22:40:26 362:002 > ??
+22:40:27 364:000 > .status {
+  margin-bottom: 10px;
+}
+22:40:32 362:000 > border-radius: 5px;
+22:40:33 358:000 > border: 1px solid var(--dark-purple);
+22:40:34 359:021 > lab(53.77% -1.89 -47.9)
+22:40:34 359:021 > lab(57.11% -2.21 -49.88)
+22:41:05 358:020 > lab(57.11% -2.21 -49.88);
+22:41:58 370:000 > @media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+22:42:06 371:003 > b
+22:42:06 371:004 > bu
+22:42:06 371:005 > but
+22:42:07 371:006 > butt
+22:42:07 371:007 > butto
+22:42:07 371:008 > button
+22:42:08 371:002 > .button-rules
+22:42:35 359:002 > background-color: var(--dark-blue);
+22:43:00 373:004 > background-color: var(--dark-purple);
+22:43:09 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:43:34 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:43:46 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:44:21 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+22:44:22 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+22:44:24 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+22:44:26 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:44:58 Document switched to: /home/tor/.cache/typescript/5.9/node_modules/@types/react/index.d.ts
+----------------------------------------
+22:45:01 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:45:01 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:45:22 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:45:50 020:004 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:45:55 019:006 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:45:57 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:46:07 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:46:11 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:46:25 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:46:43 017:008 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:46:49 020:004 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:46:51 019:006 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:47:51 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:48:01 365:002 > justify-content: center;
+22:48:16 365:002 > display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh; /* opcional, ocupa toda la altura de la pantalla */
+
+22:48:41 365:011 > g
+22:48:41 365:012 > gr
+22:48:41 365:013 > gri
+22:48:41 365:014 > grid
+22:48:47 365:011 > flex
+22:48:48 368:000 > height: 100vh; /* opcional, ocupa toda la altura de la pantalla */
+22:49:03 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:49:05 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+22:49:14 019:006 > d
+22:49:16 019:006 > del
+22:49:17 019:006 > d
+22:49:18 019:007 > di
+22:49:18 019:008 > div
+22:49:18 019:006 > div
+22:49:21 019:009 >  .
+22:49:22 019:009 >  .>
+22:49:25 019:006 >  .>,
+22:49:26 019:006 >  .>,<
+22:49:29 019:007 > div
+22:49:31 019:007 > div
+22:49:34 019:010 > .
+22:49:35 019:010 > .>
+22:49:35 019:011 > </div>
+22:49:45 020:010 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:50:04 019:010 > style="display: grid; place-items: center; height: 100vh;">
+22:50:04 019:069 > </section>
+22:50:21 019:010 > style="display: grid; place-items: center; height: 100vh;">
+22:50:21 019:069 > </section>
+22:51:05 019:067 >  ;
+22:51:05 019:068 >  ;>
+22:51:07 020:006 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:51:08 019:010 > .
+22:51:09 019:007 > div
+22:51:09 019:007 > div
+22:51:09 019:010 > >
+22:51:10 019:006 > >,
+22:51:11 019:009 > >,.
+22:52:16 018:008 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:52:30 017:008 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:52:38 020:004 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:52:42 019:006 > <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+22:53:31 019:006 > <a href='http://una_url_valida_aqui'>
+22:53:31 019:101 > </a>
+22:54:28 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:54:42 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:55:01 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:55:08 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+22:55:12 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:55:13 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:55:14 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:55:15 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:55:26 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+22:55:48 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:56:01 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+22:56:09 365:002 > m
+22:56:09 365:003 > ma
+22:56:09 365:004 > mar
+22:56:09 365:005 > marg
+22:56:09 365:006 > margi
+22:56:09 365:007 > margin
+22:56:10 365:002 > margin-top: ;
+22:56:12 365:014 > auto
+22:56:13 365:014 > 4
+22:56:14 365:015 > 40
+22:56:14 365:016 > 40p
+22:56:14 365:017 > 40px
+22:56:22 365:014 > 40px2
+22:56:22 365:015 > 40px20
+22:56:22 365:016 > 40px200
+22:56:42 365:014 > 40px2001
+22:56:46 365:014 > 40px20019
+
+22:56:56 366:002 > m
+22:56:56 366:003 > ma
+22:56:56 366:004 > mar
+22:56:56 366:005 > marg
+22:56:56 366:006 > margi
+22:56:57 366:007 > margin
+22:56:58 366:008 > margin-
+22:57:00 366:002 > margin-left: ;
+22:57:02 366:015 > 8
+22:57:03 366:016 > 80
+22:57:03 366:017 > 80p
+22:57:04 366:018 > 80px
+22:57:09 366:015 > 80px1
+22:57:10 366:016 > 80px10
+22:57:12 366:015 > 80px102
+22:57:13 366:016 > 80px1020
+22:57:13 366:017 > 80px10200
+22:57:51 366:015 > 80px102001
+22:57:54 366:015 > 80px1020015
+22:57:56 366:015 > 80px10200151
+22:57:57 366:016 > 80px102001510
+22:57:59 366:015 > 80px1020015102
+22:58:00 366:016 > 80px10200151020
+
+22:58:05 365:015 > 5
+22:58:10 365:014 > 58
+22:58:11 365:015 > 580
+22:58:23 365:014 > 5805
+22:58:43 365:007 > 58056
+22:58:45 365:007 > 580564
+22:58:47 365:007 > 5805641
+22:58:52 365:007 > 58056414
+22:58:55 365:007 > 580564142
+22:58:55 365:008 > 5805641420
+22:59:01 365:002 > 5805641420m
+22:59:01 365:003 > 5805641420ma
+22:59:01 365:004 > 5805641420mar
+22:59:01 365:005 > 5805641420marg
+22:59:02 365:006 > 5805641420margi
+22:59:02 365:007 > 5805641420margin
+22:59:03 365:008 > 5805641420margin-
+22:59:05 365:014 > 5805641420margin-1
+22:59:26 365:002 > 5805641420margin-1p
+22:59:26 365:003 > 5805641420margin-1po
+22:59:26 365:004 > 5805641420margin-1pos
+22:59:27 365:005 > 5805641420margin-1posi
+22:59:28 365:002 > position: ;
+22:59:29 365:012 > relative
+
+22:59:31 366:007 > 3
+
+23:00:54 367:015 > 1
+23:00:57 367:016 > 18
+23:01:00 367:016 > 189
