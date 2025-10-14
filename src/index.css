@@ -318,6 +318,7 @@ h1 {
 }
 
 .title h1 {
+  color: var(--white);
   z-index: 1;
   position: relative;
   top: -150px;
