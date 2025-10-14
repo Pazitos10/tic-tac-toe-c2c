@@ -1,7 +1,14 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
 import Player2 from '../../assets/images/astronauta-2.webp'
+import { useNavigate } from 'react-router-dom'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
+  const navigate = useNavigate()
+
+  const irAReglas = () => {
+    navigate('/reglas')
+  }
+
   return (
     <section data-c2c="GameInfo.js|section#27"  className="game-information">
       {xIsNext && !winner ? (
@@ -13,9 +20,14 @@ const GameInfo = ({ status, winner, xIsNext }) => {
       ) : (
         <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
       )}
-      <div data-c2c="GameInfo.js|div#32"  className='friends'>
-        <img src={Player1}/>
-        <img src={Player2}/>
+      <div>
+        <div data-c2c="GameInfo.js|div#32"  className='friends'>
+          <img src={Player1}/>
+          <img src={Player2}/>
+        </div>
+        <button className="button-reglas" onClick={irAReglas}>
+          Reglas del juego
+        </button>
       </div>
     </section>
   )

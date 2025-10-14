@@ -352,3 +352,14 @@ h1 {
 .rules {
   text-decoration: none;
 }
+
+.button-reglas {
+  background-color: #060644; /* verde */
+  color: white; /* texto blanco */
+  padding: 10px 20px; /* espaciado interno */
+  text-align: center;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer; /* cambia el puntero al pasar */
+  margin: 20px 0 0 240px;
+}
