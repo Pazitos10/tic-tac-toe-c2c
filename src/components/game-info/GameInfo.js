@@ -1,5 +1,5 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
+import Player2 from '../../assets/images/astronauta-2-naranja.webp'
 import { useNavigate } from 'react-router-dom'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
