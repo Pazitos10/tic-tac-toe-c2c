@@ -45,3 +45,32 @@
 00:20:03 073:014 > winner={winner}
 00:20:03 072:014 > status={status}
 00:20:04 071:014 > <GameInfo
+00:22:44 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+00:22:58 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+00:27:43 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:28:01 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:29:20 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+00:29:33 327:014 > y
+00:29:33 327:015 > ye
+00:29:33 327:016 > yel
+00:29:34 327:014 > yellow
