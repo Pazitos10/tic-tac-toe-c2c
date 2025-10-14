@@ -1,0 +1,92 @@
+25-10-13 22:11 Session started
+----------------------------------------
+22:17:21 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:17:35 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+22:17:44 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/public/robots.txt
+----------------------------------------
+22:17:53 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:18:00 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:18:04 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+22:18:07 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+22:18:10 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:18:33 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:18:39 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+22:18:41 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+22:18:45 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:18:46 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+22:19:04 194:015 > 6
+22:19:13 194:015 > 63
+22:19:13 194:016 > 630
+22:19:18 194:015 > 6303
+22:19:39 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:20:09 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:20:36 018:012 > )}
+22:20:36 017:012 > <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+22:20:36 016:012 > ) : (
+22:20:37 015:012 > <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+22:20:37 014:012 > ) : winner && status === 'Winner: X' ? (
+22:20:37 013:012 > <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+22:20:37 012:012 > ) : !xIsNext && !winner ? (
+22:20:37 011:012 > <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+22:20:38 010:012 > {xIsNext && !winner ? (
+22:20:40 009:012 > <section data-c2c="GameInfo.js|section#27"  className="game-information">
+22:20:41 005:000 > <section data-c2c="GameInfo.js|section#27"  className="game-information">
+22:20:46 006:000 > {xIsNext && !winner ? (
+22:20:46 007:000 > <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+22:20:46 008:000 > ) : !xIsNext && !winner ? (
+22:20:46 009:000 > <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+22:20:46 010:000 > ) : winner && status === 'Winner: X' ? (
+22:20:46 011:000 > <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+22:20:47 012:000 > ) : (
+22:20:47 013:000 > <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+22:20:48 014:000 > )}
+22:20:49 015:000 > </section>
+22:20:53 019:012 > </section>
+22:20:55 018:012 > )}
+22:20:55 017:012 > <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+22:20:55 016:012 > ) : (
+22:20:55 015:012 > <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+22:20:55 014:012 > ) : winner && status === 'Winner: X' ? (
+22:20:56 013:012 > <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+22:20:56 012:012 > ) : !xIsNext && !winner ? (
+22:20:56 011:012 > <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+22:20:59 010:012 > {xIsNext && !winner ? (
+22:21:09 006:000 > {xIsNext && !winner ? (
+22:21:10 007:000 > <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+22:21:10 008:000 > ) : !xIsNext && !winner ? (
+22:21:10 009:000 > <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+22:21:10 010:000 > ) : winner && status === 'Winner: X' ? (
+22:21:10 011:000 > <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+22:21:10 012:000 > ) : (
+22:21:11 013:000 > <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+22:21:11 014:000 > )}
+22:21:24 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+22:21:28 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+22:21:30 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:21:30 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:21:39 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:21:54 066:000 > <Board
+22:21:55 067:000 > squares={current.squares}
+22:21:55 068:000 > onClick={(i) => this.handleClick(i)}
+22:21:55 069:000 > jumpTo={(i) => this.jumpTo(i)}
+22:21:56 070:000 > />
