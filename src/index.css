@@ -189,6 +189,10 @@ h1 {
 
 .game-information {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
 }
 
 .player-x {

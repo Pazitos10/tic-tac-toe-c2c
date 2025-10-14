@@ -74,3 +74,590 @@
 00:29:33 327:015 > ye
 00:29:33 327:016 > yel
 00:29:34 327:014 > yellow
+00:31:07 327:000 > background: yellow;
+00:31:33 327:000 > background: yellow;
+00:34:38 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:35:16 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+00:35:45 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:35:46 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:35:54 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+00:36:14 075:012 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+00:36:41 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+00:36:44 076:045 > "
+00:36:44 076:018 > ""
+00:36:53 076:045 > ""”
+00:36:53 076:018 > ""””
+00:37:17 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:37:40 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+00:37:45 018:043 > "
+00:37:45 018:016 > ""
+00:37:56 018:000 > </div>
+00:38:02 019:000 > </section>
+00:38:05 020:081 > </section>
+00:38:14 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:38:22 072:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+00:38:32 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+00:38:33 076:045 > "
+00:38:33 076:018 > ""
+00:39:12 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:39:17 019:079 > </div>
+00:39:54 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:40:13 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:40:27 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:40:59 018:000 > <a href="http://una_url_valida_aqui"><button>Texto_del_boton</button></a>
+00:41:00 018:000 > </div>
+00:41:01 019:000 > </section>
+00:41:01 020:081 > </section>
+00:41:01 019:081 > </div>
+
+00:41:02 018:043 > ”
+00:41:02 018:016 > ””
+00:41:16 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:41:20 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+00:41:24 019:006 > b
+00:41:25 019:007 > bu
+00:41:25 019:008 > but
+00:41:25 019:009 > butt
+00:41:25 019:010 > butto
+00:41:26 019:006 > button
+00:41:28 019:006 > b
+00:41:28 019:007 > bu
+00:41:29 019:008 > but
+00:41:29 019:009 > butt
+00:41:29 019:010 > buttt
+00:41:32 019:010 > buttto
+00:41:32 019:011 > buttton
+00:41:33 019:006 > button
+00:41:39 019:006 > <
+00:41:40 019:007 > <b
+00:41:41 019:008 > <bu
+00:41:41 019:009 > <but
+00:41:42 019:010 > <butt
+00:41:42 019:011 > <butto
+00:41:42 019:012 > <button
+00:41:43 019:007 > button
+00:41:44 019:013 > ?
+00:41:46 019:013 > ?>
+00:41:46 019:014 > </button>
+00:41:48 020:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+00:41:54 020:043 > "
+00:41:54 020:016 > ""
+00:42:18 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:42:20 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:42:31 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:42:35 019:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+00:42:43 020:008 > R
+00:42:43 020:009 > Re
+00:42:43 020:010 > Reg
+00:42:43 020:011 > Regk
+00:42:43 020:012 > Regka
+00:42:43 020:013 > Regkas
+00:42:45 020:011 > Regkas l
+00:42:45 020:012 > Regkas la
+00:42:45 020:013 > Regkas las
+00:42:46 020:015 > Regkas las d
+00:42:46 020:016 > Regkas las de
+00:42:46 020:017 > Regkas las del
+00:42:46 020:019 > Regkas las del j
+00:42:46 020:020 > Regkas las del ju
+00:42:46 020:021 > Regkas las del jue
+00:42:46 020:022 > Regkas las del jueg
+00:42:47 020:023 > Regkas las del juego
+
+00:43:22 019:024 > G
+00:43:22 019:025 > Ga
+00:43:23 019:026 > Gam
+00:43:23 019:027 > Gamm
+00:43:24 019:027 > Gamme
+00:43:27 019:028 > GammeI
+00:43:27 019:029 > GammeIn
+00:43:28 019:030 > GammeInf
+00:43:28 019:031 > GammeInfo
+00:43:29 019:032 > GammeInfo.
+00:43:29 019:033 > GammeInfo.j
+00:43:29 019:034 > GammeInfo.js
+00:43:34 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:44:24 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:44:29 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:44:31 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:44:35 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:44:37 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:45:00 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:45:04 019:059 > GammeInfo.jsr
+00:45:04 019:060 > GammeInfo.jsru
+00:45:05 019:061 > GammeInfo.jsrul
+00:45:05 019:062 > GammeInfo.jsrule
+00:45:05 019:063 > GammeInfo.jsrules
+00:45:31 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:45:33 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:45:42 019:000 > </section>
+
+00:45:44 020:000 > )
+
+00:45:49 021:000 > }
+
+00:45:51 024:015 > }
+
+00:45:51 023:015 > )
+00:45:52 022:015 > </section>
+00:45:53 019:000 > </section>
+00:45:56 022:015 > </section>
+00:46:59 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:47:09 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:47:12 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:47:42 076:010 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+00:48:04 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:48:16 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+00:48:37 127:000 > r
+00:48:37 127:001 > re
+00:48:37 127:002 > reg
+00:48:37 127:003 > regl
+00:48:37 127:004 > regla
+00:48:37 127:005 > reglas
+00:48:40 127:000 > reglas.
+00:48:40 127:001 > reglas.r
+00:48:40 127:002 > reglas.re
+00:48:40 127:003 > reglas.reg
+00:48:40 127:004 > reglas.regl
+00:48:40 127:005 > reglas.regla
+00:48:40 127:006 > reglas.reglas
+00:48:43 127:000 > .reglas {
+  margin-left: 20px;
+}
+00:48:49 128:002 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+
+00:48:54 130:002 > a
+00:48:55 130:003 > al
+00:48:55 130:004 > ali
+00:48:58 130:002 > align-items: ;
+00:48:59 130:015 > center
+00:49:03 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+00:49:07 019:060 > e
+00:49:07 019:061 > eg
+00:49:07 019:062 > egl
+00:49:07 019:063 > egla
+00:49:07 019:064 > eglas
+00:49:19 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+00:49:37 130:008 > s
+00:49:38 130:009 > se
+00:49:38 130:010 > sel
+00:49:38 130:011 > self
+00:49:47 130:008 > selfi
+00:49:49 130:002 > align-content
+00:50:15 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:50:28 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:50:48 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:50:49 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:50:57 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+00:51:00 018:012 > b
+00:51:00 018:013 > br
+00:52:41 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:52:44 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:52:45 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:52:58 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:53:13 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+00:53:14 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:53:19 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:53:34 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:53:36 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:53:42 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:53:43 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:53:44 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+00:53:50 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+00:53:53 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+00:53:59 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+00:54:21 203:002 > d
+00:54:21 203:003 > di
+00:54:21 203:004 > dis
+00:54:21 203:005 > disp
+00:54:22 203:002 > display: ;
+00:54:22 203:011 > flex
+
+00:54:35 128:002 > a
+00:54:35 128:003 > al
+00:54:35 128:004 > ali
+00:54:36 128:005 > alig
+00:54:37 128:002 > align-items: ;
+00:54:38 128:015 > center
+00:54:44 129:000 > justify-content: center;
+
+00:54:50 129:002 > d
+00:54:50 129:003 > di
+00:54:50 129:004 > dis
+00:54:52 129:002 > display: ;
+00:54:53 129:011 > flex
+
+00:57:20 205:011 > b
+00:57:20 205:012 > bo
+00:57:20 205:013 > box
+00:57:34 205:011 > box b
+00:57:34 205:012 > box bo
+00:57:34 205:013 > box box
+00:57:37 205:014 > box box-
+01:00:17 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:00:18 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+01:00:22 205:011 > box box-f
+01:00:22 205:012 > box box-fl
+01:00:23 205:013 > box box-fle
+01:00:23 205:014 > box box-flex
+01:00:27 205:015 > box box-flexb
+01:00:27 205:016 > box box-flexbo
+01:00:28 205:017 > box box-flexbox
+01:00:29 205:018 > box box-flexbox;
+01:00:32 205:002 > box box-flexbox;f
+01:00:32 205:003 > box box-flexbox;fl
+01:00:33 205:004 > box box-flexbox;fle
+01:00:33 205:005 > box box-flexbox;flex
+01:00:33 205:006 > box box-flexbox;flexh
+01:00:34 205:007 > box box-flexbox;flexhb
+01:00:34 205:006 > box box-flexbox;flexhbb
+01:00:35 205:007 > box box-flexbox;flexhbbo
+01:00:35 205:008 > box box-flexbox;flexhbboc
+01:00:35 205:009 > box box-flexbox;flexhbbocx
+01:00:36 205:008 > box box-flexbox;flexhbbocxx
+01:00:39 205:002 > box box-flexbox;flexhbbocxx d
+01:00:39 205:003 > box box-flexbox;flexhbbocxx di
+01:00:40 205:004 > box box-flexbox;flexhbbocxx dis
+01:00:40 205:005 > box box-flexbox;flexhbbocxx disp
+01:00:40 205:006 > box box-flexbox;flexhbbocxx displ
+01:00:40 205:002 > display: ;
+01:00:44 205:011 > flexbox
+
+01:01:05 130:002 > a
+01:01:05 130:003 > al
+01:01:06 130:004 > ali
+01:01:06 130:005 > alig
+01:01:07 130:002 > align-self: ;
+01:01:09 130:014 > center
+
+01:01:13 131:002 > a
+01:01:13 131:003 > al
+01:01:16 130:021 > display: flex;
+01:01:16 129:021 > align-items: center;
+01:01:21 128:000 > align-items: center;
+
+01:01:25 128:002 > a
+01:01:25 128:003 > al
+01:01:25 128:004 > ali
+01:01:26 128:005 > alig
+01:01:27 128:002 > align-content: ;
+01:01:28 128:017 > center
+01:04:39 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:04:42 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:04:45 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:04:49 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:05:15 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+01:07:49 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:07:50 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:07:59 020:008 > a
+01:08:06 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+01:08:23 075:012 > a
+01:08:25 075:012 > async (params) => {
+              
+            }
+01:08:27 075:012 > a
+
+01:08:30 077:010 > ,
+01:08:31 077:010 > ,<
+01:08:31 077:011 > ,<a
+01:08:32 077:011 > ,<aa
+01:08:33 077:000 > <a href="
+01:08:39 077:000 > <a href="https://github.com/RobertoLopezGarcia" data-c2c="index.js|a#42"  target="_blank" rel="noopener noreferrer" >@RobertoLopezGarcia</a>
+01:08:42 077:000 > <a href="
+01:08:58 077:019 > <button>Texto_del_boton</button></a>
+01:09:01 077:019 > "
+01:09:32 077:019 > https://en.wikipedia.org/wiki/Tic-tac-toe
+01:09:40 077:061 > >
+01:09:43 077:079 > juego
+01:09:43 077:070 > Reglas
+01:10:08 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:10:13 019:006 > <a href="https://en.wikipedia.org/wiki/Tic-tac-toe"><button>Reglas del juego</button></a>
+01:10:24 019:065 > className="reglas"
+01:10:29 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:12:42 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:12:44 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:12:54 019:077 > r
+01:12:55 019:078 > ru
+01:12:55 019:079 > rul
+01:12:55 019:080 > rule
+01:12:55 019:081 > rules
+01:13:25 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+01:15:10 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:15:17 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+01:15:35 191:002 > a
+01:15:35 191:003 > al
+01:15:36 191:002 > align-items: ;
+01:15:37 191:015 > center
+01:15:41 191:008 > c
+01:15:41 191:009 > cp
+01:15:43 191:009 > cpo
+01:15:43 191:002 > align-content:
+01:15:44 191:017 > center
+01:15:54 191:002 > align-items: ;
+01:15:54 191:015 > center
+01:16:01 192:000 > display: flex;
+01:16:06 193:000 > justify-content: center;
+01:16:07 193:000 > justify-content: center;
+  margin-top: -6rem;
+01:16:13 193:000 > justify-content: center;
+01:16:19 191:002 > align-
+01:16:19 191:008 > content: center;
+01:16:20 191:002 > align-co
+01:16:21 191:009 > p
+01:16:56 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:17:00 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:17:10 005:004 > s
+01:17:10 005:005 > se
+01:17:11 005:006 > sec
+01:17:11 005:004 > section
+01:17:15 005:004 > >
+01:17:16 005:004 > ><
+01:17:16 005:005 > ><>
+01:17:16 005:006 > </>
+01:17:19 005:005 > s
+01:17:19 005:006 > se
+01:17:19 005:007 > sec
+01:17:20 005:005 > section
+01:17:23 005:000 > <section data-c2c="GameInfo.js|section#27"  className="game-information">
+
+01:17:28 020:006 > s
+01:17:30 020:000 > </section>
+01:17:57 020:015 >  b
+01:17:57 020:016 >  br
+01:17:58 020:015 > BrowserRouter
+01:17:59 020:015 > br
+01:18:07 020:015 > ""
+01:18:08 020:016 > <
+01:18:09 020:017 > <b
+01:18:09 020:018 > <br
+01:18:10 020:019 > <br?
+01:18:12 020:000 > </section> "<br/>"
+01:18:22 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:18:24 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:18:54 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:19:32 020:113 > </section> <br/>
+01:19:33 019:113 > </div>
+01:19:34 018:000 > </div>
+01:19:34 019:000 > </section> <br/>
+01:19:35 020:113 > </section> <br/>
+01:19:35 019:113 > </div>
+01:19:36 018:000 > </div>
+01:19:36 019:000 > </section> <br/>
+01:19:37 021:004 > </
+01:19:38 021:006 > section
+
+01:19:38 021:013 > >
+
+01:19:39 005:004 > <
+01:19:39 005:005 > section
+01:19:39 005:012 > >
+
+01:19:39 020:020 > "
+01:19:39 020:015 > ""
+01:19:40 020:000 > </section> "<br"
+01:19:40 020:019 > ?
+01:19:41 020:014 > br
+01:19:42 005:013 > data
+
+01:19:42 005:017 > -
+01:19:43 005:018 > c2c
+01:19:43 005:021 > ="
+01:19:43 005:023 > GameInfo
+01:19:43 005:031 > .
+01:19:44 005:032 > js
+01:19:44 005:034 > |
+01:19:44 005:035 > section
+01:19:44 005:042 > #
+01:19:44 005:043 > 27
+01:19:45 005:045 > "
+01:19:45 005:048 > className
+01:19:45 005:057 > ="
+01:19:45 005:059 > game
+01:19:46 005:063 > -
+01:19:46 005:064 > information
+01:19:46 005:075 > "
+
+01:19:48 020:004 > s
+01:19:48 005:000 > <section>
+01:19:50 005:005 > sec
+01:20:16 019:113 > </div>
+01:20:21 018:000 > </div>
+01:20:22 019:113 > </div>
+
+01:20:28 017:028 > <
+01:20:29 017:029 > <b
+01:20:29 017:030 > <br
+01:20:30 017:029 > br
+01:20:32 017:000 > <img src={Player2}/><br/>
+01:20:35 017:000 > <img src={Player2}/><br
+01:20:36 017:029 > br
+01:20:36 018:000 > </div>
+01:20:57 019:000 > </section>
+01:21:00 020:113 > </section>
+
+01:22:15 006:006 > s
+01:22:16 006:007 > se
+01:22:17 006:006 > section
+01:22:20 006:006 > <
+01:22:20 006:007 > <s
+01:22:21 006:008 > <se
+01:22:23 006:007 > section
+01:22:27 006:014 > ?
+01:22:29 006:014 > ?>
+01:22:29 006:015 > </section>
+01:22:30 006:000 > {xIsNext && !winner ? (
+01:22:31 007:025 > {xIsNext && !winner ? (
+01:22:42 020:006 > </section>
+01:24:04 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:25:26 019:006 > d
+01:25:26 019:007 > di
+01:25:26 019:006 > div
+01:25:30 019:006 > <
+01:25:31 019:007 > <d
+01:25:31 019:008 > <di
+01:25:31 019:009 > <div
+01:25:31 019:010 > <div?
+01:25:32 019:010 > <div?>
+01:25:33 019:011 > </div>
+01:25:40 021:000 > </div>
+01:25:51 019:011 >  c
+01:25:51 019:012 >  cl
+01:25:51 019:013 >  cla
+01:25:52 019:014 >  clas
+01:25:52 019:015 >  class
+01:25:52 019:016 >  classn
+01:25:52 019:017 >  classna
+01:25:53 019:011 > className=''
+01:25:55 019:022 > f
+01:25:55 019:023 > fr
+01:25:55 019:024 > fri
+01:25:55 019:025 > frie
+01:25:55 019:026 > frien
+01:25:56 019:027 > friend
+01:25:56 019:028 > friends
+01:27:27 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:27:35 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:27:36 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:28:00 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:28:04 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:28:10 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+01:28:59 191:002 > display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+01:29:13 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:29:15 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+01:29:17 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:29:18 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
