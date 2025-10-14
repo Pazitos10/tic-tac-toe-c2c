@@ -17,6 +17,9 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <div style={{ textAlign: 'center' }}>
+        <a href="http://es.wikipedia.org"><button data-c2c="Board.js|button#26" className="restart">Reglas del Juego</button></a>
+      </div>
     </section>
   )
 }
