@@ -5,6 +5,7 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import calculateWinner from './helpers/calculateWinner'
 import Board from './components/board/Board'
 import GameInfo from './components/game-info/GameInfo'
+import PaginaReglas from './pages/reglas';
 
 class Game extends React.Component {
   constructor(props) {
@@ -85,5 +86,6 @@ const root = ReactDOM.createRoot(document.getElementById('root'))
 root.render(<Router basename={process.env.REACT_APP_URI}>
   <Routes>
     <Route path="/" element={<Game />} />
+    <Route path="/reglas" element={<PaginaReglas />}/>
   </Routes>
 </Router>)

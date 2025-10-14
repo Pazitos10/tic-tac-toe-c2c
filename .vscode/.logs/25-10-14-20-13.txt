@@ -1,0 +1,428 @@
+20:13:14 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+25-10-14 20:13 Session started
+----------------------------------------
+20:13:26 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+20:13:27 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:13:28 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:17:51 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+20:17:58 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+20:17:58 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:19:33 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+20:19:35 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+20:19:37 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+20:19:38 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:19:41 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+20:20:07 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/reglas.html
+----------------------------------------
+20:20:09 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/public/index.html
+----------------------------------------
+20:20:22 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:21:23 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+20:22:04 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/pages/reglas.js
+----------------------------------------
+20:23:07 000:000 > import React, { useState } from 'react';
+
+// Página de reglas reutilizable
+// Uso: <PaginaReglas title="Reglas del Juego" rules={[...]} onAccept={() => {}} />
+
+export default function PaginaReglas({
+  title = 'Reglas',
+  description = 'Lee atentamente las reglas antes de continuar.',
+  rules = [
+    'Respeta a los demás participantes.',
+    'No compartas información personal.',
+    'Sigue las instrucciones del moderador.',
+    'Cualquier conducta inapropiada puede resultar en expulsión.'
+  ],
+  requireAgreement = true,
+  onAccept = () => {},
+}) {
+  const [agreed, setAgreed] = useState(false);
+
+  const handleAccept = () => {
+    if (requireAgreement && !agreed) return;
+    onAccept();
+  };
+
+  return (
+    <main className="min-h-screen flex items-center justify-center bg-gray-50 p-6">
+      <article className="w-full max-w-3xl bg-white rounded-2xl shadow-lg p-8 md:p-12">
+        <header className="mb-6">
+          <h1 className="text-3xl md:text-4xl font-semibold leading-tight">{title}</h1>
+          <p className="mt-2 text-sm md:text-base text-gray-600">{description}</p>
+        </header>
+
+        <section aria-labelledby="rules-heading" className="mb-6">
+          <h2 id="rules-heading" className="sr-only">Lista de reglas</h2>
+
+          <ol className="space-y-4">
+            {rules.map((r, i) => (
+              <li
+                key={i}
+                className="flex items-start gap-4"
+              >
+                <span className="flex-shrink-0 mt-1 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-gray-700 font-medium">{i + 1}</span>
+                <div>
+                  <p className="text-gray-800">{r}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="mb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          {requireAgreement ? (
+            <label className="flex items-center gap-3 text-sm text-gray-700">
+              <input
+                type="checkbox"
+                checked={agreed}
+                onChange={(e) => setAgreed(e.target.checked)}
+                className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                aria-label="Acepto las reglas"
+              />
+              <span>Acepto las reglas arriba mencionadas</span>
+            </label>
+          ) : (
+            <div className="text-sm text-gray-600">No se requiere aceptación explícita.</div>
+          )}
+
+          <div className="flex gap-3">
+            <button
+              onClick={() => window.print()}
+              className="inline-flex items-center gap-2 rounded-xl border border-gray-200 px-4 py-2 text-sm font-medium shadow-sm hover:bg-gray-50 focus:outline-none"
+              aria-label="Imprimir reglas"
+            >
+              Imprimir
+            <
+20:23:14 000:000 > import React, { useState } from 'react';
+
+// Página de reglas reutilizable
+// Uso: <PaginaReglas title="Reglas del Juego" rules={[...]} onAccept={() => {}} />
+
+export default function PaginaReglas({
+  title = 'Reglas',
+  description = 'Lee atentamente las reglas antes de continuar.',
+  rules = [
+    'Respeta a los demás participantes.',
+    'No compartas información personal.',
+    'Sigue las instrucciones del moderador.',
+    'Cualquier conducta inapropiada puede resultar en expulsión.'
+  ],
+  requireAgreement = true,
+  onAccept = () => {},
+}) {
+  const [agreed, setAgreed] = useState(false);
+
+  const handleAccept = () => {
+    if (requireAgreement && !agreed) return;
+    onAccept();
+  };
+
+  return (
+    <main className="min-h-screen flex items-center justify-center bg-gray-50 p-6">
+      <article className="w-full max-w-3xl bg-white rounded-2xl shadow-lg p-8 md:p-12">
+        <header className="mb-6">
+          <h1 className="text-3xl md:text-4xl font-semibold leading-tight">{title}</h1>
+          <p className="mt-2 text-sm md:text-base text-gray-600">{description}</p>
+        </header>
+
+        <section aria-labelledby="rules-heading" className="mb-6">
+          <h2 id="rules-heading" className="sr-only">Lista de reglas</h2>
+
+          <ol className="space-y-4">
+            {rules.map((r, i) => (
+              <li
+                key={i}
+                className="flex items-start gap-4"
+              >
+                <span className="flex-shrink-0 mt-1 inline-flex h-8 w-8 items-center justify-center rounded-full bg-gray-100 text-gray-700 font-medium">{i + 1}</span>
+                <div>
+                  <p className="text-gray-800">{r}</p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </section>
+
+        <section className="mb-6 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+          {requireAgreement ? (
+            <label className="flex items-center gap-3 text-sm text-gray-700">
+              <input
+                type="checkbox"
+                checked={agreed}
+                onChange={(e) => setAgreed(e.target.checked)}
+                className="h-4 w-4 rounded border-gray-300 text-indigo-600 focus:ring-indigo-500"
+                aria-label="Acepto las reglas"
+              />
+              <span>Acepto las reglas arriba mencionadas</span>
+            </label>
+          ) : (
+            <div className="text-sm text-gray-600">No se requiere aceptación explícita.</div>
+          )}
+
+          <div className="flex gap-3">
+            <button
+              onClick={() => window.print()}
+              className="inline-flex items-center gap-2 rounded-xl border border-gray-200 px-4 py-2 text-sm font-medium shadow-sm hover:bg-gray-50 focus:outline-none"
+              aria-label="Imprimir reglas"
+            >
+              Imprimir
+            </button>
+
+            <button
+              onClick={handleAccept}
+              disabled={requireAgreement && !agreed}
+              className={`inline-flex items-center gap-2 rounded-2xl px-4 py-2 text-sm font-semibold shadow-sm focus:outline-none ${
+                requireAgreement && !agreed
+                  ? 'bg-gray-200 text-gray-500 cursor-not-allowed'
+                  : 'bg-indigo-600 text-white hover:bg-indigo-700'
+              }`}
+              aria-disabled={requireAgreement && !agreed}
+            >
+              Continuar
+            </button>
+          </div>
+        </section>
+
+        <footer className="pt-4 border-t border-gray-100 text-sm text-gray-500">
+          <p>Última actualización: {new Date().toLocaleDateString()}</p>
+        </footer>
+      </article>
+    </main>
+  );
+}
+20:23:34 000:000 > import React, { useState } from 'react';
+
+export default function PaginaReglas({
+  title = 'Reglas',
+  rules = [
+    'Respeta a los demás participantes.',
+    'No compartas información personal.',
+    'Sigue las instrucciones.',
+  ],
+  onAccept = () => {},
+}) {
+  const [aceptado, setAceptado] = useState(false);
+
+  const handleClick = () => {
+    if (aceptado) {
+      onAccept();
+    }
+  };
+
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 p-6">
+      <h1 className="text-2xl font-bold mb-4">{title}</h1>
+      <ul className="mb-4 text-left list-decimal list-inside">
+        {rules.map((regla, index) => (
+          <li key={index}>{regla}</li>
+        ))}
+      </ul>
+      <label className="flex items-center gap-2 mb-4">
+        <input
+          type="checkbox"
+          checked={aceptado}
+          onChange={(e) => setAceptado(e.target.checked)}
+        />
+        Acepto las reglas
+      </label>
+      <button
+        onClick={handleClick}
+        disabled={!aceptado}
+        className={`px-4 py-2 rounded ${aceptado ? 'bg-blue-600 text-white' : 'bg-gray-300 text-gray-600 cursor-not-allowed'}`}
+      >
+        Continuar
+      </button>
+    </div>
+  );
+}
+20:24:01 000:000 > import React from 'react';
+
+export default function PaginaReglas({
+  title = 'Reglas',
+  rules = [
+    'Respeta a los demás participantes.',
+    'No compartas información personal.',
+    'Sigue las instrucciones.',
+  ],
+}) {
+  return (
+    <div className="min-h-screen flex flex-col items-center justify-center bg-gray-100 p-6 text-gray-800">
+      <h1 className="text-2xl font-bold mb-6">{title}</h1>
+      <ul className="text-left list-decimal list-inside space-y-2 max-w-xl">
+        {rules.map((regla, index) => (
+          <li key={index}>{regla}</li>
+        ))}
+      </ul>
+    </div>
+  );
+}
+20:24:15 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:25:21 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/pages/reglas.js
+----------------------------------------
+20:25:25 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:26:11 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+20:26:13 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+20:26:14 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+20:26:16 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+20:26:36 087:004 > ,
+20:26:37 087:004 > ,<
+20:26:37 087:005 > ,<t
+20:26:37 087:005 > ,<tr
+20:26:40 087:005 > ,<trR
+20:26:41 087:006 > ,<trRo
+20:26:41 087:005 > Route
+20:26:43 087:010 > z
+20:26:46 087:010 > z/
+20:26:47 087:011 > z/>
+20:26:54 087:011 > path="/" element={<Game />}
+20:26:57 087:018 > r
+20:26:57 087:019 > re
+20:26:57 087:020 > reg
+20:26:57 087:021 > regl
+20:26:57 087:022 > regla
+20:26:57 087:023 > reglas
+20:27:02 087:036 > reglasr
+20:27:02 087:037 > reglasre
+20:27:02 087:038 > reglasreg
+20:27:02 087:039 > reglasregl
+20:27:02 087:040 > reglasregla
+20:27:02 087:041 > reglasreglas
+20:27:04 087:036 > PaginaReglas
+20:27:04 007:000 > import PaginaReglas from './pages/reglas';
+
+20:27:09 008:000 > i
+20:27:09 008:001 > im
+20:27:09 008:002 > imp
+20:27:09 008:003 > impo
+20:27:09 008:004 > impor
+20:27:09 008:005 > import
+20:27:10 008:007 > import P
+20:27:10 008:008 > import Pa
+20:27:10 008:009 > import Pag
+20:27:11 008:000 > import PaginaReglas from './pages/reglas';
+20:27:41 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/pages/reglas.js
+----------------------------------------
+20:27:43 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:27:44 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+20:27:51 019:015 > /
+20:27:51 019:016 > /r
+20:27:51 019:017 > /re
+20:27:51 019:018 > /reg
+20:27:51 019:019 > /regl
+20:27:51 019:020 > /regla
+20:27:51 019:021 > /reglas
+20:28:07 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+20:28:07 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:29:17 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:29:23 019:024 > target="_blank"
+20:29:58 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:30:00 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/pages/reglas.js
+----------------------------------------
+
+20:30:10 005:022 > A
+20:30:12 005:022 > Aa
+
+20:30:23 007:005 > D
+20:30:24 007:006 > Di
+20:30:24 007:007 > Div
+20:30:24 007:008 > Dive
+20:30:25 007:008 > Divei
+20:30:25 007:009 > Diveie
+20:30:25 007:010 > Diveier
+20:30:25 007:011 > Diveiert
+20:30:25 007:012 > Diveierte
+20:30:26 007:013 > Diveiertee
+20:30:26 007:013 > Diveierteet
+20:30:27 007:014 > Diveierteete
+20:30:29 007:015 > Diveierteetee
+20:30:29 007:016 > Diveierteeteee
+20:30:29 007:017 > Diveierteeteeee
+20:30:34 007:005 > DiveierteeteeeeD
+20:30:34 007:006 > DiveierteeteeeeDi
+20:30:34 007:007 > DiveierteeteeeeDiv
+20:30:34 007:008 > DiveierteeteeeeDive
+20:30:35 007:009 > DiveierteeteeeeDiver
+20:30:35 007:010 > DiveierteeteeeeDivert
+20:30:36 007:010 > DiveierteeteeeeDivertt
+20:30:36 007:011 > DiveierteeteeeeDivertti
+20:30:36 007:012 > DiveierteeteeeeDiverttit
+20:30:37 007:013 > DiveierteeteeeeDiverttite
+20:30:37 007:015 > DiveierteeteeeeDiverttite f
+20:30:37 007:016 > DiveierteeteeeeDiverttite fl
+20:30:37 007:017 > DiveierteeteeeeDiverttite fla
+20:30:37 007:018 > DiveierteeteeeeDiverttite flac
+20:30:37 007:019 > DiveierteeteeeeDiverttite flaco
+20:30:46 008:004 > 'Divertite flaco.',
+
+20:30:49 008:005 > N
+20:30:49 008:006 > No
+20:30:49 008:008 > No h
+20:30:49 008:009 > No ha
+20:30:49 008:010 > No has
+20:30:50 008:012 > No has t
+20:30:50 008:013 > No has tr
+20:30:50 008:014 > No has tra
+20:30:50 008:015 > No has tram
+20:30:50 008:016 > No has tramp
+20:30:50 008:017 > No has trampa
+20:30:53 008:010 > No has trampag
+20:30:54 008:011 > No has trampaga
+20:30:54 008:012 > No has trampagas
+20:30:55 008:021 > No has trampagas f
+20:30:55 008:022 > No has trampagas fl
+20:30:56 008:023 > No has trampagas fla
+20:30:56 008:024 > No has trampagas flak
+20:30:56 008:025 > No has trampagas flaki
+20:30:56 008:026 > No has trampagas flakit
+20:30:57 008:027 > No has trampagas flakito
+20:32:00 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+20:32:00 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:02 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:03 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:17 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:25 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+20:33:27 Document switched to: /home/tor/Documentos/experimento web/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+20:33:49 001:041 > l
+20:33:49 001:042 > lu
+20:33:49 001:043 > luc
+20:33:50 001:044 > luch
+20:33:50 001:045 > lucha
+20:33:50 001:046 > luchad
+20:33:50 001:041 > luchador.png

@@ -1,5 +1,5 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
+import Player2 from '../../assets/images/luchador.png'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
@@ -17,7 +17,7 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
-      <a href='http://una_url_valida_aqui'><button className='button-rules'>Reglas del juego</button></a>
+      <a href='/reglas' target="_blank"><button className='button-rules'>Reglas del juego</button></a>
     </section>
     
     
