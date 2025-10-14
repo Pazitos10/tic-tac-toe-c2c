@@ -661,3 +661,121 @@
 ----------------------------------------
 01:29:18 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
 ----------------------------------------
+01:32:42 191:000 > display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+01:34:42 191:000 > display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+01:35:09 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:36:10 017:016 > -
+01:36:10 017:016 > -=
+01:36:12 017:017 > C:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\assets\images\luchador.png
+01:36:21 017:017 > .
+01:36:21 017:018 > ..
+01:36:22 017:019 > ../
+01:36:27 017:035 > ..//
+01:36:28 017:039 > ..///
+01:36:30 017:046 > ..////
+01:36:32 017:053 > ../////
+01:36:39 017:067 > ""
+01:36:44 017:017 > ""
+01:37:42 017:070 > */}
+01:37:42 017:008 > {/*
+01:37:59 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+01:38:04 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:38:15 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+01:38:26 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:38:30 Document switched to: c:\Users\axeld\AppData\Local\Microsoft\TypeScript\5.9\node_modules\@types\react\index.d.ts
+----------------------------------------
+01:38:34 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:38:36 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:38:50 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:39:32 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:39:37 017:008 > i
+01:39:37 017:009 > im
+01:39:39 017:008 > img
+01:39:41 017:000 > img src={Player2}/>
+01:39:45 017:008 > <
+01:39:46 017:009 > <i
+01:39:46 017:010 > <im
+01:39:46 017:011 > <img
+01:39:47 017:013 > <img s
+01:39:48 017:014 > <img st
+01:39:48 017:015 > <img stf
+01:39:48 017:016 > <img stfc
+01:39:49 017:015 > <img stfcr
+01:39:49 017:014 > <img stfcrr
+01:39:49 017:015 > <img stfcrrc
+01:39:50 017:016 > <img stfcrrc-
+01:39:51 017:016 > <img stfcrrc-=
+01:39:55 017:018 > <img stfcrrc-= ?
+01:39:56 017:018 > ""
+01:40:04 017:000 > <img src= "../tic-tac-toe-c2c/src/assets/images/astronauta-2.webp"/>
+01:40:10 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:40:43 017:055 > /
+01:40:44 017:056 > /l
+01:40:44 017:057 > /lc
+01:40:45 017:057 > /lcu
+01:40:45 017:058 > /lcuc
+01:40:46 017:059 > /lcuch
+01:40:46 017:060 > /lcucha
+01:40:46 017:061 > /lcuchad
+01:40:46 017:062 > /lcuchado
+01:40:46 017:063 > /lcuchador
+01:40:47 017:065 > /lcuchador.p
+01:40:47 017:064 > /lcuchador.
+01:40:47 017:066 > /lcuchador.pn
+01:40:47 017:067 > /lcuchador.png
+01:41:23 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+01:41:47 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:42:43 017:022 > /lcuchador.png.
+01:42:43 017:023 > /lcuchador.png..
+01:43:11 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:43:21 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:43:34 017:000 > <img src={Player2}/>
+01:44:25 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+01:44:32 001:041 > l
+01:44:32 001:042 > lu
+01:44:32 001:043 > luc
+01:44:32 001:044 > luch
+01:44:32 001:045 > lucha
+01:44:33 001:046 > luchad
+01:44:33 001:047 > luchado
+01:44:33 001:048 > luchadoi
+01:44:33 001:049 > luchadoir
+01:44:34 001:048 > luchadoirr
+01:44:34 001:041 > luchador.png
+01:44:39 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:44:39 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:45:34 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:45:34 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:45:57 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:45:57 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+01:45:59 Document switched to: c:\Users\axeld\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
