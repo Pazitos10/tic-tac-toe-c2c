@@ -94,6 +94,8 @@ h1 {
 }
 .game-board {
   position: relative;
+  left: -750px; /*muevo el tablero a la izquierda*/
+  top : -80px; /*muevo el tablero un poco hacia arriba*/
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -114,6 +116,9 @@ h1 {
   align-items: center;
 }
 .restart, .rules {
+  position: absolute;
+  left: 180px; /*muevo el boton a la izquierda*/
+  margin-top: 400px; /*muevo el boton hacia abajo*/
   background-color: transparent;
   padding: 0.5rem 4rem;
   cursor: pointer;
@@ -178,6 +183,7 @@ h1 {
   max-width: 35rem;
   width: 100%;
   position: relative;
+  left: 500px; /*muevo a los astronaustas a la derecha*/
   object-fit: contain;
   min-width: 20rem;
   margin: 0 auto;
@@ -203,6 +209,7 @@ h1 {
 .player-x,
 .player-o {
   position: absolute;
+  left: 500px; /*muevo los globos a la derecha*/
   top: -152px;
   transform: translatey(0px);
   -webkit-animation: float 5s ease-in-out infinite;
@@ -331,7 +338,7 @@ h1 {
   width: 100%;
   z-index: 0;
   position: relative;
-  top: 10px;
+  top: -20px; /* baja la sombra naranja un poco */
 }
 
 .game-info {
