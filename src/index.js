@@ -74,6 +74,17 @@ class Game extends React.Component {
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+          {/* Botón "Reglas del juego" debajo de los astronautas */}
+          <div className="rules-container">
+            <a
+              href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rules"
+            >
+              Reglas del juego
+            </a>
+          </div>
         </section>
       </React.Fragment>
     )

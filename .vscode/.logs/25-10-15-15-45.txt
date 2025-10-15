@@ -1,0 +1,4260 @@
+25-10-15 15:45 Session started
+----------------------------------------
+15:45:21 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+15:45:33 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+15:49:21 076:010 > <
+15:49:21 076:011 > <>
+15:49:22 076:012 > </>
+15:49:31 076:011 > h
+15:49:31 076:012 > h2
+15:49:44 076:011 > h2a
+15:49:50 076:011 > h2ah
+15:49:52 076:012 > h2ah8
+15:50:05 076:015 > h2ah8  <
+15:50:05 076:016 > h2ah8  <>
+15:50:07 076:016 > h2ah8  <>h
+15:50:07 076:017 > h2ah8  <>h8
+15:51:03 076:015 > h2ah8  <>h8 b
+15:51:03 076:016 > h2ah8  <>h8 bo
+15:51:03 076:017 > h2ah8  <>h8 bot
+15:51:06 076:015 > h2ah8  <>h8 botr
+15:51:06 076:016 > h2ah8  <>h8 botre
+15:51:07 076:017 > h2ah8  <>h8 botreg
+15:51:07 076:018 > h2ah8  <>h8 botregl
+15:51:07 076:019 > h2ah8  <>h8 botregla
+15:51:07 076:020 > h2ah8  <>h8 botreglas
+15:51:08 076:022 > h2ah8  <>h8 botreglas d
+15:51:09 076:023 > h2ah8  <>h8 botreglas de
+15:51:09 076:024 > h2ah8  <>h8 botreglas del
+15:51:09 076:026 > h2ah8  <>h8 botreglas del j
+15:51:09 076:027 > h2ah8  <>h8 botreglas del ju
+15:51:09 076:028 > h2ah8  <>h8 botreglas del jue
+15:51:09 076:029 > h2ah8  <>h8 botreglas del jueg
+15:51:09 076:030 > h2ah8  <>h8 botreglas del juego
+15:51:30 077:010 > </>
+
+15:51:38 077:012 > <
+15:51:38 077:013 > <>
+15:51:42 077:013 > <>b
+15:51:42 077:014 > <>bu
+15:51:43 077:013 > button
+15:51:47 077:000 > <button onClick={() => alert("El juego se juega en una cuadrícula de 3x3. Dos jugadores, X y O, se turnan para marcar las casillas vacías. El primer jugador que logre alinear tres de sus marcas en línea recta (horizontal, vertical o diagonal) gana la partida. Si todas las casillas se llenan sin que ningún jugador haya alineado tres marcas, el juego termina en empate.")}>?</button>
+15:52:07 077:000 > href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+15:52:10 077:000 > <button onClick={() => alert("El juego se juega en una cuadrícula de 3x3. Dos jugadores, X y O, se turnan para marcar las casillas vacías. El primer jugador que logre alinear tres de sus marcas en línea recta (horizontal, vertical o diagonal) gana la partida. Si todas las casillas se llenan sin que ningún jugador haya alineado tres marcas, el juego termina en empate.")}>?</button>
+15:52:18 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+15:52:22 076:010 > <h8> reglas del juego <h8>
+            <button onClick={() => alert("El juego se juega en una cuadrícula de 3x3. Dos jugadores, X y O, se turnan para marcar las casillas vacías. El primer jugador que logre alinear tres de sus marcas en línea recta (horizontal, vertical o diagonal) gana la partida. Si todas las casillas se llenan sin que ningún jugador haya alineado tres marcas, el juego termina en empate.")}>?</button>
+          </>
+15:52:51 077:013 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+15:53:19 077:021 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+15:53:25 077:079 > r
+15:53:26 077:080 > re
+15:53:26 077:081 > reg
+15:53:27 077:082 > regl
+15:53:27 077:083 > regla
+15:53:27 077:084 > reglas
+15:53:30 077:086 > reglas d
+15:53:30 077:087 > reglas de
+15:53:30 077:088 > reglas del
+15:53:31 077:090 > reglas del j
+15:53:31 077:091 > reglas del ju
+15:53:31 077:092 > reglas del jue
+15:53:31 077:093 > reglas del jueg
+15:53:31 077:094 > reglas del juego
+15:54:05 000:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+  Reglas del juego
+</a>
+15:54:05 000:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+15:54:05 000:058 > target="_blank" rel="noopener
+15:54:05 000:088 > noreferrer">
+15:54:05 000:101 > Reglas del
+15:54:05 001:012 > juego
+</a>
+15:54:15 077:020 > "
+15:54:18 077:069 > ""
+15:54:53 077:050 > "">
+15:56:18 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+15:56:32 318:004 > l
+15:56:32 318:005 > le
+15:56:32 318:006 > lef
+15:56:34 318:004 > left: ;
+15:56:37 318:010 > 5
+15:56:37 318:011 > 50
+15:56:37 318:012 > 500
+15:56:38 318:013 > 500p
+15:56:38 318:014 > 500px
+15:56:44 318:004 > 500pxm
+15:56:47 318:004 > 500pxmp
+15:56:47 318:005 > 500pxmpo
+15:56:47 318:006 > 500pxmpos
+15:56:49 318:004 > position: ;
+15:56:50 318:014 > a
+15:56:51 318:014 > absolute
+
+15:57:00 319:013 > 0
+15:57:29 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+15:57:42 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+15:57:45 308:004 > position: absolute;
+    left: 5000px;
+
+15:57:50 308:004 > p
+15:58:09 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+15:58:15 076:072 > /
+15:58:15 076:073 > /*
+15:58:16 076:072 > /**
+15:58:16 076:073 > /**/
+15:58:18 076:072 > /**//
+15:58:18 076:073 > /**//*
+15:58:20 076:075 > /**//* *
+15:58:20 076:076 > /**//* */
+15:58:25 076:077 > /**//* */a
+
+15:58:37 077:048 > /
+15:58:37 077:049 > /*
+15:58:39 077:049 > /*/
+15:58:40 077:049 > /*/*
+15:58:45 077:050 > /*/*a
+15:58:47 077:051 > /*/*an
+15:58:48 077:052 > /*/*ani
+15:58:48 077:053 > /*/*ania
+15:58:48 077:054 > /*/*aniad
+15:58:48 077:055 > /*/*aniado
+15:58:49 077:057 > /*/*aniado l
+15:58:49 077:058 > /*/*aniado la
+15:58:49 077:059 > /*/*aniado las
+15:58:51 077:000 > <button> reglas del juego </button> /*aniado las reglas del juego*/
+15:59:51 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+15:59:56 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:00:08 076:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">  
+            <button> reglas del juego </button> 
+            </a>
+16:00:15 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:00:29 357:001 > .rules {
+  text-decoration: none;
+}
+16:00:39 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:00:43 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:00:48 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+16:01:00 076:013 > r
+16:01:00 076:014 > ru
+16:01:01 076:015 > rul
+16:01:01 076:016 > rule
+16:01:01 076:017 > rules
+
+16:01:04 078:014 > r
+16:01:04 078:015 > ru
+16:01:04 078:016 > rul
+16:01:04 078:017 > rule
+16:01:04 078:018 > rules
+16:01:11 078:014 > rules
+16:01:12 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:01:18 360:002 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">  
+            <button> reglas del juego </button> 
+            </a>
+16:01:20 360:000 > position: relative;
+
+16:01:22 360:012 > a
+16:01:22 360:013 > ab
+16:01:23 360:012 > absolute
+
+16:01:26 361:002 > l
+16:01:26 361:003 > le
+16:01:26 361:004 > lef
+16:01:27 361:002 > left: ;
+16:01:28 361:008 > 5
+16:01:29 361:009 > 50
+16:01:29 361:010 > 500
+16:01:30 361:000 > left: 500px; /*muevo el boton a la derecha*/
+16:01:43 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:02:36 078:014 > rules
+
+16:02:37 078:014 > a
+
+16:02:38 076:013 > a
+16:03:43 000:000 > const root = ReactDOM.createRoot(document.getElementById('root'))
+root.render(
+  <Router
+16:03:43 002:009 > basename={process.env.REACT_APP_URI}>
+    <Routes>
+16:03:43 003:012 > <Route path=
+16:03:43 004:018 > "/" element
+16:03:43 004:029 > ={<Game />} />
+    </Routes>
+16:03:43 005:013 > </Router>
+
+16:03:43 006:011 > )
+16:04:17 000:000 > // ...existing code...
+<section data
+16:04:17 001:013 > -c2c="index.js
+16:04:17 001:027 > |section#40"  className="game">
+  <GameInfo
+    status=
+16:04:17 003:011 > {status}
+    winner=
+16:04:17 004:011 > {winner}
+    xIsNext=
+16:04:17 005:012 > {this.state.xIsNext}
+  />
+16:04:17 006:004 > <Board
+    squares={current.squares}
+    onClick=
+16:04:17 009:012 > {(i) => this.handleClick(i)}
+16:04:17 009:040 > jumpTo=
+16:04:17 010:011 > {(i) => this.jumpTo(i)}
+  />
+16:04:17 011:004 > {/*
+16:04:17 012:005 > Aquí va el
+16:04:17 012:016 > nuevo botón debajo
+16:04:17 012:035 > de los astronautas
+16:04:17 012:054 > */}
+  <div
+16:04:17 013:006 > style={{ width:
+16:04:17 013:022 > "100%",
+16:04:17 013:030 > display: "flex",
+16:04:17 013:047 > justifyContent: "center", marginTop:
+16:04:17 013:084 > "2rem" }}>
+    <button onClick
+16:04:17 014:019 > ={() =>
+16:04:18 014:026 > alert('¡Botón debajo
+16:04:18 014:047 > de los astronautas!')}>
+16:04:18 014:071 > Botón debajo de
+16:04:18 015:021 > los astronautas
+    </button>
+  </div>
+16:04:18 017:008 > <a href
+16:04:18 018:009 > ="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target
+16:04:18 018:067 > ="_blank" rel=
+16:04:18 018:081 > "noopener noreferrer">
+    <button>Reglas del juego</button>
+  </a>
+</section>
+// ...existing code...
+16:04:18 000:000 > // ...existing code...
+<section data-c2c="index.js|section#40"  className="game">
+  <GameInfo
+    status={status}
+    winner={winner}
+    xIsNext={this.state.xIsNext}
+  />
+  <Board
+    squares={current.squares}
+    onClick={(i) => this.handleClick(i)}
+    jumpTo={(i) => this.jumpTo(i)}
+  />
+  {/* Aquí va el nuevo botón debajo de los astronautas */}
+  <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+    <button onClick={() => alert('¡Botón debajo de los astronautas!')}>
+      Botón debajo de los astronautas
+    </button>
+  </div>
+  <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+    <button>Reglas del juego</button>
+16:04:18 019:037 > </a>
+</section>
+// ...existing code...
+16:05:14 000:000 > // ...existing code...
+<section data-c2c="index.js
+16:05:14 001:027 > |section#40"  className="game">
+16:05:14 001:058 > <GameInfo
+    status={status}
+    winner
+16:05:14 004:010 > ={winner}
+    xIsNext
+16:05:14 005:011 > ={this.state.xIsNext}
+  />
+  <Board
+16:05:14 007:008 > squares={current.squares}
+    onClick={(i) =
+
+16:05:14 009:018 > >
+16:05:14 009:019 > this.handleClick(i)}
+    jumpTo
+16:05:14 010:010 > ={(i) => this.jumpTo(i)}
+  />
+  {/* Aquí va el botón debajo de los astronautas */}
+  <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+    <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+      <button>Reglas del juego</button>
+    </a>
+  </div>
+</section>
+// ...existing code...
+16:05:14 000:000 > // ...existing code...
+<section data-c2c="index.js|section#40"  className="game">
+  <GameInfo
+    status={status}
+    winner={winner}
+    xIsNext={this.state.xIsNext}
+  />
+  <Board
+    squares={current.squares}
+    onClick={(i) => this.handleClick(i)}
+    jumpTo={(i) => this.jumpTo(i)}
+16:05:14 010:034 > />
+  {/* Aquí va el
+16:05:14 012:016 > botón debajo de los
+16:05:14 012:036 > astronautas */}
+  <div style
+16:05:14 013:012 > ={{ width: "100%",
+16:05:14 013:030 > display: "flex", justifyContent: "center",
+16:05:15 013:073 > marginTop: "2rem" }}>
+    <a
+16:05:15 014:006 > href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target=
+16:05:15 014:070 > "_blank" rel="noopener
+16:05:15 014:092 > noreferrer">
+      <button>Reglas del juego</button>
+    </a>
+16:05:15 016:008 > </div>
+</section>
+16:05:15 018:010 > // ...existing code...
+16:05:37 Document switched to: \response_beaf0705-fbe2-4414-acda-1af1fa0fa7fd\0
+----------------------------------------
+16:05:40 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:05:42 076:010 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+    <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+      <button>Reglas del juego</button>
+    </a>
+  </div>
+
+16:06:46 076:075 > l
+16:06:46 076:076 > le
+16:06:46 076:077 > lef
+16:06:47 076:078 > left
+16:06:52 076:079 > leftr
+16:06:52 076:080 > leftri
+16:06:52 076:081 > leftrig
+16:06:52 076:082 > leftrigh
+16:06:52 076:083 > leftright
+16:06:55 076:075 > leftrightr
+16:06:55 076:076 > leftrightri
+16:06:56 076:077 > leftrightrig
+16:06:56 076:078 > leftrightrigh
+16:06:56 076:079 > leftrightright
+16:07:02 076:075 > leftright
+16:07:03 076:075 > center
+16:07:14 076:084 > marginTop: "2rem"
+16:07:22 076:048 >  ;
+16:07:26 076:050 > ""
+16:07:30 076:051 > f
+16:07:32 076:052 > fl
+16:07:33 076:051 > flex
+16:07:39 076:051 > fl
+16:07:41 076:048 > :
+16:07:41 076:049 > "flex"
+16:07:54 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:08:04 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:08:35 000:000 > // ...existing code...
+<div style
+16:08:35 001:010 > ={{ width:
+16:08:35 001:020 > "100%", display:
+16:08:35 001:037 > "flex",
+16:08:36 001:045 > justifyContent: "center",
+16:08:36 001:071 > marginTop:
+16:08:36 001:082 > "2rem" }}>
+16:08:36 001:093 > <a
+16:08:36 002:004 > href=
+16:08:36 002:010 > "https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank"
+16:08:36 002:076 > rel=
+16:08:36 002:081 > "noopener noreferrer">
+16:08:36 002:103 > <button className
+
+16:08:36 003:021 > =
+16:08:36 003:022 > "rules">Reglas del juego</button>
+16:08:36 003:055 > </a>
+16:08:36 004:006 > </div>
+//
+16:08:36 006:002 > ...existing code...
+16:08:36 000:000 > .rules {
+  position: static; /* o lo que prefieras */
+  left: auto;
+  margin-top: 0;
+  background-color: #ffb300;
+  color: #222;
+  border: 2px solid #222;
+  padding: 0.7rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.rules:hover {
+  background-color: #ffe066;
+  color: #000;
+}
+// ...existing code...
+16:08:37 000:000 > <vscode_codeblock_uri>file:///c%3A/Users/lucad/OneDrive/Documentos/GitHub/tic
+16:08:37 000:077 > -tac-toe-
+16:08:37 000:000 > .rules {
+16:08:37 000:008 > position: static; /* o
+16:08:37 001:024 > lo que prefieras
+16:08:37 001:041 > */
+  left: auto;
+16:08:37 002:013 > margin-top:
+16:08:37 003:013 > 0;
+  background-color:
+16:08:37 004:019 > #ffb300;
+  color: #222;
+  border:
+16:08:37 006:009 > 2px solid #222;
+16:08:37 006:025 > padding: 0.7rem 2rem;
+  font
+16:08:37 008:006 > -size: 1.2rem;
+  border
+16:08:37 009:008 > -radius: 8px;
+16:08:37 009:021 > font-family:
+16:08:37 010:014 > var(--speech-
+16:08:37 010:028 > font);
+  cursor: pointer;
+16:08:37 011:018 > transition: background 0.2s;
+16:08:37 012:030 > }
+
+.rules:hover {
+  background
+16:08:37 016:012 > -color: #ffe066;
+16:08:38 016:028 > color: #000;
+}
+//
+16:08:38 019:002 > ...existing code...
+16:08:52 Document switched to: \response_600ce169-66ec-4bd8-b7c5-a1f033878e8b\0
+----------------------------------------
+16:08:54 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:08:56 078:016 > <button className="rules">Reglas del juego</button>
+16:09:13 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:09:21 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:09:21 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:09:21 003:000 > :root {
+16:09:21 004:000 > --game-font: "Seymour One", sans-serif;
+16:09:21 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:09:22 006:000 > --dark-purple: rgb(18, 22, 75);
+16:09:22 007:000 > --dark-blue: rgb(42, 118, 180);
+16:09:22 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:09:22 009:000 > --white: rgb(255, 255, 255);
+16:09:22 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:09:22 011:000 > }
+16:09:22 013:000 > *,
+16:09:22 014:000 > *::before,
+16:09:22 015:000 > *::after {
+16:09:22 016:000 > box-sizing: border-box;
+
+16:09:22 017:000 > }
+16:09:22 019:000 > * {
+16:09:22 020:000 > margin: 0;
+16:09:22 021:000 > padding: 0;
+
+16:09:22 022:000 > }
+16:09:22 023:000 > html {
+16:09:22 024:000 > min-height: 100%;
+
+16:09:22 025:000 > }
+16:09:22 026:000 > body {
+16:09:22 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:09:22 028:000 > scrollbar-width: none; /* for Firefox */
+16:09:22 029:000 > overflow-y: scroll;
+16:09:22 030:000 > line-height: 1.5;
+16:09:22 031:000 > -webkit-font-smoothing: antialiased;
+16:09:22 032:000 > height: 100vh;
+
+16:09:22 033:000 > }
+16:09:22 034:000 > body::-webkit-scrollbar {
+16:09:22 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:09:22 036:000 > }
+16:09:22 038:000 > img,
+16:09:22 039:000 > picture,
+16:09:22 040:000 > video,
+16:09:22 041:000 > canvas,
+16:09:22 042:000 > svg {
+16:09:22 043:000 > display: block;
+16:09:22 044:000 > max-width: 100%;
+
+16:09:22 045:000 > }
+16:09:22 046:000 > img {
+16:09:22 047:000 > display: block;
+
+16:09:22 048:000 > }
+16:09:22 050:000 > ul,
+16:09:22 051:000 > ol,
+16:09:22 052:000 > li {
+16:09:22 053:000 > padding: 0;
+16:09:22 054:000 > margin: 0;
+
+16:09:22 055:000 > }
+16:09:22 056:000 > input,
+16:09:22 057:000 > button,
+16:09:22 058:000 > textarea,
+16:09:22 059:000 > select {
+16:09:22 060:000 > font: inherit;
+
+16:09:22 061:000 > }
+16:09:22 062:000 > p,
+16:09:23 063:000 > h1,
+16:09:23 064:000 > h2,
+16:09:23 065:000 > h3,
+16:09:23 066:000 > h4,
+16:09:23 067:000 > h5,
+16:09:23 068:000 > h6 {
+16:09:23 069:000 > overflow-wrap: break-word;
+
+16:09:23 070:000 > }
+16:09:23 072:000 > #root,
+16:09:23 073:000 > #__next {
+16:09:23 074:000 > isolation: isolate;
+
+16:09:23 075:000 > }
+16:09:23 077:000 > main {
+16:09:23 078:000 > position: relative;
+16:09:23 079:000 > min-height: 100%;
+16:09:23 080:000 > background-color: var(--light-blue);
+16:09:23 081:000 > display: flex;
+16:09:23 082:000 > flex-direction: column;
+16:09:23 083:000 > align-items: center;
+16:09:23 084:000 > justify-content: center;
+16:09:23 085:000 > overflow: hidden;
+
+16:09:23 086:000 > }
+16:09:23 087:000 > h1 {
+16:09:23 088:000 > font-family: var(--game-font);
+16:09:23 089:000 > color: var(--dark-purple);
+16:09:23 090:000 > font-size: 6vw;
+16:09:23 091:000 > letter-spacing: 1px;
+16:09:23 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:09:23 093:000 > }
+16:09:23 094:000 > .game-board {
+16:09:23 095:000 > position: relative;
+16:09:23 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:09:23 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:09:23 098:000 > display: flex;
+16:09:23 099:000 > flex-direction: column;
+16:09:23 100:000 > align-items: center;
+16:09:23 101:000 > padding: 25px;
+16:09:23 102:000 > font-size: 30px;
+16:09:23 103:000 > font-weight: bold;
+16:09:23 104:000 > color: var(--white);
+16:09:23 105:000 > transition:
+16:09:23 106:000 > margin-top 0.3s ease,
+16:09:23 107:000 > margin-left 0.3s ease,
+16:09:24 108:000 > box-shadow 0.3s ease;
+16:09:24 109:000 > background: var(--light-blue);
+
+16:09:24 110:000 > }
+16:09:24 111:000 > .game-section {
+16:09:24 112:000 > display: flex;
+16:09:24 113:000 > flex-direction: column;
+16:09:24 114:000 > gap: 1rem;
+16:09:24 115:000 > align-items: center;
+
+16:09:24 116:000 > }
+16:09:24 117:000 > .restart, .rules {
+16:09:24 118:000 > position: absolute;
+16:09:24 119:000 > left: 180px; /*muevo el boton a la izquierda*/
+16:09:24 120:000 > margin-top: 400px; /*muevo el boton hacia abajo*/
+16:09:24 121:000 > background-color: transparent;
+16:09:24 122:000 > padding: 0.5rem 4rem;
+16:09:25 123:000 > cursor: pointer;
+16:09:25 124:000 > border: 1px solid var(--dark-purple);
+16:09:25 125:000 > background-color: var(--dark-purple);
+16:09:25 126:000 > color: var(--white);
+16:09:25 127:000 > font-family: var(--speech-font);
+16:09:25 128:000 > font-weight: 400;
+16:09:25 129:000 > border-radius: 5px;
+16:09:25 130:000 > transition: all ease-in-out 0.3s;
+
+16:09:25 131:000 > }
+16:09:25 132:000 > .status {
+16:09:25 133:000 > margin-bottom: 10px;
+
+16:09:25 134:000 > }
+16:09:25 136:000 > .square {
+16:09:25 137:000 > background: var(--white);
+16:09:25 138:000 > border: 10px solid var(--dark-purple);
+16:09:25 139:000 > cursor: pointer;
+16:09:25 140:000 > float: left;
+16:09:25 141:000 > font-size: 6vw;
+16:09:25 142:000 > font-weight: bold;
+16:09:25 143:000 > line-height: 34px;
+16:09:25 144:000 > height: 8rem;
+16:09:25 145:000 > margin-right: -1px;
+16:09:25 146:000 > margin-top: -1px;
+16:09:25 147:000 > padding: 0;
+16:09:25 148:000 > text-align: center;
+16:09:25 149:000 > width: 8rem;
+16:09:25 150:000 > color: var(--dark-purple);
+16:09:25 151:000 > font-family: var(--game-font);
+
+16:09:25 152:000 > }
+16:09:25 154:000 > .square:focus {
+16:09:25 155:000 > outline: none;
+
+16:09:25 156:000 > }
+16:09:26 158:000 > .game {
+16:09:26 159:000 > display: grid;
+16:09:26 160:000 > grid-template-columns: repeat(2, 1fr);
+16:09:26 161:000 > max-width: 1200px;
+16:09:26 162:000 > width: 100%;
+16:09:26 163:000 > align-items: center;
+16:09:26 164:000 > justify-content: space-between;
+
+16:09:26 165:000 > }
+16:09:26 167:000 > .friends {
+16:09:26 168:000 > display: flex;
+16:09:26 169:000 > justify-items: space-between;
+16:09:26 170:000 > max-width: 35rem;
+16:09:26 171:000 > width: 100%;
+16:09:26 172:000 > height: auto;
+
+16:09:26 173:000 > }
+16:09:26 175:000 > .friends img {
+16:09:26 176:000 > height: 22rem;
+16:09:26 177:000 > margin-right: 20px;
+
+16:09:26 178:000 > }
+16:09:26 181:000 > .game img {
+16:09:26 182:000 > max-width: 35rem;
+16:09:26 183:000 > width: 100%;
+16:09:26 184:000 > position: relative;
+16:09:26 185:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+16:09:26 186:000 > object-fit: contain;
+16:09:26 187:000 > min-width: 20rem;
+16:09:26 188:000 > margin: 0 auto;
+
+16:09:26 189:000 > }
+16:09:26 191:000 > .game-info {
+16:09:26 192:000 > position: absolute;
+
+16:09:26 193:000 > }
+16:09:26 195:000 > .game-information {
+16:09:26 196:000 > position: relative;
+
+16:09:26 197:000 > }
+16:09:26 199:000 > .player-x {
+16:09:27 200:000 > margin-left: 3rem;
+
+16:09:27 201:000 > }
+16:09:27 203:000 > .player-o {
+16:09:27 204:000 > margin-left: 23rem;
+16:09:27 205:000 > /* margin-top: -3rem; */
+
+16:09:27 206:000 > }
+16:09:27 208:000 > .player-x,
+16:09:27 209:000 > .player-o {
+16:09:27 210:000 > position: absolute;
+16:09:27 211:000 > left: 500px; /*muevo los globos a la derecha*/
+16:09:29 212:000 > top: -152px;
+16:09:29 213:000 > transform: translatey(0px);
+16:09:29 214:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:09:29 215:000 > animation: float 5s ease-in-out infinite;
+16:09:29 216:000 > mix-blend-mode: multiply;
+16:09:29 217:000 > text-align: center;
+16:09:29 218:000 > letter-spacing: 1px;
+16:09:29 219:000 > color: var(--dark-purple);
+16:09:29 220:000 > padding: 1rem 3rem;
+16:09:29 221:000 > border-radius: 11px;
+16:09:29 222:000 > width: max-content;
+16:09:29 223:000 > box-shadow: 10px 10px var(--dark-blue);
+16:09:29 224:000 > font-size: 2vw;
+16:09:29 225:000 > background-color: var(--light-grey);
+16:09:29 226:000 > font-family: var(--speech-font);
+
+16:09:29 227:000 > }
+16:09:30 229:000 > .player-x:after,
+16:09:30 230:000 > .player-o:after {
+16:09:30 231:000 > transform: translatey(0px);
+16:09:30 232:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:09:30 233:000 > animation: float2 5s ease-in-out infinite;
+16:09:30 234:000 > content: ".";
+16:09:30 235:000 > text-align: left;
+16:09:30 236:000 > font-size: 4vw;
+16:09:30 237:000 > width: 55px;
+16:09:30 238:000 > height: 11px;
+16:09:30 239:000 > line-height: 10px;
+16:09:30 240:000 > border-radius: 11px;
+16:09:30 241:000 > background-color: var(--light-grey);
+16:09:30 242:000 > position: absolute;
+16:09:30 243:000 > display: block;
+16:09:30 244:000 > bottom: -20px;
+16:09:30 245:000 > left: 0;
+16:09:30 246:000 > box-shadow: 12px 12px var(--dark-blue);
+16:09:30 247:000 > z-index: -2;
+
+16:09:30 248:000 > }
+16:09:30 250:000 > @-webkit-keyframes float {
+16:09:30 252:000 > transform: translatey(0px);
+16:09:30 251:000 > 0% {
+
+16:09:30 253:000 > }
+16:09:30 254:000 > 50% {
+16:09:30 255:000 > transform: translatey(-5px);
+
+16:09:30 256:000 > }
+16:09:30 257:000 > 100% {
+16:09:30 258:000 > transform: translatey(0px);
+
+16:09:30 259:000 > }
+
+16:09:30 260:000 > }
+16:09:30 262:000 > @keyframes float {
+16:09:30 263:000 > 0% {
+16:09:30 264:000 > transform: translatey(0px);
+
+16:09:30 265:000 > }
+16:09:30 266:000 > 50% {
+16:09:30 267:000 > transform: translatey(-5px);
+
+16:09:30 268:000 > }
+16:09:30 269:000 > 100% {
+16:09:30 270:000 > transform: translatey(0px);
+
+16:09:30 271:000 > }
+
+16:09:30 272:000 > }
+16:09:30 273:000 > @-webkit-keyframes float2 {
+16:09:30 274:000 > 0% {
+16:09:30 275:000 > line-height: 30px;
+16:09:30 276:000 > transform: translatey(0px);
+
+16:09:30 277:000 > }
+16:09:31 279:000 > transform: translatey(-20px);
+
+16:09:31 280:000 > }
+16:09:31 278:000 > 55% {
+16:09:31 281:000 > 60% {
+16:09:31 282:000 > line-height: 10px;
+
+16:09:31 283:000 > }
+16:09:31 284:000 > 100% {
+16:09:31 285:000 > line-height: 30px;
+16:09:31 286:000 > transform: translatey(0px);
+
+16:09:31 287:000 > }
+
+16:09:31 288:000 > }
+16:09:31 289:000 > @keyframes float2 {
+16:09:31 290:000 > 0% {
+16:09:31 291:000 > line-height: 30px;
+16:09:31 292:000 > transform: translatey(0px);
+
+16:09:31 293:000 > }
+16:09:31 294:000 > 55% {
+16:09:31 295:000 > transform: translatey(-5px);
+
+16:09:31 296:000 > }
+16:09:31 297:000 > 60% {
+16:09:31 298:000 > line-height: 10px;
+
+16:09:31 299:000 > }
+16:09:31 300:000 > 100% {
+16:09:31 301:000 > line-height: 30px;
+16:09:31 302:000 > transform: translatey(0px);
+
+16:09:31 303:000 > }
+
+16:09:31 304:000 > }
+16:09:31 306:000 > @media (hover: hover) {
+16:09:31 307:000 > .restart:hover, .rules:hover {
+16:09:31 308:000 > position: absolute;
+16:09:31 309:000 > left: 5000px;
+16:09:31 310:000 > transition: all ease-in-out 0.3s;
+16:09:31 311:000 > background-color: var(--dark-blue);
+16:09:31 312:000 > border-color: var(--dark-blue);
+
+16:09:31 313:000 > }
+
+16:09:31 314:000 > }
+16:09:31 316:000 > @media screen and (max-width: 900px) {
+16:09:31 317:000 > .game {
+16:09:31 318:000 > grid-template-columns: 1fr;
+16:09:31 319:000 > margin-bottom: 3rem;
+
+16:09:31 320:000 > }
+
+16:09:31 321:000 > }
+16:09:31 323:000 > .title {
+16:09:31 324:000 > display: flex;
+16:09:31 325:000 > flex-direction: column;
+
+16:09:31 326:000 > }
+16:09:31 328:000 > .title h1 {
+16:09:31 329:000 > z-index: 1;
+16:09:31 330:000 > position: relative;
+16:09:32 331:000 > top: -150px;
+16:09:32 332:000 > padding-bottom: 20px;
+
+16:09:32 333:000 > }
+16:09:32 335:000 > .title .shadow{
+16:09:32 336:000 > background: rgb(251, 255, 0);
+16:09:32 338:000 > height: 6vw;
+16:09:32 337:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:09:32 340:000 > z-index: 0;
+16:09:32 339:000 > width: 100%;
+16:09:32 341:000 > position: relative;
+16:09:32 342:000 > top: -20px; /* baja la sombra naranja un poco */
+
+16:09:32 343:000 > }
+16:09:32 345:000 > .game-info {
+16:09:32 347:000 > flex-direction: column;
+16:09:32 346:000 > display: flex;
+16:09:32 348:000 > justify-items: center;
+
+16:09:32 349:000 > }
+16:09:32 351:000 > .rules-container {
+16:09:32 352:000 > display: flex;
+16:09:32 353:000 > justify-content: center;
+16:09:32 354:000 > margin-top: 30px;
+16:09:32 359:000 > .rules {
+16:09:32 355:000 > /* position: relative;
+
+16:09:32 357:000 > }
+16:09:32 356:000 > top: -10px; */
+16:09:32 360:000 > position: static; /* o lo que prefieras */
+16:09:32 361:000 > left: auto;
+16:09:32 363:000 > background-color: #ffb300;
+16:09:32 362:000 > margin-top: 0;
+16:09:32 364:014 > border: 2px solid #222;
+16:09:32 363:028 > color: #222;
+16:09:32 366:023 > font-size: 1.2rem;
+16:09:32 365:025 > padding: 0.7rem 2rem;
+16:09:32 367:020 > border-radius: 8px;
+16:09:32 370:018 > transition: background 0.2s;
+16:09:32 369:034 > cursor: pointer;
+16:09:32 368:021 > font-family: var(--speech-font);
+16:09:32 375:028 > color: #000;
+
+16:09:32 371:030 > }
+16:09:32 374:014 > background-color: #ffe066;
+
+16:09:32 376:014 > }
+16:09:32 373:000 > .rules:hover {
+16:09:37 360:012 > static; /* o lo que prefieras */
+  left: auto;
+  margin-top: 0;
+  background-color: #ffb300;
+  color: #222;
+  border: 2px solid #222;
+  padding: 0.7rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.rules:hover {
+  background-color: #ffe066;
+  color: #000;
+
+16:09:41 360:012 > a
+16:09:41 360:013 > ab
+16:09:41 360:014 > abs
+16:09:42 360:012 > absolute
+
+16:09:58 361:008 > 5
+16:09:59 361:000 > left: 500px; /*muevo el boton a la derecha*/
+16:11:00 360:002 > position: absolute;
+    left: 5000px;
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+16:11:12 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:11:50 077:008 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+              <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+                  <button className="rules">Reglas del juego</button>
+              </a>
+            </div>
+
+16:12:05 081:010 > <
+16:12:14 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:12:30 360:014 > a
+16:12:30 360:015 > au
+16:12:35 360:014 > absolute
+
+16:12:39 361:010 > a
+16:12:40 361:010 > auto
+16:13:14 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:13:21 076:010 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+          <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+            <button className="rules">Reglas del juego</button>
+          </a>
+        </div>
+16:13:59 082:000 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+          <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+            <button className="rules">Reglas del juego</button>
+          </a>
+        </div>
+
+16:13:59 081:010 > <
+16:13:59 076:012 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+              <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+                  <button className="rules">Reglas del juego</button>
+              </a>
+            </div>
+16:13:59 078:016 > <button>Reglas del juego</button>
+16:14:08 076:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">  
+            <button> reglas del juego </button> 
+            </a>
+16:14:08 077:048 > /*aniado las reglas del juego*/
+16:14:08 077:000 > <button> reglas del juego </button> /*aniado las
+16:14:16 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-14-23-29.txt
+----------------------------------------
+16:14:17 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-15-15-45.txt
+----------------------------------------
+16:14:19 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-14-23-29.txt
+----------------------------------------
+16:14:23 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-15-15-45.txt
+----------------------------------------
+16:14:28 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-14-23-29.txt
+----------------------------------------
+16:14:48 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\settings.json
+----------------------------------------
+16:15:13 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-15-15-45.txt
+----------------------------------------
+16:15:15 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:15:25 000:000 > import React from 'react'
+16:15:25 001:000 > import ReactDOM from 'react-dom/client'
+16:15:25 002:000 > import './index.css'
+16:15:25 003:000 > import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+16:15:25 004:000 > import calculateWinner from './helpers/calculateWinner'
+16:15:25 005:000 > import Board from './components/board/Board'
+16:15:25 006:000 > import GameInfo from './components/game-info/GameInfo'
+16:15:25 008:000 > class Game extends React.Component {
+16:15:25 009:000 > constructor(props) {
+16:15:25 010:000 > super(props)
+16:15:25 011:000 > this.state = {
+16:15:25 012:000 > history: [
+
+16:15:25 013:000 > {
+16:15:25 014:000 > squares: Array(9).fill(null),
+16:15:25 015:000 > },
+16:15:25 016:000 > ],
+16:15:25 017:000 > stepNumber: 0,
+16:15:25 018:000 > xIsNext: true,
+
+16:15:25 019:000 > }
+
+16:15:25 020:000 > }
+16:15:25 022:000 > handleClick(i) {
+16:15:25 023:000 > const history = this.state.history.slice(0, this.state.stepNumber + 1)
+16:15:25 024:000 > const current = history[history.length - 1]
+16:15:26 025:000 > const squares = current.squares.slice()
+16:15:26 026:000 > if (calculateWinner(squares) || squares[i]) {
+16:15:26 027:000 > return
+
+16:15:26 028:000 > }
+16:15:26 029:000 > squares[i] = this.state.xIsNext ? 'X' : 'O'
+16:15:26 030:000 > this.setState({
+16:15:26 031:000 > history: history.concat([
+
+16:15:26 032:000 > {
+16:15:26 033:000 > squares: squares,
+16:15:26 034:000 > },
+16:15:26 035:000 > ]),
+16:15:26 036:000 > stepNumber: history.length,
+16:15:26 037:000 > xIsNext: !this.state.xIsNext,
+16:15:26 038:000 > })
+
+16:15:26 039:000 > }
+16:15:26 041:000 > jumpTo(step) {
+16:15:26 042:000 > console.log(step)
+16:15:26 043:000 > this.setState({
+16:15:26 044:000 > stepNumber: step,
+16:15:26 045:000 > xIsNext: step % 2 === 0,
+16:15:26 046:000 > })
+
+16:15:26 047:000 > }
+16:15:26 049:000 > render() {
+16:15:26 050:000 > const history = this.state.history
+16:15:26 051:000 > const current = history[this.state.stepNumber]
+16:15:26 052:000 > const winner = calculateWinner(current.squares)
+16:15:26 053:000 > let status
+16:15:26 054:000 > if (winner) {
+16:15:26 055:000 > status = 'Winner: ' + winner
+16:15:26 056:000 > } else {
+16:15:26 057:000 > status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+
+16:15:26 058:000 > }
+16:15:26 059:000 > return (
+16:15:26 060:000 > <React.Fragment data-c2c="index.js|React.Fragment#41" >
+16:15:26 061:000 > <div data-c2c="index.js|div#37"  className="title">
+16:15:26 062:000 > <div data-c2c="index.js|div#38"  className="shadow"></div>
+16:15:26 063:000 > <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+16:15:26 064:000 > </div>
+16:15:26 065:000 > <section data-c2c="index.js|section#40"  className="game">
+16:15:26 066:000 > <GameInfo
+16:15:26 068:000 > winner={winner}
+16:15:26 069:000 > xIsNext={this.state.xIsNext}
+16:15:26 070:000 > />
+16:15:26 067:000 > status={status}
+16:15:26 071:000 > <Board
+16:15:26 072:000 > squares={current.squares}
+16:15:26 074:000 > jumpTo={(i) => this.jumpTo(i)}
+16:15:26 075:000 > />
+16:15:26 073:000 > onClick={(i) => this.handleClick(i)}
+16:15:26 078:000 > <button className="rules">Reglas del juego</button>
+16:15:26 076:000 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+16:15:26 079:000 > </a>
+16:15:26 077:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+
+16:15:26 083:000 > )
+16:15:26 081:000 > </section>
+16:15:26 080:000 > </div>
+16:15:26 082:000 > </React.Fragment>
+16:15:26 090:000 > <Route path="/" element={<Game />} />
+16:15:26 087:000 > const root = ReactDOM.createRoot(document.getElementById('root'))
+16:15:26 088:000 > root.render(<Router basename={process.env.REACT_APP_URI}>
+
+16:15:26 084:000 > }
+
+16:15:26 085:000 > }
+16:15:26 089:000 > <Routes>
+16:15:26 091:011 > </Router>)
+16:15:26 091:000 > </Routes>
+16:15:36 000:000 > import React from 'react'
+import ReactDOM from 'react-dom/client'
+import './index.css'
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import calculateWinner from './helpers/calculateWinner'
+import Board from './components/board/Board'
+import GameInfo from './components/game-info/GameInfo'
+
+class Game extends React.Component {
+  constructor(props) {
+    super(props)
+    this.state = {
+      history: [
+        {
+          squares: Array(9).fill(null),
+        },
+      ],
+      stepNumber: 0,
+      xIsNext: true,
+    }
+  }
+
+  handleClick(i) {
+    const history = this.state.history.slice(0, this.state.stepNumber + 1)
+    const current = history[history.length - 1]
+    const squares = current.squares.slice()
+    if (calculateWinner(squares) || squares[i]) {
+      return
+    }
+    squares[i] = this.state.xIsNext ? 'X' : 'O'
+    this.setState({
+      history: history.concat([
+        {
+          squares: squares,
+        },
+      ]),
+      stepNumber: history.length,
+      xIsNext: !this.state.xIsNext,
+    })
+  }
+
+  jumpTo(step) {
+    console.log(step)
+    this.setState({
+      stepNumber: step,
+      xIsNext: step % 2 === 0,
+    })
+  }
+
+  render() {
+    const history = this.state.history
+    const current = history[this.state.stepNumber]
+    const winner = calculateWinner(current.squares)
+    let status
+    if (winner) {
+      status = 'Winner: ' + winner
+    } else {
+      status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+    }
+    return (
+      <React.Fragment data-c2c="index.js|React.Fragment#41" >
+        <div data-c2c="index.js|div#37"  className="title">
+          <div data-c2c="index.js|div#38"  className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+        </div>
+        <section data-c2c="index.js|section#40"  className="game">
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+            <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">  
+            <button> reglas del juego </button> /*aniado las
+            </a> 
+        </section>
+      </React.Fragment>
+    )
+  }
+}
+
+const root = ReactDOM.createRoot(document.getElementById('root'))
+root.render(<Router basename={process.env.REACT_APP_URI}>
+  <Routes>
+    <Route path="/" element={<Game />} />
+  </Routes>
+</Router>)
+16:15:50 076:012 > // ...existing code...
+<div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+  <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+    <button className="rules">Reglas del juego</button>
+  </a>
+</div>
+// ...existing code...
+16:15:51 076:012 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea">  
+            <button> reglas del juego </button> /*aniado las
+            </a>
+16:15:58 000:000 > import React from 'react'
+16:15:58 001:000 > import ReactDOM from 'react-dom/client'
+16:15:58 002:000 > import './index.css'
+16:15:58 003:000 > import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+16:15:58 004:000 > import calculateWinner from './helpers/calculateWinner'
+16:15:58 005:000 > import Board from './components/board/Board'
+16:15:58 006:000 > import GameInfo from './components/game-info/GameInfo'
+16:15:59 008:000 > class Game extends React.Component {
+16:15:59 009:000 > constructor(props) {
+16:15:59 010:000 > super(props)
+16:15:59 011:000 > this.state = {
+16:15:59 012:000 > history: [
+
+16:15:59 013:000 > {
+16:15:59 014:000 > squares: Array(9).fill(null),
+16:15:59 015:000 > },
+16:15:59 016:000 > ],
+16:15:59 017:000 > stepNumber: 0,
+16:15:59 018:000 > xIsNext: true,
+
+16:15:59 019:000 > }
+
+16:15:59 020:000 > }
+16:15:59 022:000 > handleClick(i) {
+16:15:59 023:000 > const history = this.state.history.slice(0, this.state.stepNumber + 1)
+16:15:59 024:000 > const current = history[history.length - 1]
+16:15:59 025:000 > const squares = current.squares.slice()
+16:15:59 026:000 > if (calculateWinner(squares) || squares[i]) {
+16:15:59 027:000 > return
+
+16:15:59 028:000 > }
+16:15:59 029:000 > squares[i] = this.state.xIsNext ? 'X' : 'O'
+16:15:59 030:000 > this.setState({
+16:15:59 031:000 > history: history.concat([
+
+16:15:59 032:000 > {
+16:15:59 033:000 > squares: squares,
+16:15:59 034:000 > },
+16:15:59 035:000 > ]),
+16:15:59 036:000 > stepNumber: history.length,
+16:15:59 037:000 > xIsNext: !this.state.xIsNext,
+16:15:59 038:000 > })
+
+16:15:59 039:000 > }
+16:15:59 041:000 > jumpTo(step) {
+16:15:59 042:000 > console.log(step)
+16:15:59 043:000 > this.setState({
+16:15:59 044:000 > stepNumber: step,
+16:15:59 045:000 > xIsNext: step % 2 === 0,
+16:15:59 046:000 > })
+
+16:15:59 047:000 > }
+16:15:59 049:000 > render() {
+16:15:59 050:000 > const history = this.state.history
+16:15:59 051:000 > const current = history[this.state.stepNumber]
+16:15:59 052:000 > const winner = calculateWinner(current.squares)
+16:15:59 053:000 > let status
+16:15:59 054:000 > if (winner) {
+16:15:59 055:000 > status = 'Winner: ' + winner
+16:15:59 056:000 > } else {
+16:15:59 057:000 > status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+
+16:15:59 058:000 > }
+16:15:59 059:000 > return (
+16:15:59 060:000 > <React.Fragment data-c2c="index.js|React.Fragment#41" >
+16:16:00 061:000 > <div data-c2c="index.js|div#37"  className="title">
+16:16:00 062:000 > <div data-c2c="index.js|div#38"  className="shadow"></div>
+16:16:00 063:000 > <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+16:16:00 064:000 > </div>
+16:16:00 068:000 > winner={winner}
+16:16:00 067:000 > status={status}
+16:16:00 065:000 > <section data-c2c="index.js|section#40"  className="game">
+16:16:00 070:000 > />
+16:16:00 066:000 > <GameInfo
+16:16:00 069:000 > xIsNext={this.state.xIsNext}
+16:16:00 071:000 > <Board
+16:16:00 072:000 > squares={current.squares}
+16:16:00 074:000 > jumpTo={(i) => this.jumpTo(i)}
+16:16:00 076:000 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+16:16:00 075:000 > />
+16:16:00 073:000 > onClick={(i) => this.handleClick(i)}
+16:16:00 077:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target="_blank" rel="noopener noreferrer">
+16:16:00 078:000 > <button className="rules">Reglas del juego</button>
+16:16:00 079:000 > </a>
+16:16:00 080:000 > </div>
+16:16:00 081:000 > </section>
+16:16:00 082:000 > </React.Fragment>
+
+16:16:00 083:000 > )
+
+16:16:00 084:000 > }
+
+16:16:00 085:000 > }
+16:16:00 087:000 > const root = ReactDOM.createRoot(document.getElementById('root'))
+16:16:00 088:000 > root.render(<Router basename={process.env.REACT_APP_URI}>
+16:16:00 089:000 > <Routes>
+16:16:00 090:000 > <Route path="/" element={<Game />} />
+16:16:00 091:000 > </Routes>
+16:16:00 091:011 > </Router>)
+16:16:06 079:000 > </div>
+16:16:06 077:019 > className="rules">Reglas
+16:16:06 076:070 > target="_blank" rel="noopener noreferrer">
+16:16:06 076:000 > <div style={{ width: "100%", display: "flex", justifyContent: "center", marginTop: "2rem" }}>
+16:16:11 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:16:13 356:013 > */
+16:16:13 355:002 > /*
+
+16:16:13 361:010 > a
+16:16:14 361:010 > 50px
+
+16:16:14 360:014 > a
+16:16:14 360:015 > au
+16:16:14 360:014 > absolute
+
+16:16:14 361:011 > 0
+16:16:14 361:012 > 00
+16:16:14 360:002 > position: absolute; 
+  left: 500px; /*muevo el boton a la derecha*/
+  margin-top: 0;
+  background-color: #ffb300;
+  color: #222;
+  border: 2px solid #222;
+  padding: 0.7rem 2rem;
+  font-size: 1.2rem;
+  border-radius: 8px;
+  font-family: var(--speech-font);
+  cursor: pointer;
+  transition: background 0.2s;
+16:16:14 374:000 > .rules:hover {
+  background-color: #ffe066;
+  color: #000;
+}
+16:16:14 361:000 > left: 5;
+16:16:14 361:008 > auto
+16:16:14 360:022 > /* o lo que prefieras */
+16:16:14 360:012 > abs
+16:16:14 360:012 > static
+
+16:16:14 363:000 > }
+16:16:14 362:000 > text-decoration: none;
+16:16:14 361:000 > left: 500px; /*muevo el boton a la derecha*/
+16:16:14 360:000 > position: absolute;
+16:16:14 361:000 > left: 500;
+16:16:14 361:002 > lef
+16:16:14 360:012 > ab
+16:16:14 360:012 > relative
+
+16:16:16 308:004 > p
+16:16:17 318:000 > position: absolute;
+    left: 5000px;
+
+16:16:17 318:014 > a
+16:16:17 318:004 > pos
+16:16:17 318:004 > m
+16:16:17 318:004 > lef
+16:16:17 357:000 > .rules {
+  text-decoration: none;
+}
+
+.rules-button {
+  position: relative;
+  background-color: #ff0000;
+  color: rgb(255, 0, 0);
+  border: none;
+  padding: 10px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.rules-button:hover {
+  background-color: #ef0909;
+}
+16:16:24 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:16:47 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:16:52 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:17:05 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:17:09 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-14-23-29.txt
+----------------------------------------
+16:17:13 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:17:29 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:17:46 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:17:54 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\.vscode\.logs\25-10-14-23-29.txt
+----------------------------------------
+16:18:03 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+16:18:20 359:000 > }
+16:18:28 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+16:19:16 075:011 > >
+16:21:16 000:000 > // ...existing code...
+        <section data
+16:21:16 001:021 > -c2c=
+16:21:16 001:026 > "index.js|section#40"  className
+16:21:16 001:058 > ="game">
+          <GameInfo
+            status={status}
+16:21:16 003:027 > winner={winner}
+            xIsNext=
+16:21:16 005:020 > {this.state.xIsNext}
+          />
+          <Board
+16:21:17 007:016 > squares={current.squares}
+16:21:17 008:037 > onClick={(i)
+16:21:17 009:024 > => this.handleClick(i)}
+            jumpTo
+16:21:17 010:018 > ={(i) =
+16:21:17 010:025 > > this.jumpTo(i)}
+          />
+          {/*
+16:21:17 012:013 > Botón "Reglas
+16:21:17 012:027 > del juego" debajo
+16:21:17 012:045 > de los astronautas
+16:21:17 012:064 > */}
+          <div className
+16:21:17 013:024 > ="rules-
+16:21:17 013:032 > container">
+            <a
+              href
+16:21:17 015:018 > ="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+              target
+16:21:17 016:020 > ="_blank"
+              rel="noopener noreferrer"
+              className="rules"
+            >
+              Reglas del juego
+            </a>
+          </div>
+        </section>
+// ...existing code...
+16:21:18 000:000 > // ...existing code...
+        <section data-c2c="index.js|section#40"  className="game">
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          {/* Botón "Reglas del juego" debajo de los astronautas */}
+          <div className="rules-container">
+            <a
+              href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rules"
+            >
+              Reglas
+16:21:18 020:020 > del juego
+            </a>
+          </div>
+        </section>
+16:21:18 023:018 > // ...existing
+16:21:18 024:014 > code...
+16:21:30 000:000 > import React from 'react'
+16:21:30 001:000 > import ReactDOM from 'react-dom/client'
+16:21:30 002:000 > import './index.css'
+16:21:30 003:000 > import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+16:21:30 004:000 > import calculateWinner from './helpers/calculateWinner'
+16:21:30 005:000 > import Board from './components/board/Board'
+16:21:30 006:000 > import GameInfo from './components/game-info/GameInfo'
+16:21:30 008:000 > class Game extends React.Component {
+16:21:30 009:000 > constructor(props) {
+16:21:30 010:000 > super(props)
+16:21:30 011:000 > this.state = {
+16:21:30 012:000 > history: [
+
+16:21:30 013:000 > {
+16:21:30 014:000 > squares: Array(9).fill(null),
+16:21:30 015:000 > },
+16:21:30 016:000 > ],
+16:21:30 017:000 > stepNumber: 0,
+16:21:30 018:000 > xIsNext: true,
+
+16:21:30 019:000 > }
+
+16:21:30 020:000 > }
+16:21:30 022:000 > handleClick(i) {
+16:21:30 023:000 > const history = this.state.history.slice(0, this.state.stepNumber + 1)
+16:21:30 024:000 > const current = history[history.length - 1]
+16:21:31 025:000 > const squares = current.squares.slice()
+16:21:31 026:000 > if (calculateWinner(squares) || squares[i]) {
+16:21:31 027:000 > return
+
+16:21:31 028:000 > }
+16:21:31 029:000 > squares[i] = this.state.xIsNext ? 'X' : 'O'
+16:21:31 030:000 > this.setState({
+16:21:31 031:000 > history: history.concat([
+
+16:21:31 032:000 > {
+16:21:31 033:000 > squares: squares,
+16:21:31 034:000 > },
+16:21:31 035:000 > ]),
+16:21:31 036:000 > stepNumber: history.length,
+16:21:31 037:000 > xIsNext: !this.state.xIsNext,
+16:21:31 038:000 > })
+
+16:21:31 039:000 > }
+16:21:31 041:000 > jumpTo(step) {
+16:21:31 042:000 > console.log(step)
+16:21:31 043:000 > this.setState({
+16:21:31 044:000 > stepNumber: step,
+16:21:31 045:000 > xIsNext: step % 2 === 0,
+16:21:31 046:000 > })
+
+16:21:31 047:000 > }
+16:21:31 049:000 > render() {
+16:21:31 050:000 > const history = this.state.history
+16:21:31 051:000 > const current = history[this.state.stepNumber]
+16:21:31 052:000 > const winner = calculateWinner(current.squares)
+16:21:31 053:000 > let status
+16:21:31 054:000 > if (winner) {
+16:21:31 055:000 > status = 'Winner: ' + winner
+16:21:31 056:000 > } else {
+16:21:31 057:000 > status = 'Next player: ' + (this.state.xIsNext ? 'X' : 'O')
+
+16:21:31 058:000 > }
+16:21:31 059:000 > return (
+16:21:31 060:000 > <React.Fragment data-c2c="index.js|React.Fragment#41" >
+16:21:31 061:000 > <div data-c2c="index.js|div#37"  className="title">
+16:21:31 062:000 > <div data-c2c="index.js|div#38"  className="shadow"></div>
+16:21:31 064:000 > </div>
+16:21:31 065:000 > <section data-c2c="index.js|section#40"  className="game">
+16:21:31 066:000 > <GameInfo
+16:21:31 063:000 > <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+16:21:31 067:000 > status={status}
+16:21:31 069:000 > xIsNext={this.state.xIsNext}
+16:21:31 068:000 > winner={winner}
+16:21:31 070:000 > />
+16:21:31 071:000 > <Board
+16:21:31 072:000 > squares={current.squares}
+16:21:31 073:000 > onClick={(i) => this.handleClick(i)}
+16:21:31 075:000 > />
+16:21:31 076:000 > {/* Botón "Reglas del juego" debajo de los astronautas */}
+16:21:31 074:000 > jumpTo={(i) => this.jumpTo(i)}
+16:21:31 077:000 > <div className="rules-container">
+16:21:31 078:000 > <a
+16:21:31 079:000 > href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+16:21:31 080:000 > target="_blank"
+16:21:31 081:000 > rel="noopener noreferrer"
+16:21:31 082:000 > className="rules"
+
+16:21:31 083:000 > >
+16:21:31 084:000 > Reglas del juego
+16:21:31 085:000 > </a>
+16:21:31 086:000 > </div>
+16:21:31 087:000 > </section>
+16:21:32 088:000 > </React.Fragment>
+
+16:21:32 088:023 > )
+
+16:21:32 089:005 > }
+
+16:21:32 090:003 > }
+16:21:32 092:000 > const root = ReactDOM.createRoot(document.getElementById('root'))
+16:21:32 093:065 > root.render(<Router basename={process.env.REACT_APP_URI}>
+16:21:32 094:057 > <Routes>
+16:21:32 095:010 > <Route path="/" element={<Game />} />
+16:21:32 096:041 > </Routes>
+16:21:32 097:011 > </Router>)
+16:21:49 076:000 > {/* Botón "Reglas del juego" debajo de los astronautas */}
+          <div className="rules-container">
+            <a
+              href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rules"
+            >
+              Reglas del juego
+            </a>
+          </div>
+16:21:55 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:22:00 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:22:50 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:23:42 000:000 > .rules-container {
+  display:
+16:23:42 001:010 > flex;
+16:23:42 001:016 > justify-content: center;
+16:23:42 002:026 > margin
+
+16:23:42 003:008 > -
+16:23:42 003:009 > top: 30px;
+16:23:42 003:019 > }
+
+.rules
+16:23:43 006:006 > {
+  display:
+16:23:43 007:010 > inline-
+16:23:43 007:018 > block;
+16:23:43 007:024 > background-
+16:23:43 008:013 > color: var(--
+16:23:43 008:026 > dark
+
+16:23:43 008:030 > -
+16:23:43 008:031 > purple);
+16:23:43 008:039 > color:
+16:23:43 009:008 > var(--white);
+16:23:43 009:022 > border: 1px
+16:23:43 010:013 > solid var(--
+16:23:43 010:026 > dark-
+16:23:43 010:031 > purple);
+  border-
+16:23:44 011:009 > radius: 5px;
+  padding:
+16:23:44 012:010 > 0.5rem 4rem;
+  font
+
+16:23:44 013:006 > -
+16:23:44 013:007 > family:
+16:23:44 013:014 > var(
+16:23:44 013:019 > --
+16:23:44 013:021 > speech-
+16:23:44 013:028 > font);
+  font
+
+16:23:44 014:006 > -
+16:23:44 014:007 > weight: 400;
+16:23:44 014:019 > font-
+16:23:44 015:007 > size: 1rem;
+  text
+16:23:44 016:006 > -align: center;
+16:23:44 016:021 > text
+16:23:45 017:006 > -decoration:
+16:23:45 017:018 > none;
+  cursor:
+16:23:45 018:009 > pointer;
+16:23:45 018:018 > transition: background
+16:23:45 019:024 > 0.3s, border
+16:23:45 019:037 > 0.3s, color
+16:23:45 019:049 > 0.3s;
+  box-
+16:23:45 020:006 > shadow: 0 2px 8px rgba(18,22,75,0.08);
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+  border-color: var(--dark-blue);
+  color: var(--white);
+}
+16:23:45 000:000 > // ...dentro del render() de Game...
+<div className="rules-container">
+  <a
+    href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="rules"
+  >
+    Reglas del juego
+  </a>
+</div>
+16:23:45 000:000 > .rules-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+.rules {
+  display: inline-block;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  border: 1px solid var(--dark-purple);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+}
+
+.rules:hover {
+16:23:45 023:014 > background-color: var(
+16:23:45 024:024 > --dark-
+16:23:45 024:031 > blue);
+  border-
+16:23:45 025:009 > color: var(--
+16:23:45 025:022 > dark-blue);
+  color:
+16:23:45 026:008 > var(--white);
+}
+16:23:46 000:000 > // ...dentro
+16:23:46 000:012 > del render() de Game...
+16:23:46 000:036 > <div className=
+16:23:46 001:015 > "rules-container">
+  <a
+16:23:46 002:004 > href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+    target
+16:23:46 004:010 > ="_blank"
+    rel
+16:23:46 005:007 > ="noopener noreferrer"
+    className
+16:23:46 006:013 > ="rules"
+  >
+16:23:46 007:003 > Reglas del juego
+  </a>
+16:23:46 009:006 > </div>
+16:24:03 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:24:04 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:24:04 003:000 > :root {
+16:24:04 004:000 > --game-font: "Seymour One", sans-serif;
+16:24:04 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:24:04 006:000 > --dark-purple: rgb(18, 22, 75);
+16:24:04 007:000 > --dark-blue: rgb(42, 118, 180);
+16:24:04 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:24:05 009:000 > --white: rgb(255, 255, 255);
+16:24:05 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:24:05 011:000 > }
+16:24:05 013:000 > *,
+16:24:05 014:000 > *::before,
+16:24:05 015:000 > *::after {
+16:24:05 016:000 > box-sizing: border-box;
+
+16:24:05 017:000 > }
+16:24:05 019:000 > * {
+16:24:05 020:000 > margin: 0;
+16:24:05 021:000 > padding: 0;
+
+16:24:05 022:000 > }
+16:24:05 023:000 > html {
+16:24:05 024:000 > min-height: 100%;
+
+16:24:05 025:000 > }
+16:24:05 026:000 > body {
+16:24:05 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:24:06 028:000 > scrollbar-width: none; /* for Firefox */
+16:24:06 029:000 > overflow-y: scroll;
+16:24:06 030:000 > line-height: 1.5;
+16:24:06 031:000 > -webkit-font-smoothing: antialiased;
+16:24:06 032:000 > height: 100vh;
+
+16:24:06 033:000 > }
+16:24:06 034:000 > body::-webkit-scrollbar {
+16:24:06 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:24:06 036:000 > }
+16:24:06 038:000 > img,
+16:24:06 039:000 > picture,
+16:24:06 040:000 > video,
+16:24:06 041:000 > canvas,
+16:24:06 042:000 > svg {
+16:24:06 043:000 > display: block;
+16:24:06 044:000 > max-width: 100%;
+
+16:24:06 045:000 > }
+16:24:06 046:000 > img {
+16:24:06 047:000 > display: block;
+
+16:24:06 048:000 > }
+16:24:06 050:000 > ul,
+16:24:06 051:000 > ol,
+16:24:06 052:000 > li {
+16:24:06 053:000 > padding: 0;
+16:24:06 054:000 > margin: 0;
+
+16:24:06 055:000 > }
+16:24:06 056:000 > input,
+16:24:06 057:000 > button,
+16:24:06 058:000 > textarea,
+16:24:06 059:000 > select {
+16:24:06 060:000 > font: inherit;
+
+16:24:06 061:000 > }
+16:24:06 062:000 > p,
+16:24:06 063:000 > h1,
+16:24:06 064:000 > h2,
+16:24:06 065:000 > h3,
+16:24:06 066:000 > h4,
+16:24:06 067:000 > h5,
+16:24:06 068:000 > h6 {
+16:24:06 069:000 > overflow-wrap: break-word;
+
+16:24:06 070:000 > }
+16:24:06 072:000 > #root,
+16:24:06 073:000 > #__next {
+16:24:07 074:000 > isolation: isolate;
+
+16:24:07 075:000 > }
+16:24:07 077:000 > main {
+16:24:07 078:000 > position: relative;
+16:24:07 079:000 > min-height: 100%;
+16:24:07 080:000 > background-color: var(--light-blue);
+16:24:07 081:000 > display: flex;
+16:24:07 082:000 > flex-direction: column;
+16:24:07 083:000 > align-items: center;
+16:24:07 084:000 > justify-content: center;
+16:24:07 085:000 > overflow: hidden;
+
+16:24:07 086:000 > }
+16:24:07 087:000 > h1 {
+16:24:07 088:000 > font-family: var(--game-font);
+16:24:07 089:000 > color: var(--dark-purple);
+16:24:07 090:000 > font-size: 6vw;
+16:24:07 091:000 > letter-spacing: 1px;
+16:24:07 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:24:07 093:000 > }
+16:24:07 094:000 > .game-board {
+16:24:07 095:000 > position: relative;
+16:24:07 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:24:07 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:24:07 098:000 > display: flex;
+16:24:07 099:000 > flex-direction: column;
+16:24:07 100:000 > align-items: center;
+16:24:07 101:000 > padding: 25px;
+16:24:07 102:000 > font-size: 30px;
+16:24:07 103:000 > font-weight: bold;
+16:24:07 104:000 > color: var(--white);
+16:24:07 105:000 > transition:
+16:24:07 106:000 > margin-top 0.3s ease,
+16:24:07 107:000 > margin-left 0.3s ease,
+16:24:07 108:000 > box-shadow 0.3s ease;
+16:24:07 109:000 > background: var(--light-blue);
+
+16:24:07 110:000 > }
+16:24:07 111:000 > .game-section {
+16:24:07 112:000 > display: flex;
+16:24:07 113:000 > flex-direction: column;
+16:24:07 114:000 > gap: 1rem;
+16:24:07 115:000 > align-items: center;
+
+16:24:07 116:000 > }
+16:24:07 117:000 > .restart, .rules {
+16:24:07 118:000 > position: absolute;
+16:24:07 119:000 > left: 180px; /*muevo el boton a la izquierda*/
+16:24:07 120:000 > margin-top: 400px; /*muevo el boton hacia abajo*/
+16:24:07 121:000 > background-color: transparent;
+16:24:07 122:000 > padding: 0.5rem 4rem;
+16:24:07 123:000 > cursor: pointer;
+16:24:08 124:000 > border: 1px solid var(--dark-purple);
+16:24:08 125:000 > background-color: var(--dark-purple);
+16:24:08 126:000 > color: var(--white);
+16:24:08 127:000 > font-family: var(--speech-font);
+16:24:08 128:000 > font-weight: 400;
+16:24:08 129:000 > border-radius: 5px;
+16:24:08 130:000 > transition: all ease-in-out 0.3s;
+
+16:24:08 131:000 > }
+16:24:08 132:000 > .status {
+16:24:08 133:000 > margin-bottom: 10px;
+
+16:24:08 134:000 > }
+16:24:08 136:000 > .square {
+16:24:08 137:000 > background: var(--white);
+16:24:08 138:000 > border: 10px solid var(--dark-purple);
+16:24:08 139:000 > cursor: pointer;
+16:24:08 140:000 > float: left;
+16:24:08 141:000 > font-size: 6vw;
+16:24:08 142:000 > font-weight: bold;
+16:24:08 143:000 > line-height: 34px;
+16:24:08 144:000 > height: 8rem;
+16:24:08 145:000 > margin-right: -1px;
+16:24:08 146:000 > margin-top: -1px;
+16:24:08 147:000 > padding: 0;
+16:24:08 148:000 > text-align: center;
+16:24:08 149:000 > width: 8rem;
+16:24:08 150:000 > color: var(--dark-purple);
+16:24:08 151:000 > font-family: var(--game-font);
+
+16:24:08 152:000 > }
+16:24:08 154:000 > .square:focus {
+16:24:08 155:000 > outline: none;
+
+16:24:08 156:000 > }
+16:24:08 158:000 > .game {
+16:24:08 159:000 > display: grid;
+16:24:09 160:000 > grid-template-columns: repeat(2, 1fr);
+16:24:09 161:000 > max-width: 1200px;
+16:24:09 162:000 > width: 100%;
+16:24:09 163:000 > align-items: center;
+16:24:09 164:000 > justify-content: space-between;
+
+16:24:09 165:000 > }
+16:24:09 167:000 > .friends {
+16:24:09 168:000 > display: flex;
+16:24:09 169:000 > justify-items: space-between;
+16:24:09 170:000 > max-width: 35rem;
+16:24:09 171:000 > width: 100%;
+16:24:09 172:000 > height: auto;
+
+16:24:09 173:000 > }
+16:24:09 175:000 > .friends img {
+16:24:09 176:000 > height: 22rem;
+16:24:09 177:000 > margin-right: 20px;
+
+16:24:09 178:000 > }
+16:24:09 181:000 > .game img {
+16:24:09 182:000 > max-width: 35rem;
+16:24:09 183:000 > width: 100%;
+16:24:09 184:000 > position: relative;
+16:24:09 185:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+16:24:09 186:000 > object-fit: contain;
+16:24:09 187:000 > min-width: 20rem;
+16:24:09 188:000 > margin: 0 auto;
+
+16:24:09 189:000 > }
+16:24:09 191:000 > .game-info {
+16:24:09 192:000 > position: absolute;
+
+16:24:09 193:000 > }
+16:24:09 195:000 > .game-information {
+16:24:09 196:000 > position: relative;
+
+16:24:09 197:000 > }
+16:24:09 199:000 > .player-x {
+16:24:09 200:000 > margin-left: 3rem;
+
+16:24:09 201:000 > }
+16:24:09 203:000 > .player-o {
+16:24:09 204:000 > margin-left: 23rem;
+16:24:09 205:000 > /* margin-top: -3rem; */
+16:24:09 209:000 > .player-o {
+
+16:24:09 206:000 > }
+16:24:09 208:000 > .player-x,
+16:24:09 212:000 > top: -152px;
+16:24:09 211:000 > left: 500px; /*muevo los globos a la derecha*/
+16:24:09 210:000 > position: absolute;
+16:24:09 213:000 > transform: translatey(0px);
+16:24:09 214:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:24:09 216:000 > mix-blend-mode: multiply;
+16:24:09 215:000 > animation: float 5s ease-in-out infinite;
+16:24:09 217:000 > text-align: center;
+16:24:09 218:000 > letter-spacing: 1px;
+16:24:09 219:000 > color: var(--dark-purple);
+16:24:09 220:000 > padding: 1rem 3rem;
+16:24:09 223:000 > box-shadow: 10px 10px var(--dark-blue);
+16:24:09 224:000 > font-size: 2vw;
+16:24:09 222:000 > width: max-content;
+16:24:09 221:000 > border-radius: 11px;
+16:24:09 225:000 > background-color: var(--light-grey);
+
+16:24:09 227:000 > }
+16:24:09 226:000 > font-family: var(--speech-font);
+16:24:09 229:000 > .player-x:after,
+16:24:09 230:000 > .player-o:after {
+16:24:09 231:000 > transform: translatey(0px);
+16:24:09 232:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:24:09 233:000 > animation: float2 5s ease-in-out infinite;
+16:24:09 234:000 > content: ".";
+16:24:09 235:000 > text-align: left;
+16:24:09 236:000 > font-size: 4vw;
+16:24:09 237:000 > width: 55px;
+16:24:09 238:000 > height: 11px;
+16:24:09 239:000 > line-height: 10px;
+16:24:09 240:000 > border-radius: 11px;
+16:24:10 241:000 > background-color: var(--light-grey);
+16:24:10 242:000 > position: absolute;
+16:24:10 243:000 > display: block;
+16:24:10 244:000 > bottom: -20px;
+16:24:10 245:000 > left: 0;
+16:24:10 246:000 > box-shadow: 12px 12px var(--dark-blue);
+16:24:10 247:000 > z-index: -2;
+
+16:24:10 248:000 > }
+16:24:10 250:000 > @-webkit-keyframes float {
+16:24:10 251:000 > 0% {
+16:24:10 252:000 > transform: translatey(0px);
+
+16:24:10 253:000 > }
+16:24:10 254:000 > 50% {
+16:24:10 255:000 > transform: translatey(-5px);
+
+16:24:10 256:000 > }
+
+16:24:10 259:000 > }
+16:24:10 258:000 > transform: translatey(0px);
+
+16:24:10 260:000 > }
+16:24:10 257:000 > 100% {
+16:24:10 262:000 > @keyframes float {
+16:24:10 264:000 > transform: translatey(0px);
+16:24:10 266:000 > 50% {
+16:24:10 263:000 > 0% {
+16:24:10 267:000 > transform: translatey(-5px);
+
+16:24:10 268:000 > }
+
+16:24:10 265:000 > }
+16:24:10 269:000 > 100% {
+
+16:24:10 272:000 > }
+16:24:10 270:000 > transform: translatey(0px);
+
+16:24:10 271:000 > }
+16:24:10 274:000 > 0% {
+16:24:10 276:000 > transform: translatey(0px);
+16:24:10 275:000 > line-height: 30px;
+16:24:10 273:000 > @-webkit-keyframes float2 {
+16:24:10 278:000 > 55% {
+16:24:10 279:000 > transform: translatey(-20px);
+
+16:24:10 277:000 > }
+16:24:10 282:000 > line-height: 10px;
+
+16:24:10 280:000 > }
+
+16:24:10 283:000 > }
+16:24:10 281:000 > 60% {
+16:24:10 286:000 > transform: translatey(0px);
+
+16:24:10 287:000 > }
+16:24:10 284:000 > 100% {
+16:24:10 285:000 > line-height: 30px;
+16:24:10 291:000 > line-height: 30px;
+16:24:10 289:000 > @keyframes float2 {
+
+16:24:10 293:000 > }
+
+16:24:10 288:000 > }
+16:24:10 290:000 > 0% {
+16:24:10 292:000 > transform: translatey(0px);
+16:24:10 294:000 > 55% {
+16:24:10 295:000 > transform: translatey(-5px);
+
+16:24:10 296:000 > }
+16:24:10 298:000 > line-height: 10px;
+16:24:10 297:000 > 60% {
+16:24:10 301:000 > line-height: 30px;
+
+16:24:10 299:000 > }
+16:24:10 300:000 > 100% {
+
+16:24:10 303:000 > }
+16:24:10 302:000 > transform: translatey(0px);
+
+16:24:10 304:000 > }
+16:24:10 306:000 > @media (hover: hover) {
+16:24:10 308:000 > transition: all ease-in-out 0.3s;
+16:24:10 307:000 > .restart:hover, .rules:hover {
+16:24:10 310:000 > border-color: var(--dark-blue);
+16:24:10 309:000 > background-color: var(--dark-blue);
+
+16:24:10 311:000 > }
+
+16:24:10 312:000 > }
+16:24:10 314:000 > @media screen and (max-width: 900px) {
+16:24:10 317:000 > margin-bottom: 3rem;
+16:24:10 316:000 > grid-template-columns: 1fr;
+
+16:24:10 319:000 > }
+16:24:10 315:000 > .game {
+16:24:10 322:000 > display: flex;
+
+16:24:10 318:000 > }
+16:24:10 321:000 > .title {
+16:24:10 323:000 > flex-direction: column;
+16:24:10 326:000 > .title h1 {
+16:24:10 328:000 > position: relative;
+
+16:24:10 324:000 > }
+16:24:10 327:000 > z-index: 1;
+
+16:24:10 331:000 > }
+16:24:10 330:000 > padding-bottom: 20px;
+16:24:10 335:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:24:10 329:000 > top: -150px;
+16:24:10 333:000 > .title .shadow{
+16:24:10 334:000 > background: rgb(251, 255, 0);
+16:24:10 336:000 > height: 6vw;
+16:24:10 337:000 > width: 100%;
+16:24:10 340:000 > top: -20px; /* baja la sombra naranja un poco */
+16:24:10 339:000 > position: relative;
+
+16:24:10 341:000 > }
+16:24:10 338:000 > z-index: 0;
+16:24:10 343:000 > .game-info {
+16:24:10 344:000 > display: flex;
+16:24:10 346:000 > justify-items: center;
+16:24:10 345:000 > flex-direction: column;
+
+16:24:10 347:000 > }
+16:24:10 350:000 > display: flex;
+16:24:10 349:000 > .rules-container {
+16:24:10 352:000 > margin-top: 30px;
+
+16:24:10 353:000 > }
+16:24:10 351:000 > justify-content: center;
+16:24:10 357:000 > background-color: var(--dark-purple);
+16:24:10 356:000 > display: inline-block;
+16:24:10 355:000 > .rules {
+16:24:10 359:000 > border: 1px solid var(--dark-purple);
+16:24:10 358:000 > color: var(--white);
+16:24:10 359:039 > border-radius: 5px;
+16:24:10 360:021 > padding: 0.5rem 4rem;
+16:24:10 361:023 > font-family: var(--speech-font);
+16:24:10 362:034 > font-weight: 400;
+16:24:10 363:019 > font-size: 1rem;
+16:24:10 364:018 > text-align: center;
+16:24:10 365:021 > text-decoration: none;
+16:24:10 366:024 > cursor: pointer;
+16:24:10 367:018 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:24:10 368:055 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+
+16:24:10 369:044 > }
+16:24:10 371:000 > .rules:hover {
+16:24:10 372:014 > background-color: var(--dark-blue);
+16:24:10 373:037 > border-color: var(--dark-blue);
+16:24:10 374:033 > color: var(--white);
+
+16:24:10 375:022 > }
+16:24:15 358:000 > display: inline-block;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  border: 1px solid var(--dark-purple);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+16:24:18 369:000 > cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+  border-color: var(--dark-blue);
+  color: var(--white);
+16:24:31 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:24:33 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:26:10 000:000 > .restart,
+16:26:10 000:009 > .rules
+
+16:26:10 000:016 > {
+16:26:10 000:018 > position: absolute;
+16:26:10 001:021 > left:
+16:26:10 002:007 > 180px;
+  margin
+16:26:10 003:008 > -top:
+16:26:11 003:013 > 400px;
+16:26:11 004:001 > /*
+16:26:11 004:004 > ...otros estilos... */
+}
+16:26:14 000:000 > .restart {
+  position:
+16:26:14 001:011 > absolute;
+  left: 180px;
+16:26:14 002:014 > margin-top:
+16:26:14 003:013 > 400px;
+  background-color:
+16:26:14 004:019 > var(--
+16:26:14 004:026 > dark-purple);
+  color:
+16:26:14 005:008 > var(--white);
+16:26:14 005:022 > padding:
+16:26:14 006:010 > 0.5rem 4rem;
+16:26:14 006:023 > cursor: pointer;
+16:26:14 007:018 > border: 1px
+16:26:15 008:013 > solid var(
+16:26:15 008:024 > --dark-purple);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+.rules {
+  display: inline-block;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  border: 1px solid var(--dark-purple);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+  margin-top: 0;
+  position: static;
+  left: auto;
+}
+16:26:15 000:000 > .restart {
+  position: absolute;
+  left: 180px;
+  margin-top: 400px;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  font-family: var(--speech-font);
+  font
+16:26:15 010:006 > -weight: 400;
+  border-
+16:26:15 011:009 > radius: 5px;
+  transition:
+16:26:15 012:013 > all ease-in
+16:26:15 012:025 > -out
+16:26:15 012:029 > 0.3s;
+}
+
+.rules
+16:26:15 015:006 > {
+  display: inline
+16:26:15 016:017 > -block;
+  background-
+16:26:15 017:013 > color: var(--
+16:26:15 017:026 > dark-purple);
+  color:
+16:26:15 018:008 > var(--white);
+  border:
+16:26:15 019:009 > 1px solid var(--
+16:26:15 019:026 > dark-purple);
+  border
+16:26:15 020:008 > -radius: 5px;
+16:26:15 020:021 > padding: 0.5rem 4rem;
+16:26:15 021:023 > font-family: var(
+16:26:16 022:019 > --speech-font);
+16:26:16 022:034 > font-weight: 400;
+16:26:16 023:019 > font-size:
+16:26:16 024:012 > 1rem;
+  text-align:
+16:26:16 025:013 > center;
+  text-
+16:26:16 026:007 > decoration: none;
+  cursor: pointer;
+16:26:16 027:018 > transition: background 0.3s,
+16:26:16 028:030 > border 0.3s, color 0.3s;
+16:26:16 028:055 > box-shadow:
+16:26:16 029:013 > 0 2px 8px rgba(18,22,75,0.08);
+16:26:16 029:044 > margin-top:
+16:26:16 030:013 > 0;
+  position: static;
+  left:
+16:26:16 032:007 > auto;
+}
+16:26:45 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:26:45 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:26:46 003:000 > :root {
+16:26:46 004:000 > --game-font: "Seymour One", sans-serif;
+16:26:46 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:26:46 006:000 > --dark-purple: rgb(18, 22, 75);
+16:26:47 007:000 > --dark-blue: rgb(42, 118, 180);
+16:26:47 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:26:47 009:000 > --white: rgb(255, 255, 255);
+16:26:48 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:26:48 011:000 > }
+16:26:48 013:000 > *,
+16:26:48 014:000 > *::before,
+16:26:48 015:000 > *::after {
+16:26:48 016:000 > box-sizing: border-box;
+
+16:26:48 017:000 > }
+16:26:48 019:000 > * {
+16:26:48 020:000 > margin: 0;
+16:26:48 021:000 > padding: 0;
+
+16:26:48 022:000 > }
+16:26:48 023:000 > html {
+16:26:48 024:000 > min-height: 100%;
+
+16:26:48 025:000 > }
+16:26:48 026:000 > body {
+16:26:48 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:26:48 028:000 > scrollbar-width: none; /* for Firefox */
+16:26:48 029:000 > overflow-y: scroll;
+16:26:48 030:000 > line-height: 1.5;
+16:26:48 031:000 > -webkit-font-smoothing: antialiased;
+16:26:48 032:000 > height: 100vh;
+
+16:26:48 033:000 > }
+16:26:48 034:000 > body::-webkit-scrollbar {
+16:26:48 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:26:48 036:000 > }
+16:26:48 038:000 > img,
+16:26:48 039:000 > picture,
+16:26:48 040:000 > video,
+16:26:48 041:000 > canvas,
+16:26:48 042:000 > svg {
+16:26:48 043:000 > display: block;
+16:26:48 044:000 > max-width: 100%;
+
+16:26:48 045:000 > }
+16:26:48 046:000 > img {
+16:26:48 047:000 > display: block;
+
+16:26:48 048:000 > }
+16:26:48 050:000 > ul,
+16:26:48 051:000 > ol,
+16:26:49 052:000 > li {
+16:26:49 053:000 > padding: 0;
+16:26:49 054:000 > margin: 0;
+
+16:26:49 055:000 > }
+16:26:49 056:000 > input,
+16:26:49 057:000 > button,
+16:26:49 058:000 > textarea,
+16:26:49 059:000 > select {
+16:26:49 060:000 > font: inherit;
+
+16:26:49 061:000 > }
+16:26:49 062:000 > p,
+16:26:49 063:000 > h1,
+16:26:49 064:000 > h2,
+16:26:49 065:000 > h3,
+16:26:49 066:000 > h4,
+16:26:49 067:000 > h5,
+16:26:49 068:000 > h6 {
+16:26:49 069:000 > overflow-wrap: break-word;
+
+16:26:49 070:000 > }
+16:26:49 072:000 > #root,
+16:26:49 073:000 > #__next {
+16:26:49 074:000 > isolation: isolate;
+
+16:26:49 075:000 > }
+16:26:49 077:000 > main {
+16:26:49 078:000 > position: relative;
+16:26:49 079:000 > min-height: 100%;
+16:26:49 080:000 > background-color: var(--light-blue);
+16:26:49 081:000 > display: flex;
+16:26:49 082:000 > flex-direction: column;
+16:26:49 083:000 > align-items: center;
+16:26:49 084:000 > justify-content: center;
+16:26:49 085:000 > overflow: hidden;
+
+16:26:49 086:000 > }
+16:26:49 087:000 > h1 {
+16:26:49 088:000 > font-family: var(--game-font);
+16:26:49 089:000 > color: var(--dark-purple);
+16:26:49 090:000 > font-size: 6vw;
+16:26:49 091:000 > letter-spacing: 1px;
+16:26:49 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:26:49 093:000 > }
+16:26:50 094:000 > .game-board {
+16:26:50 095:000 > position: relative;
+16:26:50 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:26:50 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:26:50 098:000 > display: flex;
+16:26:50 099:000 > flex-direction: column;
+16:26:50 100:000 > align-items: center;
+16:26:50 101:000 > padding: 25px;
+16:26:50 102:000 > font-size: 30px;
+16:26:50 103:000 > font-weight: bold;
+16:26:50 104:000 > color: var(--white);
+16:26:50 105:000 > transition:
+16:26:50 106:000 > margin-top 0.3s ease,
+16:26:50 107:000 > margin-left 0.3s ease,
+16:26:50 108:000 > box-shadow 0.3s ease;
+16:26:50 109:000 > background: var(--light-blue);
+
+16:26:50 110:000 > }
+16:26:50 111:000 > .game-section {
+16:26:50 112:000 > display: flex;
+16:26:50 113:000 > flex-direction: column;
+16:26:50 114:000 > gap: 1rem;
+16:26:50 115:000 > align-items: center;
+
+16:26:50 116:000 > }
+16:26:50 117:000 > .restart {
+16:26:50 118:000 > position: absolute;
+16:26:50 119:000 > left: 180px;
+16:26:50 120:000 > margin-top: 400px;
+16:26:50 121:000 > background-color: var(--dark-purple);
+16:26:50 122:000 > color: var(--white);
+16:26:50 123:000 > padding: 0.5rem 4rem;
+16:26:50 124:000 > cursor: pointer;
+16:26:50 125:000 > border: 1px solid var(--dark-purple);
+16:26:50 126:000 > font-family: var(--speech-font);
+16:26:50 127:000 > font-weight: 400;
+16:26:50 128:000 > border-radius: 5px;
+16:26:50 129:000 > transition: all ease-in-out 0.3s;
+
+16:26:50 130:000 > }
+16:26:50 132:000 > .rules {
+16:26:50 133:000 > display: inline-block;
+16:26:50 134:000 > background-color: var(--dark-purple);
+16:26:50 135:000 > color: var(--white);
+16:26:50 136:000 > border: 1px solid var(--dark-purple);
+16:26:50 137:000 > border-radius: 5px;
+16:26:50 138:000 > padding: 0.5rem 4rem;
+16:26:50 139:000 > font-family: var(--speech-font);
+16:26:50 140:000 > font-weight: 400;
+16:26:50 141:000 > font-size: 1rem;
+16:26:50 142:000 > text-align: center;
+16:26:50 143:000 > text-decoration: none;
+16:26:50 144:000 > cursor: pointer;
+16:26:50 145:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:26:50 146:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:26:50 147:000 > margin-top: 0;
+16:26:50 148:000 > position: static;
+16:26:51 149:000 > left: auto;
+
+16:26:51 150:000 > }
+16:26:51 151:000 > .status {
+16:26:51 152:000 > margin-bottom: 10px;
+
+16:26:51 153:000 > }
+16:26:51 155:000 > .square {
+16:26:51 156:000 > background: var(--white);
+16:26:51 157:000 > border: 10px solid var(--dark-purple);
+16:26:51 158:000 > cursor: pointer;
+16:26:51 159:000 > float: left;
+16:26:51 160:000 > font-size: 6vw;
+16:26:51 161:000 > font-weight: bold;
+16:26:51 162:000 > line-height: 34px;
+16:26:51 163:000 > height: 8rem;
+16:26:51 164:000 > margin-right: -1px;
+16:26:51 165:000 > margin-top: -1px;
+16:26:51 166:000 > padding: 0;
+16:26:51 167:000 > text-align: center;
+16:26:51 168:000 > width: 8rem;
+16:26:51 169:000 > color: var(--dark-purple);
+16:26:51 170:000 > font-family: var(--game-font);
+
+16:26:51 171:000 > }
+16:26:51 173:000 > .square:focus {
+16:26:51 174:000 > outline: none;
+
+16:26:51 175:000 > }
+16:26:51 177:000 > .game {
+16:26:51 178:000 > display: grid;
+16:26:51 179:000 > grid-template-columns: repeat(2, 1fr);
+16:26:51 180:000 > max-width: 1200px;
+16:26:51 181:000 > width: 100%;
+16:26:51 182:000 > align-items: center;
+16:26:51 183:000 > justify-content: space-between;
+
+16:26:51 184:000 > }
+16:26:51 186:000 > .friends {
+16:26:51 187:000 > display: flex;
+16:26:51 188:000 > justify-items: space-between;
+16:26:51 189:000 > max-width: 35rem;
+16:26:51 190:000 > width: 100%;
+16:26:51 191:000 > height: auto;
+
+16:26:51 192:000 > }
+16:26:52 194:000 > .friends img {
+16:26:52 195:000 > height: 22rem;
+16:26:52 196:000 > margin-right: 20px;
+
+16:26:52 197:000 > }
+16:26:52 200:000 > .game img {
+16:26:52 201:000 > max-width: 35rem;
+16:26:52 202:000 > width: 100%;
+16:26:52 203:000 > position: relative;
+16:26:52 204:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+16:26:52 205:000 > object-fit: contain;
+16:26:52 206:000 > min-width: 20rem;
+16:26:52 207:000 > margin: 0 auto;
+
+16:26:52 208:000 > }
+16:26:52 210:000 > .game-info {
+
+16:26:52 212:000 > }
+16:26:52 211:000 > position: absolute;
+16:26:52 214:000 > .game-information {
+16:26:52 215:000 > position: relative;
+
+16:26:52 216:000 > }
+16:26:52 218:000 > .player-x {
+16:26:52 219:000 > margin-left: 3rem;
+
+16:26:52 220:000 > }
+16:26:52 222:000 > .player-o {
+16:26:52 223:000 > margin-left: 23rem;
+16:26:52 224:000 > /* margin-top: -3rem; */
+
+16:26:52 225:000 > }
+16:26:52 227:000 > .player-x,
+16:26:52 228:000 > .player-o {
+16:26:52 229:000 > position: absolute;
+16:26:52 231:000 > top: -152px;
+16:26:52 232:000 > transform: translatey(0px);
+16:26:52 230:000 > left: 500px; /*muevo los globos a la derecha*/
+16:26:52 233:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:26:52 234:000 > animation: float 5s ease-in-out infinite;
+16:26:52 235:000 > mix-blend-mode: multiply;
+16:26:52 236:000 > text-align: center;
+16:26:52 237:000 > letter-spacing: 1px;
+16:26:52 238:000 > color: var(--dark-purple);
+16:26:52 239:000 > padding: 1rem 3rem;
+16:26:52 240:000 > border-radius: 11px;
+16:26:52 241:000 > width: max-content;
+16:26:52 242:000 > box-shadow: 10px 10px var(--dark-blue);
+16:26:52 243:000 > font-size: 2vw;
+16:26:52 244:000 > background-color: var(--light-grey);
+16:26:52 245:000 > font-family: var(--speech-font);
+
+16:26:52 246:000 > }
+16:26:53 248:000 > .player-x:after,
+16:26:53 249:000 > .player-o:after {
+16:26:53 250:000 > transform: translatey(0px);
+16:26:53 251:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:26:53 252:000 > animation: float2 5s ease-in-out infinite;
+16:26:53 253:000 > content: ".";
+16:26:53 254:000 > text-align: left;
+16:26:53 255:000 > font-size: 4vw;
+16:26:53 256:000 > width: 55px;
+16:26:53 257:000 > height: 11px;
+16:26:53 258:000 > line-height: 10px;
+16:26:53 259:000 > border-radius: 11px;
+16:26:53 260:000 > background-color: var(--light-grey);
+16:26:53 261:000 > position: absolute;
+16:26:53 262:000 > display: block;
+16:26:53 263:000 > bottom: -20px;
+16:26:53 264:000 > left: 0;
+16:26:53 265:000 > box-shadow: 12px 12px var(--dark-blue);
+16:26:53 266:000 > z-index: -2;
+
+16:26:53 267:000 > }
+16:26:53 269:000 > @-webkit-keyframes float {
+16:26:53 273:000 > 50% {
+
+16:26:53 272:000 > }
+16:26:53 271:000 > transform: translatey(0px);
+16:26:53 274:000 > transform: translatey(-5px);
+16:26:53 270:000 > 0% {
+
+16:26:53 278:000 > }
+16:26:53 276:000 > 100% {
+
+16:26:53 275:000 > }
+16:26:53 277:000 > transform: translatey(0px);
+
+16:26:53 279:000 > }
+16:26:53 281:000 > @keyframes float {
+16:26:53 283:000 > transform: translatey(0px);
+16:26:53 282:000 > 0% {
+
+16:26:53 284:000 > }
+16:26:53 288:000 > 100% {
+16:26:53 286:000 > transform: translatey(-5px);
+16:26:53 285:000 > 50% {
+
+16:26:53 287:000 > }
+
+16:26:53 291:000 > }
+16:26:53 292:000 > @-webkit-keyframes float2 {
+16:26:53 293:000 > 0% {
+16:26:53 294:000 > line-height: 30px;
+16:26:53 289:000 > transform: translatey(0px);
+16:26:53 295:000 > transform: translatey(0px);
+
+16:26:53 290:000 > }
+16:26:53 297:000 > 55% {
+
+16:26:53 299:000 > }
+
+16:26:53 296:000 > }
+16:26:53 298:000 > transform: translatey(-20px);
+16:26:53 303:000 > 100% {
+16:26:53 300:000 > 60% {
+16:26:53 301:000 > line-height: 10px;
+16:26:53 304:000 > line-height: 30px;
+
+16:26:53 302:000 > }
+16:26:53 305:000 > transform: translatey(0px);
+16:26:53 308:000 > @keyframes float2 {
+
+16:26:53 306:000 > }
+
+16:26:53 307:000 > }
+16:26:53 309:000 > 0% {
+
+16:26:53 312:000 > }
+16:26:53 311:000 > transform: translatey(0px);
+16:26:53 310:000 > line-height: 30px;
+16:26:53 313:000 > 55% {
+16:26:53 314:000 > transform: translatey(-5px);
+16:26:53 316:000 > 60% {
+16:26:53 317:000 > line-height: 10px;
+
+16:26:53 315:000 > }
+16:26:53 319:000 > 100% {
+16:26:53 320:000 > line-height: 30px;
+16:26:53 321:000 > transform: translatey(0px);
+
+16:26:53 318:000 > }
+
+16:26:53 322:000 > }
+
+16:26:53 323:000 > }
+16:26:53 325:000 > @media (hover: hover) {
+16:26:53 327:000 > transition: all ease-in-out 0.3s;
+16:26:53 328:000 > background-color: var(--dark-blue);
+16:26:53 326:000 > .restart:hover, .rules:hover {
+16:26:53 329:000 > border-color: var(--dark-blue);
+
+16:26:53 331:000 > }
+16:26:53 334:000 > .game {
+
+16:26:53 330:000 > }
+16:26:53 333:000 > @media screen and (max-width: 900px) {
+16:26:53 336:000 > margin-bottom: 3rem;
+16:26:53 335:000 > grid-template-columns: 1fr;
+
+16:26:53 337:000 > }
+16:26:53 340:000 > .title {
+16:26:53 341:000 > display: flex;
+
+16:26:53 338:000 > }
+16:26:53 342:000 > flex-direction: column;
+16:26:53 345:000 > .title h1 {
+
+16:26:53 343:000 > }
+16:26:53 346:000 > z-index: 1;
+16:26:53 347:000 > position: relative;
+16:26:53 349:000 > padding-bottom: 20px;
+16:26:53 348:000 > top: -150px;
+
+16:26:53 350:000 > }
+16:26:53 354:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:26:53 355:000 > height: 6vw;
+16:26:53 352:000 > .title .shadow{
+16:26:53 353:000 > background: rgb(251, 255, 0);
+16:26:53 356:000 > width: 100%;
+16:26:53 358:000 > position: relative;
+16:26:53 357:000 > z-index: 0;
+16:26:53 363:000 > display: flex;
+
+16:26:53 360:000 > }
+16:26:53 362:000 > .game-info {
+16:26:53 364:000 > flex-direction: column;
+16:26:53 359:000 > top: -20px; /* baja la sombra naranja un poco */
+16:26:53 365:000 > justify-items: center;
+
+16:26:53 366:000 > }
+16:26:53 368:000 > .rules-container {
+16:26:53 370:000 > justify-content: center;
+16:26:53 369:000 > display: flex;
+16:26:53 371:000 > margin-top: 30px;
+
+16:26:53 372:000 > }
+16:26:53 374:000 > .rules {
+16:26:53 375:000 > display: inline-block;
+16:26:53 376:000 > background-color: var(--dark-purple);
+16:26:53 376:039 > color: var(--white);
+16:26:53 381:034 > font-weight: 400;
+16:26:53 378:039 > border-radius: 5px;
+16:26:53 382:019 > font-size: 1rem;
+16:26:53 377:022 > border: 1px solid var(--dark-purple);
+16:26:53 380:023 > font-family: var(--speech-font);
+16:26:53 379:021 > padding: 0.5rem 4rem;
+16:26:53 383:018 > text-align: center;
+16:26:53 385:024 > cursor: pointer;
+16:26:53 384:021 > text-decoration: none;
+16:26:53 388:044 > margin-top: 0;
+16:26:53 386:018 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:26:53 390:019 > left: auto;
+
+16:26:53 391:013 > }
+16:26:53 389:016 > position: static;
+16:26:53 387:055 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:26:53 394:014 > background-color: var(--dark-blue);
+16:26:53 393:000 > .rules:hover {
+16:26:53 395:037 > border-color: var(--dark-blue);
+16:26:53 396:033 > color: var(--white);
+
+16:26:53 397:022 > }
+16:27:01 370:000 > margin-top: 0;
+  position: static;
+  left: auto;
+16:27:03 132:000 > .rules {
+  display: inline-block;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  border: 1px solid var(--dark-purple);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+  margin-top: 0;
+  position: static;
+  left: auto;
+}
+16:27:04 121:020 > var(--dark-purple);
+  color: var(--white)
+
+16:27:52 376:026 > l
+16:27:52 376:027 > li
+16:27:52 376:028 > lig
+16:27:52 376:029 > ligh
+16:27:52 376:030 > light
+16:28:07 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:28:22 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:28:37 376:026 > dark
+16:28:38 376:031 > b
+16:28:39 376:032 > bl
+16:28:39 376:033 > blu
+16:28:39 376:034 > blue
+16:28:40 376:024 > --dark-blue
+
+16:28:56 378:031 > b
+16:28:56 378:032 > bl
+16:28:56 378:033 > blu
+16:28:56 378:034 > blue
+16:30:29 000:000 > .rules-container {
+  display: flex;
+16:30:29 001:016 > justify-
+16:30:29 002:010 > content: flex
+16:30:29 002:023 > -start;
+  margin-top: 30px;
+  margin-left: 350px; /* Ajusta este valor según lo que necesites */
+}
+16:30:29 000:000 > .rules-container {
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 30px;
+  margin-left: 350px; /*
+16:30:29 004:024 > Ajusta este valor según
+16:30:29 004:048 > lo que necesites */
+
+16:30:29 004:068 > }
+16:30:35 Document switched to: \response_1e82f150-2ee3-4612-bcc0-9f185901432d\0
+----------------------------------------
+16:30:38 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:30:40 372:002 > margin-left: 350px; /* Ajusta este valor según lo que necesites */
+
+16:30:47 372:015 > 7
+16:30:48 372:016 > 75
+16:30:57 372:022 > /* Ajusta este valor según lo que necesites */
+16:31:05 372:015 > 5
+16:31:06 372:016 > 50
+16:31:21 372:015 > 506
+16:31:29 372:015 > 5065
+16:31:38 Document switched to: \response_1e82f150-2ee3-4612-bcc0-9f185901432d\0
+----------------------------------------
+16:31:40 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:31:41 370:019 > flex-start
+16:31:56 372:015 > 7
+16:32:01 372:015 > 75
+16:32:01 371:002 > margin-top: 30px;
+16:32:05 372:015 > 7
+16:32:30 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:32:35 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:33:05 372:015 > 75
+16:33:17 000:000 > .rules-container {
+  display: flex;
+  justify-
+16:33:17 002:010 > content: flex-end;
+16:33:17 002:028 > /* Cambia a flex-end para
+16:33:17 002:054 > alinearlo a la
+16:33:17 002:069 > derecha
+16:33:17 002:077 > */
+  margin-top: 30px;
+  margin-left: 0; /* Elimina el margin-left */
+  margin-right: 80px; /* Opcional: ajusta la distancia desde el borde derecho */
+}
+16:33:18 000:000 > .rules-container {
+  display: flex;
+  justify-content: flex-end; /* Cambia a flex-end para alinearlo a la derecha */
+  margin-top: 30px;
+  margin-left: 0; /* Elimina el margin-left */
+  margin-right: 80px;
+16:33:18 005:021 > /* Opcional: ajusta la distancia desde el borde derecho */
+}
+16:33:23 372:002 > r
+16:33:24 372:003 > ri
+16:33:24 372:004 > rig
+16:33:25 372:004 > rigt
+16:33:25 372:005 > rigth
+16:33:27 372:002 > right
+16:33:34 372:009 > 1
+16:33:34 372:010 > 10
+16:33:34 372:011 > 100
+16:33:38 372:009 > 50
+16:33:38 372:002 > rith
+16:33:40 372:004 > g
+16:33:40 372:002 > left
+16:33:57 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:33:57 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:33:57 003:000 > :root {
+16:33:57 004:000 > --game-font: "Seymour One", sans-serif;
+16:33:57 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:33:57 006:000 > --dark-purple: rgb(18, 22, 75);
+16:33:57 007:000 > --dark-blue: rgb(42, 118, 180);
+16:33:57 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:33:57 009:000 > --white: rgb(255, 255, 255);
+16:33:57 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:33:57 011:000 > }
+16:33:57 013:000 > *,
+16:33:57 014:000 > *::before,
+16:33:57 015:000 > *::after {
+16:33:57 016:000 > box-sizing: border-box;
+
+16:33:57 017:000 > }
+16:33:57 019:000 > * {
+16:33:57 020:000 > margin: 0;
+16:33:57 021:000 > padding: 0;
+
+16:33:57 022:000 > }
+16:33:57 023:000 > html {
+16:33:57 024:000 > min-height: 100%;
+
+16:33:57 025:000 > }
+16:33:57 026:000 > body {
+16:33:57 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:33:57 028:000 > scrollbar-width: none; /* for Firefox */
+16:33:57 029:000 > overflow-y: scroll;
+16:33:57 030:000 > line-height: 1.5;
+16:33:57 031:000 > -webkit-font-smoothing: antialiased;
+16:33:57 032:000 > height: 100vh;
+
+16:33:57 033:000 > }
+16:33:57 034:000 > body::-webkit-scrollbar {
+16:33:57 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:33:57 036:000 > }
+16:33:57 038:000 > img,
+16:33:58 039:000 > picture,
+16:33:58 040:000 > video,
+16:33:58 041:000 > canvas,
+16:33:58 042:000 > svg {
+16:33:58 043:000 > display: block;
+16:33:58 044:000 > max-width: 100%;
+
+16:33:58 045:000 > }
+16:33:58 046:000 > img {
+16:33:58 047:000 > display: block;
+
+16:33:58 048:000 > }
+16:33:58 050:000 > ul,
+16:33:58 051:000 > ol,
+16:33:58 052:000 > li {
+16:33:58 053:000 > padding: 0;
+16:33:58 054:000 > margin: 0;
+
+16:33:58 055:000 > }
+16:33:58 056:000 > input,
+16:33:58 057:000 > button,
+16:33:58 058:000 > textarea,
+16:33:58 059:000 > select {
+16:33:58 060:000 > font: inherit;
+
+16:33:58 061:000 > }
+16:33:58 062:000 > p,
+16:33:58 063:000 > h1,
+16:33:58 064:000 > h2,
+16:33:58 065:000 > h3,
+16:33:58 066:000 > h4,
+16:33:58 067:000 > h5,
+16:33:58 068:000 > h6 {
+16:33:58 069:000 > overflow-wrap: break-word;
+
+16:33:58 070:000 > }
+16:33:58 072:000 > #root,
+16:33:58 073:000 > #__next {
+16:33:58 074:000 > isolation: isolate;
+
+16:33:58 075:000 > }
+16:33:58 077:000 > main {
+16:33:58 078:000 > position: relative;
+16:33:58 079:000 > min-height: 100%;
+16:33:58 080:000 > background-color: var(--light-blue);
+16:33:58 081:000 > display: flex;
+16:33:58 082:000 > flex-direction: column;
+16:33:58 083:000 > align-items: center;
+16:33:58 084:000 > justify-content: center;
+16:33:58 085:000 > overflow: hidden;
+
+16:33:58 086:000 > }
+16:33:58 087:000 > h1 {
+16:33:58 088:000 > font-family: var(--game-font);
+16:33:58 089:000 > color: var(--dark-purple);
+16:33:58 090:000 > font-size: 6vw;
+16:33:58 091:000 > letter-spacing: 1px;
+16:33:58 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:33:58 093:000 > }
+16:33:58 094:000 > .game-board {
+16:33:58 095:000 > position: relative;
+16:33:58 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:33:58 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:33:59 098:000 > display: flex;
+16:33:59 099:000 > flex-direction: column;
+16:33:59 100:000 > align-items: center;
+16:33:59 101:000 > padding: 25px;
+16:33:59 102:000 > font-size: 30px;
+16:33:59 103:000 > font-weight: bold;
+16:33:59 104:000 > color: var(--white);
+16:33:59 105:000 > transition:
+16:33:59 106:000 > margin-top 0.3s ease,
+16:33:59 107:000 > margin-left 0.3s ease,
+16:33:59 108:000 > box-shadow 0.3s ease;
+16:33:59 109:000 > background: var(--light-blue);
+
+16:33:59 110:000 > }
+16:33:59 111:000 > .game-section {
+16:33:59 112:000 > display: flex;
+16:33:59 113:000 > flex-direction: column;
+16:33:59 114:000 > gap: 1rem;
+16:33:59 115:000 > align-items: center;
+16:33:59 119:000 > left: 180px;
+16:33:59 118:000 > position: absolute;
+16:33:59 121:000 > background-color: var(--dark-purple);
+
+16:33:59 116:000 > }
+16:33:59 117:000 > .restart {
+16:33:59 122:000 > color: var(--white);
+16:33:59 120:000 > margin-top: 400px;
+16:33:59 124:000 > cursor: pointer;
+16:33:59 123:000 > padding: 0.5rem 4rem;
+16:33:59 125:000 > border: 1px solid var(--dark-purple);
+16:33:59 126:000 > font-family: var(--speech-font);
+16:33:59 127:000 > font-weight: 400;
+16:33:59 128:000 > border-radius: 5px;
+16:33:59 129:000 > transition: all ease-in-out 0.3s;
+
+16:33:59 130:000 > }
+16:33:59 132:000 > .rules {
+16:33:59 133:000 > display: inline-block;
+16:33:59 134:000 > background-color: var(--dark-purple);
+16:33:59 135:000 > color: var(--white);
+16:33:59 136:000 > border: 1px solid var(--dark-purple);
+16:33:59 138:000 > padding: 0.5rem 4rem;
+16:33:59 137:000 > border-radius: 5px;
+16:33:59 139:000 > font-family: var(--speech-font);
+16:33:59 140:000 > font-weight: 400;
+16:33:59 141:000 > font-size: 1rem;
+16:33:59 142:000 > text-align: center;
+16:33:59 143:000 > text-decoration: none;
+16:33:59 144:000 > cursor: pointer;
+16:33:59 145:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:33:59 146:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:33:59 147:000 > margin-top: 0;
+16:33:59 148:000 > position: static;
+16:33:59 149:000 > left: auto;
+
+16:33:59 150:000 > }
+16:33:59 151:000 > .status {
+16:33:59 152:000 > margin-bottom: 10px;
+
+16:33:59 153:000 > }
+16:33:59 155:000 > .square {
+16:33:59 156:000 > background: var(--white);
+16:33:59 157:000 > border: 10px solid var(--dark-purple);
+16:33:59 158:000 > cursor: pointer;
+16:33:59 159:000 > float: left;
+16:33:59 161:000 > font-weight: bold;
+16:33:59 160:000 > font-size: 6vw;
+16:34:00 162:000 > line-height: 34px;
+16:34:00 163:000 > height: 8rem;
+16:34:00 164:000 > margin-right: -1px;
+16:34:00 165:000 > margin-top: -1px;
+16:34:00 166:000 > padding: 0;
+16:34:00 167:000 > text-align: center;
+16:34:00 168:000 > width: 8rem;
+16:34:00 169:000 > color: var(--dark-purple);
+16:34:00 170:000 > font-family: var(--game-font);
+
+16:34:00 171:000 > }
+16:34:00 174:000 > outline: none;
+16:34:00 173:000 > .square:focus {
+
+16:34:00 175:000 > }
+16:34:00 180:000 > max-width: 1200px;
+16:34:00 179:000 > grid-template-columns: repeat(2, 1fr);
+16:34:00 181:000 > width: 100%;
+16:34:00 178:000 > display: grid;
+16:34:00 177:000 > .game {
+16:34:00 183:000 > justify-content: space-between;
+16:34:00 182:000 > align-items: center;
+
+16:34:00 184:000 > }
+16:34:00 186:000 > .friends {
+16:34:00 187:000 > display: flex;
+16:34:00 188:000 > justify-items: space-between;
+16:34:00 189:000 > max-width: 35rem;
+16:34:00 190:000 > width: 100%;
+16:34:00 191:000 > height: auto;
+
+16:34:00 192:000 > }
+16:34:00 194:000 > .friends img {
+16:34:00 195:000 > height: 22rem;
+16:34:00 196:000 > margin-right: 20px;
+
+16:34:00 197:000 > }
+16:34:00 200:000 > .game img {
+16:34:00 201:000 > max-width: 35rem;
+16:34:00 202:000 > width: 100%;
+16:34:00 203:000 > position: relative;
+16:34:00 204:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+16:34:00 205:000 > object-fit: contain;
+16:34:00 206:000 > min-width: 20rem;
+16:34:00 207:000 > margin: 0 auto;
+
+16:34:00 208:000 > }
+16:34:00 210:000 > .game-info {
+16:34:00 211:000 > position: absolute;
+
+16:34:00 212:000 > }
+16:34:00 214:000 > .game-information {
+16:34:00 215:000 > position: relative;
+
+16:34:00 216:000 > }
+16:34:00 218:000 > .player-x {
+16:34:00 219:000 > margin-left: 3rem;
+
+16:34:00 220:000 > }
+16:34:00 222:000 > .player-o {
+16:34:00 223:000 > margin-left: 23rem;
+16:34:00 224:000 > /* margin-top: -3rem; */
+
+16:34:00 225:000 > }
+16:34:00 228:000 > .player-o {
+16:34:00 229:000 > position: absolute;
+16:34:00 230:000 > left: 500px; /*muevo los globos a la derecha*/
+16:34:00 227:000 > .player-x,
+16:34:00 233:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:34:00 232:000 > transform: translatey(0px);
+16:34:00 234:000 > animation: float 5s ease-in-out infinite;
+16:34:00 231:000 > top: -152px;
+16:34:00 235:000 > mix-blend-mode: multiply;
+16:34:00 237:000 > letter-spacing: 1px;
+16:34:00 238:000 > color: var(--dark-purple);
+16:34:00 239:000 > padding: 1rem 3rem;
+16:34:00 236:000 > text-align: center;
+16:34:00 241:000 > width: max-content;
+16:34:00 240:000 > border-radius: 11px;
+16:34:00 242:000 > box-shadow: 10px 10px var(--dark-blue);
+16:34:01 243:000 > font-size: 2vw;
+16:34:01 245:000 > font-family: var(--speech-font);
+16:34:01 244:000 > background-color: var(--light-grey);
+16:34:01 249:000 > .player-o:after {
+
+16:34:01 246:000 > }
+16:34:01 253:000 > content: ".";
+16:34:01 248:000 > .player-x:after,
+16:34:01 250:000 > transform: translatey(0px);
+16:34:01 254:000 > text-align: left;
+16:34:01 252:000 > animation: float2 5s ease-in-out infinite;
+16:34:01 251:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:34:01 255:000 > font-size: 4vw;
+16:34:01 257:000 > height: 11px;
+16:34:01 256:000 > width: 55px;
+16:34:01 261:000 > position: absolute;
+16:34:01 260:000 > background-color: var(--light-grey);
+16:34:01 258:000 > line-height: 10px;
+16:34:01 259:000 > border-radius: 11px;
+16:34:01 262:000 > display: block;
+16:34:01 263:000 > bottom: -20px;
+16:34:01 265:000 > box-shadow: 12px 12px var(--dark-blue);
+16:34:01 264:000 > left: 0;
+16:34:01 266:000 > z-index: -2;
+16:34:01 270:000 > 0% {
+16:34:01 269:000 > @-webkit-keyframes float {
+
+16:34:01 267:000 > }
+16:34:01 271:000 > transform: translatey(0px);
+
+16:34:01 272:000 > }
+16:34:01 273:000 > 50% {
+16:34:01 274:000 > transform: translatey(-5px);
+
+16:34:01 275:000 > }
+
+16:34:01 278:000 > }
+16:34:01 276:000 > 100% {
+16:34:01 277:000 > transform: translatey(0px);
+
+16:34:01 279:000 > }
+16:34:01 282:000 > 0% {
+16:34:01 283:000 > transform: translatey(0px);
+
+16:34:01 284:000 > }
+
+16:34:01 287:000 > }
+16:34:01 288:000 > 100% {
+16:34:01 286:000 > transform: translatey(-5px);
+16:34:01 285:000 > 50% {
+16:34:01 281:000 > @keyframes float {
+16:34:01 289:000 > transform: translatey(0px);
+
+16:34:01 291:000 > }
+16:34:01 292:000 > @-webkit-keyframes float2 {
+
+16:34:01 290:000 > }
+16:34:01 294:000 > line-height: 30px;
+
+16:34:01 296:000 > }
+16:34:01 295:000 > transform: translatey(0px);
+16:34:01 297:000 > 55% {
+16:34:01 293:000 > 0% {
+16:34:01 298:000 > transform: translatey(-20px);
+16:34:01 300:000 > 60% {
+16:34:01 301:000 > line-height: 10px;
+16:34:01 303:000 > 100% {
+
+16:34:01 299:000 > }
+
+16:34:01 302:000 > }
+16:34:01 304:000 > line-height: 30px;
+16:34:01 305:000 > transform: translatey(0px);
+
+16:34:01 306:000 > }
+16:34:01 308:000 > @keyframes float2 {
+16:34:01 310:000 > line-height: 30px;
+16:34:01 309:000 > 0% {
+
+16:34:01 312:000 > }
+
+16:34:01 307:000 > }
+16:34:01 311:000 > transform: translatey(0px);
+16:34:01 313:000 > 55% {
+16:34:01 314:000 > transform: translatey(-5px);
+
+16:34:01 315:000 > }
+16:34:01 316:000 > 60% {
+16:34:01 317:000 > line-height: 10px;
+
+16:34:01 318:000 > }
+16:34:01 319:000 > 100% {
+16:34:01 320:000 > line-height: 30px;
+16:34:01 321:000 > transform: translatey(0px);
+
+16:34:01 322:000 > }
+
+16:34:01 323:000 > }
+16:34:01 325:000 > @media (hover: hover) {
+16:34:01 326:000 > .restart:hover, .rules:hover {
+16:34:01 327:000 > transition: all ease-in-out 0.3s;
+16:34:01 328:000 > background-color: var(--dark-blue);
+16:34:01 329:000 > border-color: var(--dark-blue);
+
+16:34:01 330:000 > }
+
+16:34:01 331:000 > }
+16:34:01 333:000 > @media screen and (max-width: 900px) {
+16:34:01 334:000 > .game {
+16:34:01 335:000 > grid-template-columns: 1fr;
+16:34:01 336:000 > margin-bottom: 3rem;
+
+16:34:01 337:000 > }
+
+16:34:01 338:000 > }
+16:34:01 340:000 > .title {
+16:34:01 341:000 > display: flex;
+16:34:01 342:000 > flex-direction: column;
+
+16:34:01 343:000 > }
+16:34:01 345:000 > .title h1 {
+16:34:01 346:000 > z-index: 1;
+16:34:01 347:000 > position: relative;
+16:34:01 348:000 > top: -150px;
+16:34:01 349:000 > padding-bottom: 20px;
+
+16:34:01 350:000 > }
+16:34:02 352:000 > .title .shadow{
+16:34:02 353:000 > background: rgb(251, 255, 0);
+16:34:02 354:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:34:02 355:000 > height: 6vw;
+16:34:02 356:000 > width: 100%;
+16:34:02 357:000 > z-index: 0;
+16:34:02 358:000 > position: relative;
+16:34:02 359:000 > top: -20px; /* baja la sombra naranja un poco */
+
+16:34:02 360:000 > }
+16:34:02 362:000 > .game-info {
+16:34:02 363:000 > display: flex;
+16:34:02 364:000 > flex-direction: column;
+16:34:02 365:000 > justify-items: center;
+
+16:34:02 366:000 > }
+16:34:02 368:000 > .rules-container {
+16:34:02 369:000 > display: flex;
+16:34:02 370:000 > justify-content: flex-end; /* Cambia a flex-end para alinearlo a la derecha */
+16:34:02 371:000 > margin-top: 30px;
+16:34:02 372:000 > margin-left: 0; /* Elimina el margin-left */
+16:34:02 373:000 > margin-right: 80px; /* Opcional: ajusta la distancia desde el borde derecho */
+
+16:34:02 374:000 > }
+16:34:02 376:000 > .rules {
+16:34:02 377:000 > display: inline-block;
+16:34:02 378:000 > background-color: var(--dark-blue);
+16:34:02 379:000 > color: var(--white);
+16:34:02 380:000 > border: 1px solid var(--dark-blue);
+16:34:02 381:000 > border-radius: 5px;
+16:34:02 382:000 > padding: 0.5rem 4rem;
+16:34:02 383:000 > font-family: var(--speech-font);
+16:34:02 384:000 > font-weight: 400;
+16:34:02 385:000 > font-size: 1rem;
+16:34:02 386:000 > text-align: center;
+16:34:02 387:000 > text-decoration: none;
+16:34:02 388:000 > cursor: pointer;
+16:34:02 389:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:34:02 390:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:34:02 391:000 > margin-top: 0;
+16:34:02 392:000 > position: static;
+16:34:02 393:000 > left: auto;
+
+16:34:02 394:000 > }
+16:34:02 396:000 > .rules:hover {
+16:34:02 397:000 > background-color: var(--dark-blue);
+16:34:02 398:000 > border-color: var(--dark-blue);
+16:34:02 399:000 > color: var(--white);
+
+16:34:02 399:022 > }
+16:34:04 370:024 > end; /* Cambia a flex-end para alinearlo a la derecha */
+16:34:05 372:025 > la distancia desde el borde derecho
+16:34:05 372:018 > Opcional: a
+16:34:05 372:008 > 0; /* Elimina el margin-left */
+  margin-right: 80px
+16:34:05 372:002 > margin-
+
+16:34:20 373:016 > 7
+16:34:20 373:017 > 75
+16:34:21 373:018 > 750
+16:34:28 373:016 > 7505
+16:34:28 373:017 > 75050
+16:34:35 373:016 > 750501
+16:34:35 373:017 > 7505010
+16:34:35 373:018 > 75050100
+16:35:46 000:000 > .rules-container {
+  display: flex;
+  justify-content: flex
+16:35:46 002:023 > -end;
+  margin-top: 30px;
+  margin-left:
+16:35:46 004:014 > 0;
+  margin
+16:35:47 005:008 > -right: 60px; /* Ajusta este valor para
+16:35:47 005:047 > moverlo más o menos a la derecha */
+}
+16:36:00 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:36:00 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:36:00 003:000 > :root {
+16:36:00 004:000 > --game-font: "Seymour One", sans-serif;
+16:36:00 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:36:00 006:000 > --dark-purple: rgb(18, 22, 75);
+16:36:00 007:000 > --dark-blue: rgb(42, 118, 180);
+16:36:00 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:36:00 009:000 > --white: rgb(255, 255, 255);
+16:36:00 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:36:00 011:000 > }
+16:36:00 013:000 > *,
+16:36:00 014:000 > *::before,
+16:36:00 015:000 > *::after {
+16:36:01 016:000 > box-sizing: border-box;
+
+16:36:01 017:000 > }
+16:36:01 019:000 > * {
+16:36:01 020:000 > margin: 0;
+16:36:01 021:000 > padding: 0;
+
+16:36:01 022:000 > }
+16:36:01 023:000 > html {
+16:36:01 024:000 > min-height: 100%;
+
+16:36:01 025:000 > }
+16:36:01 026:000 > body {
+16:36:01 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:36:01 028:000 > scrollbar-width: none; /* for Firefox */
+16:36:01 029:000 > overflow-y: scroll;
+16:36:01 030:000 > line-height: 1.5;
+16:36:01 031:000 > -webkit-font-smoothing: antialiased;
+16:36:01 032:000 > height: 100vh;
+
+16:36:01 033:000 > }
+16:36:01 034:000 > body::-webkit-scrollbar {
+16:36:01 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:36:01 036:000 > }
+16:36:01 038:000 > img,
+16:36:01 039:000 > picture,
+16:36:01 040:000 > video,
+16:36:01 041:000 > canvas,
+16:36:01 042:000 > svg {
+16:36:01 043:000 > display: block;
+16:36:01 044:000 > max-width: 100%;
+
+16:36:01 045:000 > }
+16:36:01 046:000 > img {
+16:36:01 047:000 > display: block;
+
+16:36:01 048:000 > }
+16:36:01 050:000 > ul,
+16:36:01 051:000 > ol,
+16:36:01 052:000 > li {
+16:36:01 053:000 > padding: 0;
+16:36:01 054:000 > margin: 0;
+
+16:36:01 055:000 > }
+16:36:01 056:000 > input,
+16:36:01 057:000 > button,
+16:36:01 058:000 > textarea,
+16:36:01 059:000 > select {
+16:36:01 060:000 > font: inherit;
+
+16:36:01 061:000 > }
+16:36:01 062:000 > p,
+16:36:01 063:000 > h1,
+16:36:01 064:000 > h2,
+16:36:01 065:000 > h3,
+16:36:02 066:000 > h4,
+16:36:02 067:000 > h5,
+16:36:02 068:000 > h6 {
+16:36:02 069:000 > overflow-wrap: break-word;
+
+16:36:02 070:000 > }
+16:36:02 072:000 > #root,
+16:36:02 073:000 > #__next {
+16:36:02 074:000 > isolation: isolate;
+
+16:36:02 075:000 > }
+16:36:02 077:000 > main {
+16:36:02 078:000 > position: relative;
+16:36:02 079:000 > min-height: 100%;
+16:36:02 080:000 > background-color: var(--light-blue);
+16:36:02 081:000 > display: flex;
+16:36:02 082:000 > flex-direction: column;
+16:36:02 083:000 > align-items: center;
+16:36:02 084:000 > justify-content: center;
+16:36:02 085:000 > overflow: hidden;
+
+16:36:02 086:000 > }
+16:36:02 087:000 > h1 {
+16:36:02 088:000 > font-family: var(--game-font);
+16:36:02 089:000 > color: var(--dark-purple);
+16:36:02 090:000 > font-size: 6vw;
+16:36:02 091:000 > letter-spacing: 1px;
+16:36:02 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:36:02 093:000 > }
+16:36:02 094:000 > .game-board {
+16:36:02 095:000 > position: relative;
+16:36:02 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:36:02 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:36:02 098:000 > display: flex;
+16:36:02 099:000 > flex-direction: column;
+16:36:02 100:000 > align-items: center;
+16:36:02 101:000 > padding: 25px;
+16:36:02 102:000 > font-size: 30px;
+16:36:02 105:000 > transition:
+16:36:02 103:000 > font-weight: bold;
+16:36:02 104:000 > color: var(--white);
+16:36:02 106:000 > margin-top 0.3s ease,
+16:36:02 109:000 > background: var(--light-blue);
+16:36:02 107:000 > margin-left 0.3s ease,
+16:36:02 114:000 > gap: 1rem;
+16:36:02 108:000 > box-shadow 0.3s ease;
+16:36:02 113:000 > flex-direction: column;
+
+16:36:02 110:000 > }
+16:36:02 112:000 > display: flex;
+16:36:02 111:000 > .game-section {
+
+16:36:02 116:000 > }
+16:36:02 115:000 > align-items: center;
+16:36:02 117:000 > .restart {
+16:36:02 119:000 > left: 180px;
+16:36:02 118:000 > position: absolute;
+16:36:02 121:000 > background-color: var(--dark-purple);
+16:36:02 122:000 > color: var(--white);
+16:36:02 123:000 > padding: 0.5rem 4rem;
+16:36:02 124:000 > cursor: pointer;
+16:36:02 120:000 > margin-top: 400px;
+16:36:02 126:000 > font-family: var(--speech-font);
+16:36:02 125:000 > border: 1px solid var(--dark-purple);
+16:36:02 127:000 > font-weight: 400;
+16:36:02 128:000 > border-radius: 5px;
+16:36:02 129:000 > transition: all ease-in-out 0.3s;
+
+16:36:02 130:000 > }
+16:36:02 132:000 > .rules {
+16:36:02 133:000 > display: inline-block;
+16:36:02 134:000 > background-color: var(--dark-purple);
+16:36:02 135:000 > color: var(--white);
+16:36:02 136:000 > border: 1px solid var(--dark-purple);
+16:36:02 137:000 > border-radius: 5px;
+16:36:02 138:000 > padding: 0.5rem 4rem;
+16:36:02 139:000 > font-family: var(--speech-font);
+16:36:02 140:000 > font-weight: 400;
+16:36:02 141:000 > font-size: 1rem;
+16:36:02 142:000 > text-align: center;
+16:36:02 143:000 > text-decoration: none;
+16:36:02 144:000 > cursor: pointer;
+16:36:03 145:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:36:03 146:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:36:03 147:000 > margin-top: 0;
+16:36:03 148:000 > position: static;
+16:36:03 149:000 > left: auto;
+
+16:36:03 150:000 > }
+16:36:03 151:000 > .status {
+16:36:03 152:000 > margin-bottom: 10px;
+
+16:36:03 153:000 > }
+16:36:03 155:000 > .square {
+16:36:03 156:000 > background: var(--white);
+16:36:03 157:000 > border: 10px solid var(--dark-purple);
+16:36:03 158:000 > cursor: pointer;
+16:36:03 159:000 > float: left;
+16:36:03 160:000 > font-size: 6vw;
+16:36:03 161:000 > font-weight: bold;
+16:36:03 162:000 > line-height: 34px;
+16:36:03 163:000 > height: 8rem;
+16:36:03 164:000 > margin-right: -1px;
+16:36:03 165:000 > margin-top: -1px;
+16:36:03 166:000 > padding: 0;
+16:36:03 167:000 > text-align: center;
+16:36:03 168:000 > width: 8rem;
+16:36:03 169:000 > color: var(--dark-purple);
+16:36:03 170:000 > font-family: var(--game-font);
+
+16:36:03 171:000 > }
+16:36:03 173:000 > .square:focus {
+16:36:03 174:000 > outline: none;
+
+16:36:03 175:000 > }
+16:36:03 177:000 > .game {
+16:36:03 178:000 > display: grid;
+16:36:03 179:000 > grid-template-columns: repeat(2, 1fr);
+16:36:03 180:000 > max-width: 1200px;
+16:36:03 181:000 > width: 100%;
+16:36:03 182:000 > align-items: center;
+16:36:03 183:000 > justify-content: space-between;
+
+16:36:03 184:000 > }
+16:36:03 186:000 > .friends {
+16:36:03 187:000 > display: flex;
+16:36:03 188:000 > justify-items: space-between;
+16:36:03 189:000 > max-width: 35rem;
+16:36:03 190:000 > width: 100%;
+16:36:03 191:000 > height: auto;
+
+16:36:03 192:000 > }
+16:36:03 194:000 > .friends img {
+16:36:03 195:000 > height: 22rem;
+16:36:03 196:000 > margin-right: 20px;
+
+16:36:04 197:000 > }
+16:36:04 200:000 > .game img {
+16:36:04 201:000 > max-width: 35rem;
+16:36:04 202:000 > width: 100%;
+16:36:04 206:000 > min-width: 20rem;
+16:36:04 203:000 > position: relative;
+16:36:04 207:000 > margin: 0 auto;
+16:36:04 205:000 > object-fit: contain;
+16:36:04 204:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+
+16:36:04 208:000 > }
+16:36:04 210:000 > .game-info {
+16:36:04 211:000 > position: absolute;
+
+16:36:04 212:000 > }
+16:36:04 214:000 > .game-information {
+16:36:04 215:000 > position: relative;
+
+16:36:04 216:000 > }
+16:36:04 218:000 > .player-x {
+16:36:04 223:000 > margin-left: 23rem;
+
+16:36:04 220:000 > }
+16:36:04 222:000 > .player-o {
+16:36:04 219:000 > margin-left: 3rem;
+16:36:04 224:000 > /* margin-top: -3rem; */
+
+16:36:04 225:000 > }
+16:36:04 227:000 > .player-x,
+16:36:04 228:000 > .player-o {
+16:36:04 229:000 > position: absolute;
+16:36:04 230:000 > left: 500px; /*muevo los globos a la derecha*/
+16:36:04 233:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:36:04 231:000 > top: -152px;
+16:36:04 232:000 > transform: translatey(0px);
+16:36:04 234:000 > animation: float 5s ease-in-out infinite;
+16:36:04 238:000 > color: var(--dark-purple);
+16:36:04 237:000 > letter-spacing: 1px;
+16:36:04 239:000 > padding: 1rem 3rem;
+16:36:04 235:000 > mix-blend-mode: multiply;
+16:36:04 236:000 > text-align: center;
+16:36:04 240:000 > border-radius: 11px;
+16:36:04 242:000 > box-shadow: 10px 10px var(--dark-blue);
+16:36:04 241:000 > width: max-content;
+16:36:04 244:000 > background-color: var(--light-grey);
+16:36:04 245:000 > font-family: var(--speech-font);
+16:36:04 243:000 > font-size: 2vw;
+
+16:36:04 246:000 > }
+16:36:04 248:000 > .player-x:after,
+16:36:04 250:000 > transform: translatey(0px);
+16:36:04 249:000 > .player-o:after {
+16:36:04 251:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:36:04 253:000 > content: ".";
+16:36:04 252:000 > animation: float2 5s ease-in-out infinite;
+16:36:04 255:000 > font-size: 4vw;
+16:36:04 254:000 > text-align: left;
+16:36:04 256:000 > width: 55px;
+16:36:04 257:000 > height: 11px;
+16:36:04 259:000 > border-radius: 11px;
+16:36:04 260:000 > background-color: var(--light-grey);
+16:36:04 258:000 > line-height: 10px;
+16:36:04 261:000 > position: absolute;
+16:36:04 264:000 > left: 0;
+16:36:04 262:000 > display: block;
+16:36:04 265:000 > box-shadow: 12px 12px var(--dark-blue);
+16:36:04 263:000 > bottom: -20px;
+
+16:36:04 267:000 > }
+16:36:04 266:000 > z-index: -2;
+16:36:04 269:000 > @-webkit-keyframes float {
+16:36:04 270:000 > 0% {
+
+16:36:04 272:000 > }
+16:36:04 273:000 > 50% {
+16:36:04 274:000 > transform: translatey(-5px);
+16:36:04 276:000 > 100% {
+16:36:04 271:000 > transform: translatey(0px);
+16:36:04 277:000 > transform: translatey(0px);
+
+16:36:04 275:000 > }
+16:36:04 281:000 > @keyframes float {
+16:36:04 282:000 > 0% {
+
+16:36:04 279:000 > }
+16:36:04 283:000 > transform: translatey(0px);
+
+16:36:04 284:000 > }
+16:36:04 286:000 > transform: translatey(-5px);
+
+16:36:04 287:000 > }
+16:36:04 285:000 > 50% {
+
+16:36:04 278:000 > }
+16:36:04 288:000 > 100% {
+16:36:04 289:000 > transform: translatey(0px);
+
+16:36:04 291:000 > }
+
+16:36:04 290:000 > }
+16:36:04 292:000 > @-webkit-keyframes float2 {
+16:36:04 295:000 > transform: translatey(0px);
+16:36:04 294:000 > line-height: 30px;
+16:36:04 293:000 > 0% {
+16:36:04 298:000 > transform: translatey(-20px);
+16:36:04 297:000 > 55% {
+
+16:36:04 299:000 > }
+
+16:36:04 296:000 > }
+16:36:04 303:000 > 100% {
+
+16:36:04 302:000 > }
+16:36:04 301:000 > line-height: 10px;
+16:36:04 300:000 > 60% {
+
+16:36:04 306:000 > }
+
+16:36:04 307:000 > }
+16:36:04 305:000 > transform: translatey(0px);
+16:36:04 304:000 > line-height: 30px;
+16:36:04 309:000 > 0% {
+16:36:04 310:000 > line-height: 30px;
+16:36:04 311:000 > transform: translatey(0px);
+16:36:04 308:000 > @keyframes float2 {
+
+16:36:04 315:000 > }
+16:36:04 313:000 > 55% {
+
+16:36:04 312:000 > }
+16:36:04 314:000 > transform: translatey(-5px);
+
+16:36:04 318:000 > }
+16:36:04 316:000 > 60% {
+16:36:04 317:000 > line-height: 10px;
+16:36:04 319:000 > 100% {
+16:36:04 320:000 > line-height: 30px;
+16:36:04 321:000 > transform: translatey(0px);
+
+16:36:04 322:000 > }
+
+16:36:04 323:000 > }
+16:36:04 325:000 > @media (hover: hover) {
+16:36:05 326:000 > .restart:hover, .rules:hover {
+16:36:05 327:000 > transition: all ease-in-out 0.3s;
+16:36:05 328:000 > background-color: var(--dark-blue);
+16:36:05 329:000 > border-color: var(--dark-blue);
+
+16:36:05 330:000 > }
+
+16:36:05 331:000 > }
+16:36:06 333:000 > @media screen and (max-width: 900px) {
+16:36:06 334:000 > .game {
+16:36:06 335:000 > grid-template-columns: 1fr;
+16:36:06 336:000 > margin-bottom: 3rem;
+
+16:36:06 337:000 > }
+
+16:36:06 338:000 > }
+16:36:06 340:000 > .title {
+16:36:06 341:000 > display: flex;
+16:36:07 342:000 > flex-direction: column;
+16:36:07 345:000 > .title h1 {
+
+16:36:07 343:000 > }
+16:36:07 346:000 > z-index: 1;
+16:36:07 347:000 > position: relative;
+16:36:07 348:000 > top: -150px;
+16:36:07 349:000 > padding-bottom: 20px;
+
+16:36:07 350:000 > }
+16:36:07 352:000 > .title .shadow{
+16:36:07 353:000 > background: rgb(251, 255, 0);
+16:36:07 354:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:36:07 355:000 > height: 6vw;
+16:36:07 356:000 > width: 100%;
+16:36:07 357:000 > z-index: 0;
+16:36:07 358:000 > position: relative;
+16:36:07 359:000 > top: -20px; /* baja la sombra naranja un poco */
+
+16:36:07 360:000 > }
+16:36:07 362:000 > .game-info {
+16:36:07 363:000 > display: flex;
+16:36:07 364:000 > flex-direction: column;
+16:36:07 365:000 > justify-items: center;
+
+16:36:07 366:000 > }
+16:36:07 368:000 > .rules-container {
+16:36:07 369:000 > display: flex;
+16:36:07 370:000 > justify-content: flex-end; /* Cambia a flex-end para alinearlo a la derecha */
+16:36:07 371:000 > margin-top: 30px;
+16:36:07 372:000 > margin-left: 0; /* Elimina el margin-left */
+16:36:07 373:000 > margin-right: 60px; /* Ajusta este valor para moverlo más o menos a la derecha */
+
+16:36:07 374:000 > }
+16:36:07 376:000 > .rules {
+16:36:07 377:000 > display: inline-block;
+16:36:07 378:000 > background-color: var(--dark-blue);
+16:36:07 379:000 > color: var(--white);
+16:36:07 380:000 > border: 1px solid var(--dark-blue);
+16:36:07 381:000 > border-radius: 5px;
+16:36:07 382:000 > padding: 0.5rem 4rem;
+16:36:07 383:000 > font-family: var(--speech-font);
+16:36:07 384:000 > font-weight: 400;
+16:36:07 385:000 > font-size: 1rem;
+16:36:07 386:000 > text-align: center;
+16:36:07 387:000 > text-decoration: none;
+16:36:07 388:000 > cursor: pointer;
+16:36:08 389:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:36:08 390:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:36:08 391:000 > margin-top: 0;
+16:36:08 392:000 > position: static;
+16:36:08 393:000 > left: auto;
+
+16:36:08 394:000 > }
+16:36:08 396:000 > .rules:hover {
+16:36:08 397:000 > background-color: var(--dark-blue);
+16:36:08 398:000 > border-color: var(--dark-blue);
+16:36:08 399:000 > color: var(--white);
+
+16:36:08 400:000 > }
+
+16:36:09 373:077 > a
+16:36:09 373:043 > este valor para moverlo más o menos a la
+16:36:09 373:026 > A
+16:36:09 373:016 > A6
+16:37:40 000:000 > <div className="friends">
+16:37:40 000:025 > {/* astronauta 1 */}
+16:37:40 001:022 > {/* astronauta 2 */}
+</div>
+<div className="rules-
+16:37:40 004:022 > container">
+  <a
+    href=
+16:37:41 006:009 > "https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="rules"
+  >
+16:37:41 010:003 > Reglas del juego
+  </a>
+16:37:41 012:006 > </div>
+16:37:41 000:000 > <div className="friends-column">
+  <div className
+16:37:41 001:016 > ="friends">
+    {/* astronauta 1 */}
+    {/*
+16:37:41 003:007 > astronauta 2 */}
+  </div>
+16:37:41 004:008 > <div className
+16:37:41 005:016 > ="rules
+16:37:41 005:023 > -container">
+    <a
+      href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="rules"
+    >
+      Reglas del juego
+    </a>
+  </div>
+</div>
+16:37:41 000:000 > // Agrega esto:
+.friends-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* o center si lo quieres centrado */
+  margin-right: 60px; /* igual que .rules-container */
+}
+
+.rules-container {
+  margin-top: 30px;
+  margin-right: 0;
+  justify-content: flex-end;
+  width: 100%;
+}
+16:37:41 000:000 > <div className="friends-column">
+  <div className="friends">
+    {/* astronauta 1 */}
+    {/* astronauta 2 */}
+  </div>
+  <div className="rules-container">
+    <a
+      href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="rules"
+    >
+      Reglas del juego
+16:37:41 012:022 > </a>
+  </div>
+</div>
+16:37:42 000:000 > //
+16:37:42 000:002 > Agrega esto:
+.friends-
+16:37:42 001:009 > column {
+  display: flex;
+16:37:42 002:016 > flex-direction:
+16:37:42 003:017 > column;
+  align-
+16:37:42 004:008 > items: flex-end;
+16:37:42 004:024 > /* o center
+16:37:42 004:036 > si lo quieres centrado
+16:37:42 004:059 > */
+  margin-right:
+16:37:42 005:015 > 60px; /* igual que
+16:37:42 005:034 > .rules-
+16:37:42 005:042 > container */
+}
+16:37:42 006:001 > .rules-container {
+16:37:42 008:018 > margin-top: 30px;
+16:37:42 009:019 > margin-right:
+16:37:42 010:015 > 0;
+  justify-content:
+16:37:42 011:018 > flex-end;
+  width:
+16:37:42 012:008 > 100%;
+}
+16:38:03 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:38:04 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:38:07 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:39:25 000:000 > // ...existing code...
+<section
+16:39:25 001:008 > data-c2c="index.js
+16:39:25 001:027 > |section#40" className=
+16:39:25 001:050 > "game">
+  <GameInfo
+    status={status}
+    winner={winner}
+    xIsNext
+16:39:25 005:011 > ={this.state.xIsNext}
+  />
+16:39:25 006:004 > <Board
+    squares={current.squares}
+    onClick={(i) =
+16:39:25 009:018 > > this.handleClick(i)}
+16:39:26 009:040 > jumpTo={(i) => this.jumpTo(i)}
+  />
+16:39:26 011:004 > <div className
+16:39:26 012:016 > ="friends">
+16:39:26 012:027 > {/* Aquí van los astronautas */}
+  </div>
+  {/*
+16:39:26 015:005 > Botón "Reglas del juego" debajo de los astronautas
+16:39:26 015:056 > */}
+  <div className="rules-container">
+16:39:26 016:035 > <a
+      href
+16:39:26 018:010 > ="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+      target="_blank"
+      rel=
+16:39:26 020:010 > "noopener noreferrer"
+16:39:26 020:031 > className="rules"
+    >
+      Reglas del juego
+    </a>
+  </div>
+</section>
+// ...existing code...
+16:40:20 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:40:53 000:000 > .rules-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 220px;   /* Aumenta este valor hasta que el botón quede debajo de los astronautas */
+  margin-left: 0;
+  margin-right: 60px;
+}
+16:40:53 000:000 > .rules-container {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 220px;   /* Aumenta este
+16:40:53 003:038 > valor hasta que el botón
+16:40:53 003:063 > quede debajo
+16:40:53 003:076 > de los astronautas */
+16:40:53 003:098 > margin-left:
+16:40:53 004:014 > 0;
+  margin-right:
+16:40:53 005:015 > 60px;
+}
+16:41:05 000:000 > @import url("https://fonts.googleapis.com/css2?family=Seymour+One&display=swap");
+16:41:05 001:000 > @import url("https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@100;400&display=swap");
+16:41:05 003:000 > :root {
+16:41:05 004:000 > --game-font: "Seymour One", sans-serif;
+16:41:05 005:000 > --speech-font: "Sofia Sans", sans-serif;
+16:41:05 006:000 > --dark-purple: rgb(18, 22, 75);
+16:41:05 007:000 > --dark-blue: rgb(42, 118, 180);
+16:41:05 008:000 > --light-blue: rgba(121, 185, 255, 255);
+16:41:05 009:000 > --white: rgb(255, 255, 255);
+16:41:05 010:000 > --light-grey: rgb(221, 221, 221);
+
+16:41:05 011:000 > }
+16:41:05 013:000 > *,
+16:41:05 014:000 > *::before,
+16:41:05 015:000 > *::after {
+
+16:41:05 017:000 > }
+16:41:05 016:000 > box-sizing: border-box;
+16:41:05 019:000 > * {
+16:41:05 020:000 > margin: 0;
+16:41:05 021:000 > padding: 0;
+
+16:41:05 022:000 > }
+16:41:05 023:000 > html {
+16:41:05 024:000 > min-height: 100%;
+
+16:41:05 025:000 > }
+16:41:05 026:000 > body {
+16:41:05 027:000 > -ms-overflow-style: none; /* for Internet Explorer, Edge */
+16:41:05 028:000 > scrollbar-width: none; /* for Firefox */
+16:41:05 029:000 > overflow-y: scroll;
+16:41:05 030:000 > line-height: 1.5;
+16:41:05 031:000 > -webkit-font-smoothing: antialiased;
+16:41:05 032:000 > height: 100vh;
+
+16:41:05 033:000 > }
+16:41:05 034:000 > body::-webkit-scrollbar {
+16:41:05 035:000 > display: none; /* for Chrome, Safari, and Opera */
+
+16:41:05 036:000 > }
+16:41:05 038:000 > img,
+16:41:05 039:000 > picture,
+16:41:05 040:000 > video,
+16:41:05 041:000 > canvas,
+16:41:05 042:000 > svg {
+16:41:05 043:000 > display: block;
+16:41:06 044:000 > max-width: 100%;
+
+16:41:06 045:000 > }
+16:41:06 046:000 > img {
+
+16:41:06 048:000 > }
+16:41:06 047:000 > display: block;
+16:41:06 050:000 > ul,
+16:41:06 052:000 > li {
+16:41:06 053:000 > padding: 0;
+16:41:06 051:000 > ol,
+16:41:06 054:000 > margin: 0;
+
+16:41:06 055:000 > }
+16:41:06 056:000 > input,
+16:41:06 057:000 > button,
+16:41:06 058:000 > textarea,
+16:41:06 059:000 > select {
+16:41:06 060:000 > font: inherit;
+
+16:41:06 061:000 > }
+16:41:06 062:000 > p,
+16:41:06 063:000 > h1,
+16:41:06 064:000 > h2,
+16:41:06 065:000 > h3,
+16:41:06 066:000 > h4,
+16:41:06 067:000 > h5,
+16:41:06 068:000 > h6 {
+16:41:06 069:000 > overflow-wrap: break-word;
+
+16:41:06 070:000 > }
+16:41:06 072:000 > #root,
+16:41:06 073:000 > #__next {
+16:41:06 074:000 > isolation: isolate;
+
+16:41:06 075:000 > }
+16:41:06 077:000 > main {
+16:41:06 078:000 > position: relative;
+16:41:06 079:000 > min-height: 100%;
+16:41:06 080:000 > background-color: var(--light-blue);
+16:41:06 081:000 > display: flex;
+16:41:06 082:000 > flex-direction: column;
+16:41:06 083:000 > align-items: center;
+16:41:06 084:000 > justify-content: center;
+16:41:06 085:000 > overflow: hidden;
+
+16:41:06 086:000 > }
+16:41:06 087:000 > h1 {
+16:41:06 088:000 > font-family: var(--game-font);
+16:41:06 089:000 > color: var(--dark-purple);
+16:41:06 090:000 > font-size: 6vw;
+16:41:06 091:000 > letter-spacing: 1px;
+16:41:06 092:000 > padding: 1rem 1rem 6rem 1rem;
+
+16:41:06 093:000 > }
+16:41:06 094:000 > .game-board {
+16:41:06 095:000 > position: relative;
+16:41:06 096:000 > left: -750px; /*muevo el tablero a la izquierda*/
+16:41:07 097:000 > top : -80px; /*muevo el tablero un poco hacia arriba*/
+16:41:07 098:000 > display: flex;
+16:41:07 099:000 > flex-direction: column;
+16:41:07 100:000 > align-items: center;
+16:41:07 101:000 > padding: 25px;
+16:41:07 102:000 > font-size: 30px;
+16:41:07 103:000 > font-weight: bold;
+16:41:07 104:000 > color: var(--white);
+16:41:07 105:000 > transition:
+16:41:07 106:000 > margin-top 0.3s ease,
+16:41:07 107:000 > margin-left 0.3s ease,
+16:41:07 108:000 > box-shadow 0.3s ease;
+16:41:07 109:000 > background: var(--light-blue);
+
+16:41:07 110:000 > }
+16:41:07 111:000 > .game-section {
+16:41:07 112:000 > display: flex;
+16:41:07 113:000 > flex-direction: column;
+16:41:07 114:000 > gap: 1rem;
+16:41:07 115:000 > align-items: center;
+
+16:41:07 116:000 > }
+16:41:07 117:000 > .restart {
+16:41:07 118:000 > position: absolute;
+16:41:07 119:000 > left: 180px;
+16:41:07 120:000 > margin-top: 400px;
+16:41:07 121:000 > background-color: var(--dark-purple);
+16:41:07 122:000 > color: var(--white);
+16:41:07 123:000 > padding: 0.5rem 4rem;
+16:41:07 124:000 > cursor: pointer;
+16:41:07 128:000 > border-radius: 5px;
+16:41:07 127:000 > font-weight: 400;
+16:41:07 125:000 > border: 1px solid var(--dark-purple);
+
+16:41:07 130:000 > }
+16:41:07 129:000 > transition: all ease-in-out 0.3s;
+16:41:07 126:000 > font-family: var(--speech-font);
+16:41:07 134:000 > background-color: var(--dark-purple);
+16:41:07 132:000 > .rules {
+16:41:07 133:000 > display: inline-block;
+16:41:07 135:000 > color: var(--white);
+16:41:07 136:000 > border: 1px solid var(--dark-purple);
+16:41:07 137:000 > border-radius: 5px;
+16:41:07 138:000 > padding: 0.5rem 4rem;
+16:41:07 139:000 > font-family: var(--speech-font);
+16:41:07 140:000 > font-weight: 400;
+16:41:07 141:000 > font-size: 1rem;
+16:41:07 142:000 > text-align: center;
+16:41:07 143:000 > text-decoration: none;
+16:41:07 145:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:41:07 144:000 > cursor: pointer;
+16:41:07 146:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:41:07 147:000 > margin-top: 0;
+16:41:07 148:000 > position: static;
+16:41:07 149:000 > left: auto;
+
+16:41:07 150:000 > }
+16:41:07 151:000 > .status {
+16:41:07 152:000 > margin-bottom: 10px;
+
+16:41:07 153:000 > }
+16:41:07 155:000 > .square {
+16:41:07 156:000 > background: var(--white);
+16:41:07 157:000 > border: 10px solid var(--dark-purple);
+16:41:07 158:000 > cursor: pointer;
+16:41:07 159:000 > float: left;
+16:41:07 160:000 > font-size: 6vw;
+16:41:07 161:000 > font-weight: bold;
+16:41:07 162:000 > line-height: 34px;
+16:41:07 163:000 > height: 8rem;
+16:41:08 164:000 > margin-right: -1px;
+16:41:08 165:000 > margin-top: -1px;
+16:41:08 166:000 > padding: 0;
+16:41:08 167:000 > text-align: center;
+16:41:08 168:000 > width: 8rem;
+16:41:08 169:000 > color: var(--dark-purple);
+16:41:08 170:000 > font-family: var(--game-font);
+
+16:41:08 171:000 > }
+16:41:08 173:000 > .square:focus {
+16:41:08 174:000 > outline: none;
+
+16:41:08 175:000 > }
+16:41:08 177:000 > .game {
+16:41:08 178:000 > display: grid;
+16:41:08 179:000 > grid-template-columns: repeat(2, 1fr);
+16:41:08 180:000 > max-width: 1200px;
+16:41:08 181:000 > width: 100%;
+16:41:08 182:000 > align-items: center;
+16:41:08 183:000 > justify-content: space-between;
+
+16:41:08 184:000 > }
+16:41:08 186:000 > .friends {
+16:41:08 187:000 > display: flex;
+16:41:08 188:000 > justify-items: space-between;
+16:41:08 189:000 > max-width: 35rem;
+16:41:08 190:000 > width: 100%;
+16:41:08 191:000 > height: auto;
+
+16:41:08 192:000 > }
+16:41:08 194:000 > .friends img {
+16:41:08 195:000 > height: 22rem;
+16:41:08 196:000 > margin-right: 20px;
+
+16:41:08 197:000 > }
+16:41:08 200:000 > .game img {
+16:41:08 201:000 > max-width: 35rem;
+16:41:08 202:000 > width: 100%;
+16:41:08 203:000 > position: relative;
+16:41:08 204:000 > left: 500px; /*muevo a los astronaustas a la derecha*/
+16:41:08 205:000 > object-fit: contain;
+16:41:08 206:000 > min-width: 20rem;
+16:41:08 207:000 > margin: 0 auto;
+
+16:41:08 208:000 > }
+16:41:08 210:000 > .game-info {
+16:41:08 211:000 > position: absolute;
+
+16:41:08 212:000 > }
+16:41:08 214:000 > .game-information {
+16:41:08 215:000 > position: relative;
+
+16:41:08 216:000 > }
+16:41:08 219:000 > margin-left: 3rem;
+16:41:08 218:000 > .player-x {
+
+16:41:08 220:000 > }
+
+16:41:08 225:000 > }
+16:41:08 222:000 > .player-o {
+16:41:08 228:000 > .player-o {
+16:41:08 223:000 > margin-left: 23rem;
+16:41:08 224:000 > /* margin-top: -3rem; */
+16:41:08 227:000 > .player-x,
+16:41:08 229:000 > position: absolute;
+16:41:08 230:000 > left: 500px; /*muevo los globos a la derecha*/
+16:41:08 234:000 > animation: float 5s ease-in-out infinite;
+16:41:08 231:000 > top: -152px;
+16:41:08 233:000 > -webkit-animation: float 5s ease-in-out infinite;
+16:41:08 232:000 > transform: translatey(0px);
+16:41:08 235:000 > mix-blend-mode: multiply;
+16:41:08 236:000 > text-align: center;
+16:41:08 238:000 > color: var(--dark-purple);
+16:41:08 237:000 > letter-spacing: 1px;
+16:41:08 240:000 > border-radius: 11px;
+16:41:08 239:000 > padding: 1rem 3rem;
+16:41:08 241:000 > width: max-content;
+16:41:08 242:000 > box-shadow: 10px 10px var(--dark-blue);
+16:41:08 243:000 > font-size: 2vw;
+16:41:08 245:000 > font-family: var(--speech-font);
+
+16:41:08 246:000 > }
+16:41:08 244:000 > background-color: var(--light-grey);
+16:41:08 249:000 > .player-o:after {
+16:41:08 248:000 > .player-x:after,
+16:41:08 251:000 > -webkit-animation: float2 5s ease-in-out infinite;
+16:41:08 252:000 > animation: float2 5s ease-in-out infinite;
+16:41:08 254:000 > text-align: left;
+16:41:08 250:000 > transform: translatey(0px);
+16:41:08 256:000 > width: 55px;
+16:41:08 255:000 > font-size: 4vw;
+16:41:08 253:000 > content: ".";
+16:41:08 257:000 > height: 11px;
+16:41:08 259:000 > border-radius: 11px;
+16:41:09 260:000 > background-color: var(--light-grey);
+16:41:09 262:000 > display: block;
+16:41:08 258:000 > line-height: 10px;
+16:41:09 261:000 > position: absolute;
+16:41:09 263:000 > bottom: -20px;
+16:41:09 264:000 > left: 0;
+
+16:41:09 267:000 > }
+16:41:09 265:000 > box-shadow: 12px 12px var(--dark-blue);
+16:41:09 270:000 > 0% {
+16:41:09 266:000 > z-index: -2;
+16:41:09 271:000 > transform: translatey(0px);
+16:41:09 269:000 > @-webkit-keyframes float {
+16:41:09 274:000 > transform: translatey(-5px);
+
+16:41:09 272:000 > }
+16:41:09 273:000 > 50% {
+16:41:09 277:000 > transform: translatey(0px);
+
+16:41:09 278:000 > }
+16:41:09 276:000 > 100% {
+
+16:41:09 275:000 > }
+16:41:09 281:000 > @keyframes float {
+16:41:09 283:000 > transform: translatey(0px);
+
+16:41:09 284:000 > }
+16:41:09 282:000 > 0% {
+
+16:41:09 279:000 > }
+16:41:09 286:000 > transform: translatey(-5px);
+16:41:09 285:000 > 50% {
+
+16:41:09 287:000 > }
+16:41:09 288:000 > 100% {
+16:41:09 289:000 > transform: translatey(0px);
+
+16:41:09 290:000 > }
+
+16:41:09 291:000 > }
+16:41:09 292:000 > @-webkit-keyframes float2 {
+16:41:09 293:000 > 0% {
+16:41:09 294:000 > line-height: 30px;
+16:41:09 295:000 > transform: translatey(0px);
+
+16:41:09 296:000 > }
+16:41:09 297:000 > 55% {
+16:41:09 298:000 > transform: translatey(-20px);
+
+16:41:09 299:000 > }
+16:41:09 300:000 > 60% {
+16:41:09 301:000 > line-height: 10px;
+
+16:41:09 302:000 > }
+16:41:09 303:000 > 100% {
+16:41:09 304:000 > line-height: 30px;
+16:41:09 305:000 > transform: translatey(0px);
+
+16:41:09 306:000 > }
+
+16:41:09 307:000 > }
+16:41:09 308:000 > @keyframes float2 {
+16:41:09 309:000 > 0% {
+16:41:09 310:000 > line-height: 30px;
+16:41:09 311:000 > transform: translatey(0px);
+
+16:41:09 312:000 > }
+16:41:09 313:000 > 55% {
+
+16:41:09 315:000 > }
+16:41:09 314:000 > transform: translatey(-5px);
+16:41:09 316:000 > 60% {
+16:41:09 317:000 > line-height: 10px;
+
+16:41:09 318:000 > }
+16:41:09 319:000 > 100% {
+16:41:09 320:000 > line-height: 30px;
+16:41:09 321:000 > transform: translatey(0px);
+
+16:41:09 322:000 > }
+
+16:41:09 323:000 > }
+16:41:09 325:000 > @media (hover: hover) {
+16:41:09 326:000 > .restart:hover, .rules:hover {
+16:41:09 327:000 > transition: all ease-in-out 0.3s;
+16:41:09 328:000 > background-color: var(--dark-blue);
+16:41:09 329:000 > border-color: var(--dark-blue);
+
+16:41:09 330:000 > }
+
+16:41:09 331:000 > }
+16:41:10 333:000 > @media screen and (max-width: 900px) {
+16:41:10 334:000 > .game {
+16:41:10 335:000 > grid-template-columns: 1fr;
+16:41:10 336:000 > margin-bottom: 3rem;
+
+16:41:10 337:000 > }
+
+16:41:10 338:000 > }
+16:41:10 340:000 > .title {
+16:41:10 341:000 > display: flex;
+16:41:10 342:000 > flex-direction: column;
+
+16:41:10 343:000 > }
+16:41:10 345:000 > .title h1 {
+16:41:10 346:000 > z-index: 1;
+16:41:10 347:000 > position: relative;
+16:41:10 348:000 > top: -150px;
+16:41:10 349:000 > padding-bottom: 20px;
+
+16:41:10 350:000 > }
+16:41:10 352:000 > .title .shadow{
+16:41:10 353:000 > background: rgb(251, 255, 0);
+16:41:10 354:000 > transform: skewX(-30deg) rotateZ(-2deg);
+16:41:10 355:000 > height: 6vw;
+16:41:10 356:000 > width: 100%;
+16:41:10 357:000 > z-index: 0;
+16:41:10 358:000 > position: relative;
+16:41:10 359:000 > top: -20px; /* baja la sombra naranja un poco */
+
+16:41:10 360:000 > }
+16:41:10 362:000 > .game-info {
+16:41:10 363:000 > display: flex;
+16:41:10 364:000 > flex-direction: column;
+16:41:10 365:000 > justify-items: center;
+
+16:41:10 366:000 > }
+16:41:10 368:000 > .rules-container {
+16:41:10 369:000 > display: flex;
+16:41:10 370:000 > justify-content: flex-end; /* Cambia a flex-end para alinearlo a la derecha */
+16:41:10 371:000 > margin-top: 220px;   /* Aumenta este valor hasta que el botón quede debajo de los astronautas */
+16:41:10 372:000 > margin-left: 0; /* Elimina el margin-left */
+16:41:10 373:000 > margin-right: 60px; /* Ajusta este valor para moverlo más o menos a la derecha */
+
+16:41:10 374:000 > }
+16:41:10 376:000 > .rules {
+16:41:10 377:000 > display: inline-block;
+16:41:10 378:000 > background-color: var(--dark-blue);
+16:41:10 379:000 > color: var(--white);
+16:41:10 380:000 > border: 1px solid var(--dark-blue);
+16:41:10 381:000 > border-radius: 5px;
+16:41:10 382:000 > padding: 0.5rem 4rem;
+16:41:10 383:000 > font-family: var(--speech-font);
+16:41:10 384:000 > font-weight: 400;
+16:41:10 385:000 > font-size: 1rem;
+16:41:10 386:000 > text-align: center;
+16:41:10 387:000 > text-decoration: none;
+16:41:11 388:000 > cursor: pointer;
+16:41:11 389:000 > transition: background 0.3s, border 0.3s, color 0.3s;
+16:41:11 390:000 > box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+16:41:11 391:000 > margin-top: 0;
+16:41:11 392:000 > position: static;
+16:41:11 393:000 > left: auto;
+
+16:41:11 394:000 > }
+16:41:11 396:000 > .rules:hover {
+16:41:11 397:000 > background-color: var(--dark-blue);
+16:41:11 398:000 > border-color: var(--dark-blue);
+16:41:11 399:000 > color: var(--white);
+
+16:41:11 400:000 > }
+16:41:16 371:019 > /* Aumenta este valor hasta que el botón quede debajo de los astronautas */
+16:41:16 371:014 > 22
+
+16:41:32 371:014 > 1
+16:41:32 371:015 > 12
+16:41:32 371:016 > 120
+16:41:49 371:014 > 1208
+16:41:49 371:015 > 12080
+16:41:53 371:014 > 120800
+
+16:42:07 372:015 > 0
+16:42:07 372:016 > 0p
+16:42:07 372:017 > 0px
+16:42:15 372:015 > 0px5
+16:42:15 372:016 > 0px50
+
+16:42:23 373:016 > 1
+16:42:23 373:017 > 10
+16:42:23 373:018 > 100
+
+16:42:30 372:015 > 1
+16:42:31 372:016 > 10
+16:42:31 372:017 > 100
+
+16:42:36 373:016 > 0
+16:42:37 373:017 > 0p
+16:42:37 373:018 > 0px
+16:42:42 373:016 > 0px-
+16:42:42 373:017 > 0px-1
+16:42:44 373:018 > 0px-10
+16:42:52 373:017 > 0px-102
+16:42:57 373:017 > 0px-1023
+16:43:05 373:017 > 0px-10234
+16:43:12 373:017 > 0px-102345
+16:43:12 373:018 > 0px-1023450
+16:43:14 373:017 > 0px-10234503
+16:43:14 373:018 > 0px-102345035
+
+16:43:23 372:018 > 2
+16:43:23 372:019 > 25
