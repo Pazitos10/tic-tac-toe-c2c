@@ -332,7 +332,7 @@ h1 {
 }
 
 .title .shadow{
-  background: orange;
+  background: rgb(251, 255, 0);
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
   width: 100%;
