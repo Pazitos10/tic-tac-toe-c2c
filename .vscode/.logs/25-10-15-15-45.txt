@@ -4258,3 +4258,342 @@ root.render(<Router basename={process.env.REACT_APP_URI}>
 
 16:43:23 372:018 > 2
 16:43:23 372:019 > 25
+16:45:55 117:000 > .restart {
+  position: absolute;
+  left: 180px;
+  margin-top: 400px;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+.rules {
+  display: inline-block;
+  background-color: var(--dark-purple);
+  color: var(--white);
+  border: 1px solid var(--dark-purple);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+  margin-top: 0;
+  position: static;
+  left: auto;
+}
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  left: 500px; /*muevo a los astronaustas a la derecha*/
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+.player-x,
+.player-o {
+  position: absolute;
+  left: 500px; /*muevo los globos a la derecha*/
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: rgb(251, 255, 0);
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: -20px; /* baja la sombra naranja un poco */
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: flex-end; /* Cambia a flex-end para alinearlo a la derecha */
+  margin-top: 0px;   /* Aumenta este valor hasta que el botón quede debajo de los astronautas */
+  margin-right: -325px; /* Ajusta este valor para moverlo más o menos a la derecha */
+}
+
+.rules {
+  display: inline-block;
+  background-color: var(--dark-blue);
+  color: var(--white);
+  border: 1px solid var(--dark-blue);
+  border-radius: 5px;
+  padding: 0.5rem 4rem;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  font-size: 1rem;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.3s, border 0.3s, color 0.3s;
+  box-shadow: 0 2px 8px rgba(18,22,75,0.08);
+  margin-top: 0;
+  position: static;
+  left: auto;
+}
+
+.rules:hover {
+  background-color: var(--dark-blue);
+  border-color: var(--dark-blue);
+  color: var(--white);
+16:47:32 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:47:58 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:48:30 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:48:31 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:49:31 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:49:37 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+16:49:39 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+16:49:39 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+16:49:41 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+16:49:43 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:49:46 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\package-lock.json
+----------------------------------------
+16:50:06 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:50:07 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\package.json
+----------------------------------------
+16:50:11 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:50:17 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\helpers\calculateWinner.js
+----------------------------------------
+16:50:22 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:50:24 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:50:27 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:50:34 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:50:39 Document switched to: c:\Users\lucad\OneDrive\Documentos\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:51:00 001:020 > ''
+
+16:51:03 001:021 > .
+16:51:04 001:022 > ..
+16:51:09 001:023 > ../
+16:51:12 001:024 > ../.
+16:51:13 001:025 > ../..
+16:51:16 001:000 > import Player2 from '../../assets/images/astronauta-2.webp'
+16:51:23 001:053 > -
+16:51:24 001:054 > -n
+16:51:24 001:055 > -na
+16:51:24 001:056 > -nar
+16:51:24 001:057 > -nara
+16:51:24 001:058 > -naran
+16:51:25 001:059 > -naranj
+16:51:25 001:060 > -naranja
+16:51:26 001:041 > astronauta-2-naranja.webp
