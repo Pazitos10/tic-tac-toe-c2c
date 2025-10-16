@@ -164,7 +164,7 @@ h1 {
 
 .friends {
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   max-width: 35rem;
   width: 100%;
   height: auto;

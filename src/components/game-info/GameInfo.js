@@ -17,6 +17,9 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <a href='https://es.wikipedia.org/wiki/Tres_en_línea' style={{display:'flex', justifyContent: 'center', textDecoration: "none"}}>
+        <button style={{backgroundColor:  "#3b82f6", color:'white', border: "20px", padding: "10px 20px",borderRadius:"8px" }}>Reglas del juego</button>
+      </a> 
     </section>
   )
 }

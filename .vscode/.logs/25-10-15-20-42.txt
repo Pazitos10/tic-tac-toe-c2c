@@ -567,3 +567,305 @@
 21:29:08 062:106 > : yel
 21:29:08 062:107 > : yelo
 21:29:08 062:104 > 'yellow'
+21:31:16 062:000 > <div data-c2c="index.js|div#38"  className="shadow" style={{backgroundColor: 'yellow'}}></div>
+21:33:09 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+21:33:15 019:006 > <
+21:33:16 019:007 > <b
+21:33:16 019:008 > <bu
+21:33:17 019:007 > button
+21:33:18 019:013 > >
+21:33:18 019:014 > </button>
+21:33:22 019:014 > H
+21:33:26 019:014 > H r
+21:33:26 019:015 > H rE
+21:33:26 019:016 > H rEG
+21:33:26 019:017 > H rEGL
+21:33:26 019:018 > H rEGLA
+21:33:26 019:019 > H rEGLAS
+21:33:48 019:014 > H rEGLAS r
+21:33:48 019:015 > H rEGLAS rE
+21:33:48 019:016 > H rEGLAS rEG
+21:33:48 019:017 > H rEGLAS rEGL
+21:33:48 019:018 > H rEGLAS rEGLA
+21:33:49 019:019 > H rEGLAS rEGLAS
+21:33:50 019:014 > H rEGLAS rEGLASR
+21:33:51 019:015 > H rEGLAS rEGLASRe
+21:33:51 019:016 > H rEGLAS rEGLASReg
+21:33:51 019:017 > H rEGLAS rEGLASRegl
+21:33:51 019:018 > H rEGLAS rEGLASRegla
+21:33:51 019:019 > H rEGLAS rEGLASReglas
+21:33:52 019:021 > H rEGLAS rEGLASReglas d
+21:33:52 019:022 > H rEGLAS rEGLASReglas de
+21:33:53 019:023 > H rEGLAS rEGLASReglas de l
+21:33:54 019:025 > H rEGLAS rEGLASReglas de l j
+21:33:54 019:026 > H rEGLAS rEGLASReglas de l ju
+21:33:54 019:027 > H rEGLAS rEGLASReglas de l jue
+21:33:54 019:028 > H rEGLAS rEGLASReglas de l jueg
+21:33:54 019:029 > H rEGLAS rEGLASReglas de l juego
+21:34:14 019:014 > H rEGLAS rEGLASReglas de l juego c
+21:34:15 019:015 > H rEGLAS rEGLASReglas de l juego cl
+21:34:15 019:016 > H rEGLAS rEGLASReglas de l juego cla
+21:34:15 019:017 > H rEGLAS rEGLASReglas de l juego clas
+21:34:15 019:014 > className=''
+21:34:17 019:025 > j
+21:34:17 019:026 > ju
+21:34:17 019:027 > jus
+21:34:17 019:028 > just
+21:34:18 019:029 > justy
+21:34:18 019:030 > justyf
+21:34:18 019:031 > justyfi
+21:34:21 019:029 > justyfii
+21:34:21 019:030 > justyfiit
+21:34:21 019:031 > justyfiity
+21:34:23 019:032 > justyfiity-
+21:34:23 019:033 > justyfiity-c
+21:34:23 019:034 > justyfiity-ce
+21:34:23 019:035 > justyfiity-cen
+21:34:24 019:036 > justyfiity-ceny
+21:34:24 019:037 > justyfiity-cenyt
+21:34:24 019:038 > justyfiity-cenyte
+21:34:25 019:036 > justyfiity-cenytet
+21:34:26 019:037 > justyfiity-cenytete
+21:34:26 019:038 > justyfiity-cenyteter
+21:34:33 019:026 > justyfiity-cenyteter f
+21:34:34 019:027 > justyfiity-cenyteter fl
+21:34:34 019:028 > justyfiity-cenyteter fle
+21:34:34 019:029 > justyfiity-cenyteter flex
+21:34:39 019:036 > yte
+21:34:39 019:029 > yfi
+21:35:05 019:039 > </div>
+
+21:35:17 018:015 > c
+21:35:20 018:000 > </div>
+
+21:35:51 019:005 > <
+21:35:52 019:006 > <a
+21:35:53 019:007 > <aZ
+21:35:55 019:007 > <aZ>
+21:35:55 019:008 > </a>
+21:36:00 020:000 > </section>
+21:36:02 021:045 > </section>
+21:36:05 020:000 > <button >Reglas del juego</button>
+21:36:35 019:008 >  h
+21:36:35 019:009 >  he
+21:36:36 019:008 > href=''
+21:36:38 019:014 > https://es.wikipedia.org/wiki/Tres_en_línea
+
+21:37:26 020:016 > s
+21:37:26 020:017 > st
+21:37:27 020:016 > style={}
+21:37:28 020:023 > {}
+21:37:29 020:024 > b
+21:37:29 020:025 > ba
+21:37:30 020:024 > backdropFilter
+21:37:33 020:024 > b
+21:37:33 020:025 > ba
+21:37:35 020:024 > background
+21:37:36 020:034 > C
+21:37:38 020:024 > backgroundColor
+21:37:39 020:039 > :
+21:37:50 020:042 > :  c
+21:37:51 020:043 > :  ce
+21:37:53 020:039 > :  ce:
+21:37:53 020:041 > :  ce: c
+21:37:54 020:042 > :  ce: ce
+21:37:55 020:043 > :  ce: cel
+21:37:55 020:044 > :  ce: cele
+21:37:56 020:045 > :  ce: celes
+21:37:58 020:041 > :  ce: celesb
+21:37:58 020:042 > :  ce: celesbl
+21:37:59 020:043 > :  ce: celesblu
+21:37:59 020:044 > :  ce: celesblue
+21:38:01 020:045 > :  ce: celesbluew
+21:38:03 020:041 > :  ce: celesblueww
+21:38:03 020:042 > :  ce: celesbluewwh
+21:38:04 020:043 > :  ce: celesbluewwhi
+21:38:05 020:044 > :  ce: celesbluewwhit
+21:38:05 020:045 > :  ce: celesbluewwhite
+21:38:05 020:046 > :  ce: celesbluewwhiteb
+21:38:16 020:041 > :  ce: celesbluewwhitebs
+21:38:16 020:042 > :  ce: celesbluewwhitebsk
+21:38:17 020:041 > 'skyblue'
+21:38:33 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:38:51 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:38:54 020:042 > l
+21:38:54 020:043 > li
+21:38:57 020:041 > lil
+21:38:57 020:042 > lili
+21:39:00 020:041 > 'lightgrey'
+21:39:09 020:047 > b
+21:39:09 020:048 > bl
+21:39:09 020:049 > blu
+21:39:09 020:050 > blue
+21:39:25 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:39:34 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:39:36 020:042 > blued
+21:39:37 020:043 > blueda
+21:39:37 020:044 > bluedar
+21:39:37 020:045 > bluedark
+21:39:38 020:046 > bluedarkb
+21:39:38 020:047 > bluedarkbl
+21:39:38 020:048 > bluedarkblu
+21:39:38 020:049 > bluedarkblue
+21:42:09 020:041 > bluedarkblue#
+21:42:10 020:042 > 3b82f6
+21:42:26 020:041 > ´
+21:42:26 020:042 > ´´
+21:42:29 020:041 > ´´}
+21:42:33 020:041 > ´´}3
+21:42:34 020:042 > ´´}3b
+21:42:38 020:041 > 3b82f6
+21:42:44 020:041 > #
+21:42:51 020:040 > ""
+21:42:54 020:049 > "
+
+21:44:14 019:060 > s
+21:44:18 019:061 > st
+21:44:19 019:060 > style={}
+21:44:20 019:067 > {}
+21:44:21 019:068 > d
+21:44:22 019:069 > di
+21:44:22 019:070 > dis
+21:44:22 019:068 > display
+21:44:24 019:075 > :
+21:44:25 019:076 > :f
+21:44:25 019:077 > :fe
+21:44:26 019:078 > :fel
+21:44:27 019:077 > :fell
+21:44:27 019:078 > :felle
+21:44:27 019:076 > 'flex'
+21:44:31 019:083 >  j
+21:44:31 019:084 >  ju
+21:44:31 019:085 >  jus
+21:44:31 019:086 >  just
+21:44:36 019:083 > justifyContent
+21:44:36 019:082 > ,
+21:44:38 019:098 > ,:
+21:44:39 019:100 > ,: c
+21:44:39 019:101 > ,: ce
+21:44:39 019:102 > ,: cen
+21:44:39 019:103 > ,: cent
+21:44:39 019:104 > ,: cente
+21:44:39 019:105 > ,: center
+21:44:41 019:100 > 'center'
+21:45:03 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+21:45:14 166:019 > c
+21:45:14 166:020 > ce
+21:45:15 166:019 > center
+21:45:34 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+21:45:36 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:45:39 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+21:45:46 019:109 > t
+21:45:46 019:110 > te
+21:45:46 019:111 > tet
+21:45:48 019:111 > tetx
+21:45:50 019:112 > tetxr
+21:45:51 019:113 > tetxrD
+21:45:51 019:114 > tetxrDe
+21:45:56 019:109 > textDecorationLine
+21:45:56 019:108 > ,
+21:45:59 019:123 > ,n
+21:45:59 019:124 > ,n:
+21:46:01 019:126 > ,n: n
+21:46:01 019:127 > ,n: no
+21:46:03 019:128 > ,n: non
+21:46:03 019:129 > ,n: none
+21:46:06 019:126 > null
+
+21:46:30 020:052 > c
+21:46:30 020:053 > co
+21:46:30 020:054 > col
+21:46:30 020:055 > colo
+21:46:31 020:056 > color
+21:46:32 020:057 > color:
+21:46:32 020:058 > color:w
+21:46:35 020:059 > color:wh
+21:46:35 020:060 > color:whi
+21:46:38 020:058 > 'white'
+21:46:41 020:051 > ,
+21:47:11 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+21:47:14 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:47:45 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:47:49 020:066 > , ,
+21:47:50 020:068 > , , b
+21:47:50 020:069 > , , bo
+21:47:50 020:070 > , , bor
+21:47:50 020:071 > , , bord
+21:47:50 020:072 > , , borde
+21:47:51 020:068 > border
+21:47:52 020:074 > :
+21:47:53 020:076 > : 2
+21:47:53 020:077 > : 20
+21:47:54 020:078 > : 20p
+21:47:54 020:079 > : 20px
+21:47:58 020:076 > : 20pxn
+21:48:00 020:076 > null
+21:48:01 020:080 > ,
+21:48:12 020:082 > , p
+21:48:12 020:083 > , pa
+21:48:12 020:084 > , pad
+21:48:13 020:082 > padding
+21:48:15 020:089 > :
+21:48:16 020:090 > :1
+21:48:16 020:091 > :10
+21:48:17 020:092 > :10p
+21:48:17 020:093 > :10px
+21:48:22 020:091 > :10px "
+21:48:24 020:096 > :10px ""
+21:48:29 020:076 > ""
+21:48:30 020:077 > "
+21:48:31 020:077 > "2
+21:48:31 020:078 > "20
+21:48:32 020:079 > "20p
+21:48:32 020:080 > "20px
+
+21:48:44 019:130 > "
+21:48:44 019:126 > ""
+21:48:44 019:131 > """
+21:48:44 019:127 > """"
+21:48:48 019:127 > """"n
+21:48:48 019:128 > """"no
+21:48:48 019:129 > """"non
+21:48:49 019:130 > """"none
+
+21:48:56 020:099 > 2
+21:48:56 020:100 > 20
+21:48:56 020:101 > 20p
+21:48:57 020:102 > 20px
+21:49:02 020:104 > 20px,
+21:49:08 020:077 > 20px, n
+21:49:08 020:078 > 20px, no
+21:49:08 020:079 > 20px, non
+21:49:08 020:080 > 20px, none
+21:49:11 020:077 > 20px
+21:49:25 020:105 > b
+21:49:26 020:106 > bo
+21:49:26 020:107 > bor
+21:49:26 020:108 > bore
+21:49:28 020:107 > borer
+21:49:29 020:108 > borere
+21:49:29 020:109 > borerer
+21:49:30 020:110 > borererR
+21:49:30 020:111 > borererRa
+21:49:30 020:105 > borderRadius
+21:49:31 020:117 > :
+21:49:35 020:118 > ""
+21:49:35 020:119 > "
+21:49:36 020:119 > "8
+21:49:37 020:120 > "8p
+21:49:37 020:121 > "8px
