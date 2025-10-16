@@ -9,3 +9,45 @@
 21:44:33 073:014 > winner={winner}
 21:44:33 072:014 > status={status}
 21:44:34 071:014 > <GameInfo
+21:45:20 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+21:45:30 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+21:47:18 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+21:47:52 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+21:47:59 063:036 > 4
+21:47:59 063:037 > 44
+21:48:03 063:036 > 39
+21:48:31 063:036 > 4
+21:48:31 063:037 > 44
+21:48:35 063:037 > 449
+21:48:41 063:036 > 4493
+21:48:41 063:037 > 44938
+21:48:48 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+21:48:53 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:49:04 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+21:49:15 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:49:47 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+21:49:53 327:014 > rgb(255, 230, 0)
