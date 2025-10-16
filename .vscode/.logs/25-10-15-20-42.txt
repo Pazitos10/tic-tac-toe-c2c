@@ -1,0 +1,488 @@
+25-10-15 20:42 Session started
+----------------------------------------
+20:48:26 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:48:49 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:50:34 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+20:52:32 015:062 > j
+20:52:32 015:063 > ju
+20:52:33 015:064 > jus
+20:52:33 015:065 > just
+20:52:34 015:066 > justi
+20:52:35 015:067 > justif
+20:52:35 015:068 > justify
+20:52:38 015:069 > justify-
+20:52:39 015:070 > justify-c
+20:52:40 015:071 > justify-co
+20:52:40 015:072 > justify-con
+20:52:40 015:073 > justify-cont
+20:52:41 015:074 > justify-conte
+20:52:47 015:062 > justify-contej
+20:52:47 015:063 > justify-conteju
+20:52:47 015:064 > justify-contejus
+20:52:48 015:065 > justify-contejust
+20:52:48 015:066 > justify-contejusti
+20:52:48 015:067 > justify-contejustif
+20:52:51 015:062 > justify-contejustiff
+20:52:52 015:063 > justify-contejustiffl
+20:52:52 015:064 > justify-contejustifflo
+
+20:52:56 016:026 > j
+20:53:00 016:027 > j j
+20:53:00 016:028 > j ju
+20:53:00 016:029 > j jus
+20:53:00 016:030 > j just
+20:53:01 016:031 > j justi
+20:53:01 016:032 > j justif
+20:53:01 016:033 > j justifi
+
+20:53:06 015:061 > j
+20:53:06 015:062 > ju
+20:53:06 015:063 > jus
+20:53:06 015:064 > just
+20:53:06 015:065 > justi
+20:53:07 015:066 > justif
+20:53:07 015:067 > justifi
+20:53:09 015:068 > justifi-
+20:53:09 015:069 > justifi-c
+20:53:09 015:070 > justifi-co
+20:53:10 015:071 > justifi-con
+20:53:10 015:072 > justifi-cont
+20:53:11 015:073 > justifi-conte
+20:53:11 015:074 > justifi-conten
+20:53:12 015:075 > justifi-content
+20:53:13 015:076 > justifi-content_
+20:53:14 015:076 > justifi-content_:
+20:53:16 015:076 > justifi-content_: =
+20:56:00 015:062 > justifi-content_: = j
+20:56:00 015:063 > justifi-content_: = ju
+20:56:00 015:064 > justifi-content_: = jus
+20:56:04 015:060 > ' jus
+20:56:07 015:061 >  j
+20:56:07 015:062 >  ju
+20:56:08 015:063 >  jus
+20:56:08 015:064 >  just
+20:56:09 015:065 >  justi
+20:56:09 015:066 >  justif
+20:56:09 015:067 >  justify
+20:56:10 015:068 >  justify-
+20:56:10 015:069 >  justify-c
+20:56:11 015:070 >  justify-co
+20:56:11 015:071 >  justify-con
+20:56:11 015:072 >  justify-cont
+20:56:11 015:073 >  justify-conte
+20:56:11 015:074 >  justify-conten
+20:56:11 015:075 >  justify-content
+20:56:12 015:076 >  justify-content:
+20:56:24 015:078 >  justify-content: f
+20:56:24 015:079 >  justify-content: fe
+20:56:25 015:080 >  justify-content: fel
+20:56:25 015:081 >  justify-content: fele
+20:56:36 015:076 >  justify-content: fele-
+20:56:37 015:077 >  justify-content: fele-f
+20:56:37 015:078 >  justify-content: fele-fl
+20:56:38 015:079 >  justify-content: fele-fle
+20:56:38 015:080 >  justify-content: fele-flex
+
+20:58:50 000:000 > f
+20:58:50 000:001 > fr
+20:58:51 000:002 > fri
+20:58:51 000:003 > frie
+20:58:51 000:004 > frien
+20:58:52 000:005 > friend
+20:58:52 000:006 > friends
+20:59:00 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:59:36 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:59:46 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+21:00:16 015:077 > s
+21:00:17 015:078 > st
+21:00:17 015:079 > sta
+21:00:18 015:080 > star
+21:00:18 015:081 > start
+21:00:49 015:061 > startf
+21:00:49 015:062 > startfl
+21:00:49 015:063 > startfle
+21:00:51 015:064 > startflex
+21:00:51 015:065 > startflex-
+21:00:52 015:066 > startflex-w
+21:00:53 015:067 > startflex-wr
+21:00:53 015:068 > startflex-wra
+21:00:53 015:069 > startflex-wrap
+21:01:10 015:077 > flex
+21:01:10 015:076 > : fele
+21:01:11 015:061 > jus
+21:01:16 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+21:01:49 164:017 > f
+21:01:49 164:018 > fl
+21:01:49 164:019 > fle
+21:01:50 164:017 > flex-start
+21:02:29 164:010 > c
+21:02:29 164:011 > co
+21:02:29 164:012 > con
+21:02:30 164:013 > cont
+21:02:30 164:014 > conte
+21:02:31 164:002 > justify-content
+21:02:41 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:03:18 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:03:20 164:002 > justify-conte
+21:03:20 164:010 > items
+21:03:21 164:017 > fle
+21:03:21 164:017 > space-between
+
+21:03:29 171:002 > j
+21:03:29 171:003 > ju
+21:03:29 171:004 > jus
+21:03:30 171:005 > just
+21:03:30 171:006 > justi
+21:03:31 171:002 > justify-content: ;
+21:03:33 171:019 > :
+21:03:36 171:018 > : f
+21:03:37 171:018 > flex-start
+21:03:48 171:018 > f
+21:03:48 171:018 > f:
+21:03:49 171:002 > justi
+21:03:52 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:03:59 015:062 > style={{
+    display: 'flex',
+    justifyContent: 'flex-start',
+    alignItems: 'center',
+    gap: '10px',
+  }}
+21:04:45 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:04:48 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+21:04:59 164:017 > f
+21:04:59 164:018 > fl
+21:04:59 164:019 > fle
+21:05:00 164:017 > flex-start
+21:05:07 164:002 > justify-content
+21:05:11 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:05:34 015:062 > style={{
+    display: 'flex',
+    justifyContent: 'flex-start',
+    alignItems: 'center',
+    gap: '10px',
+  }}
+
+21:06:22 005:076 > j
+21:06:22 005:077 > ju
+21:06:22 005:078 > jus
+21:06:23 005:079 > just
+21:06:23 005:080 > justi
+21:06:24 005:081 > justif
+21:06:24 005:082 > justify
+21:06:26 005:083 > justify-
+21:06:29 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:06:34 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:06:35 005:084 > justify-c
+21:06:35 005:085 > justify-co
+21:06:36 005:086 > justify-con
+21:06:36 005:087 > justify-cont
+21:06:36 005:088 > justify-conte
+21:06:36 005:089 > justify-conten
+21:06:36 005:090 > justify-content
+21:06:37 005:091 > justify-content-
+21:06:37 005:092 > justify-content-f
+21:06:38 005:093 > justify-content-fl
+21:06:38 005:094 > justify-content-fle
+21:06:38 005:095 > justify-content-flex
+21:06:42 005:096 > justify-content-flexs
+21:06:43 005:097 > justify-content-flexst
+21:06:43 005:098 > justify-content-flexsta
+21:06:43 005:099 > justify-content-flexstar
+21:06:45 005:096 > justify-content-flexstar-
+21:06:45 005:097 > justify-content-flexstar-s
+21:06:45 005:098 > justify-content-flexstar-st
+21:06:45 005:099 > justify-content-flexstar-sta
+21:06:46 005:100 > justify-content-flexstar-star
+21:06:46 005:101 > justify-content-flexstar-start
+21:06:50 005:096 > star
+21:06:54 005:077 > style={{
+    display: 'flex',
+    justifyContent: 'flex-start',
+    alignItems: 'center',
+    gap: '10px',
+  }}
+21:07:39 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:07:52 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+
+21:08:01 008:069 > j
+21:08:01 008:070 > ju
+21:08:01 008:071 > jus
+21:08:02 008:072 > just
+21:08:04 008:073 > justi
+21:08:04 008:074 > justif
+21:08:05 008:075 > justify
+21:08:05 008:076 > justify-
+21:08:05 008:077 > justify-c
+21:08:06 008:078 > justify-co
+21:08:06 008:079 > justify-con
+21:08:06 008:080 > justify-cont
+21:08:06 008:081 > justify-conte
+21:08:06 008:082 > justify-conten
+21:08:06 008:083 > justify-content
+21:08:07 008:084 > justify-content-
+21:08:08 008:085 > justify-content-f
+21:08:08 008:086 > justify-content-fl
+21:08:08 008:087 > justify-content-fle
+21:08:08 008:088 > justify-content-flex
+21:08:12 008:089 > justify-content-flexs
+21:08:14 008:089 > justify-content-flexs-
+21:08:14 008:090 > justify-content-flexs-s
+21:08:14 008:091 > justify-content-flexs-sy
+21:08:14 008:092 > justify-content-flexs-syt
+21:08:14 008:093 > justify-content-flexs-syta
+21:08:14 008:094 > justify-content-flexs-sytar
+21:08:15 008:095 > justify-content-flexs-sytart
+21:08:16 008:091 > justify-content-flexs-sytartt
+21:08:16 008:092 > justify-content-flexs-sytartta
+21:08:17 008:093 > justify-content-flexs-sytarttar
+21:08:17 008:094 > justify-content-flexs-sytarttart
+21:08:58 008:090 > justify-content-flexs-sytarttarte
+21:08:58 008:091 > justify-content-flexs-sytarttarten
+21:08:58 008:092 > justify-content-flexs-sytarttartend
+21:09:15 008:090 > start
+21:09:15 008:091 > ytart
+21:09:16 008:089 > s
+21:09:18 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+21:09:22 013:063 > c
+21:09:22 013:064 > ca
+21:09:22 013:065 > can
+21:09:22 013:066 > canc
+21:09:22 013:067 > cancj
+21:09:22 013:068 > cancjn
+21:09:22 013:069 > cancjns
+21:09:22 013:070 > cancjnsl
+21:09:25 013:063 > Wohoo
+
+21:09:30 007:079 > m
+21:09:30 007:080 > mc
+21:09:30 007:081 > mca
+21:09:30 007:082 > mcak
+21:09:31 007:083 > mcaks
+21:09:31 007:084 > mcaksm
+21:09:31 007:085 > mcaksmk
+21:09:31 007:086 > mcaksmkñ
+21:09:31 007:087 > mcaksmkñc
+21:09:31 007:088 > mcaksmkñcm
+21:09:34 007:079 > player
+21:09:41 005:077 > style={{
+    display: 'flex',
+    justifyContent: 'flex-start',
+    alignItems: 'center',
+    gap: '10px',
+  }}
+21:09:58 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:10:00 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+21:10:10 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:10:12 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+21:10:45 173:002 > j
+21:10:46 173:003 > ju
+21:10:46 173:004 > jus
+21:10:47 173:002 > justify-content: ;
+21:10:48 173:019 > f
+21:10:49 173:020 > fe
+21:10:52 173:019 > flex-start
+21:10:55 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+21:10:58 016:027 > c
+21:10:58 016:028 > cl
+21:10:59 016:029 > cla
+21:10:59 016:030 > clas
+21:10:59 016:027 > className=''
+21:11:00 016:038 > f
+21:11:00 016:039 > fr
+21:11:00 016:040 > fre
+21:11:00 016:041 > frei
+21:11:01 016:042 > frein
+21:11:02 016:040 > freini
+21:11:02 016:041 > freinie
+21:11:03 016:042 > freinien
+21:11:03 016:043 > freiniend
+21:11:03 016:044 > freiniends
+21:11:05 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:11:07 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:11:08 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:11:10 016:046 > freiniends i
+21:11:10 016:047 > freiniends im
+21:11:10 016:048 > freiniends img
+21:11:13 016:040 > ein
+21:11:14 016:027 > clas
+21:12:55 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:13:59 191:021 > */
+21:13:59 191:002 > /*
+
+21:14:05 191:002 > d
+21:14:05 191:003 > di
+21:14:05 191:004 > dis
+21:14:05 191:005 > disp
+21:14:05 191:006 > displ
+21:14:06 191:002 > display: ;
+21:14:07 191:011 > flex
+
+21:14:09 192:002 > f
+21:14:09 192:003 > fl
+21:14:09 192:004 > fle
+21:14:10 192:002 > flex-direction: ;
+21:14:13 192:018 > row-reverse
+21:14:26 192:002 > fle
+21:14:27 191:002 > displ
+
+21:14:59 179:002 > d
+21:14:59 179:003 > de
+21:15:00 179:004 > dei
+21:15:00 179:005 > deis
+21:15:00 179:006 > deisp
+21:15:01 179:007 > deispl
+21:15:02 179:003 > deispli
+21:15:02 179:004 > deisplis
+21:15:02 179:005 > deisplisp
+21:15:03 179:006 > deisplispl
+21:15:03 179:002 > display: ;
+21:15:04 179:011 > f
+21:15:05 179:011 > flex
+
+21:15:06 180:002 > f
+21:15:07 180:003 > fl
+21:15:07 180:004 > fle
+21:15:07 180:005 > flee
+21:15:08 180:002 > flex-direction: ;
+21:15:10 180:018 > row-reverse
+21:15:23 181:021 > */
+21:15:23 181:002 > /*
+21:15:27 180:002 > flee
+
+21:15:28 179:011 > f
+21:15:29 179:002 > displ
+21:15:30 179:003 > eispl
+
+21:15:34 186:002 > d
+21:15:35 186:003 > di
+21:15:35 186:004 > dis
+21:15:35 186:005 > disp
+21:15:35 186:002 > display: ;
+21:15:37 186:011 > flex
+
+21:15:39 187:002 > f
+21:15:39 187:003 > fl
+21:15:40 187:002 > flf
+21:15:41 187:003 > flfl
+21:15:41 187:004 > flfle
+21:15:41 187:002 > flex-direction: ;
+21:15:43 187:018 > row-reverse
+21:15:51 187:002 > fle
+21:15:51 187:002 > fl
+21:15:52 186:002 > disp
+
+21:16:08 164:002 > f
+21:16:09 164:003 > fl
+21:16:09 164:004 > fle
+21:16:10 164:002 > flex-direction: ;
+21:16:13 164:018 > row-reverse
+21:16:22 164:002 > fle
+21:16:23 164:002 > justify-content: flex-start;
+21:16:30 166:014 > */
+21:16:30 165:002 > /*
+21:16:37 164:024 > e
+21:16:37 164:025 > en
+21:16:37 164:026 > end
+21:16:42 164:024 > start
+
+21:17:06 159:019 > f
+21:17:07 159:020 > fl
+21:17:07 159:021 > fle
+21:17:07 159:022 > flex
+21:17:07 159:023 > flex.
+21:17:09 159:023 > flex.-
+21:17:09 159:024 > flex.-e
+21:17:09 159:025 > flex.-en
+21:17:09 159:026 > flex.-end
+21:17:19 159:023 > flex.-end.
+21:17:20 159:018 > space-between
+21:17:29 167:015 > */
+21:17:29 167:002 > /*
+
+21:17:37 165:014 > 5
+21:17:40 165:015 > 55
+21:17:40 165:016 > 556
+21:17:40 165:017 > 5565
+21:17:40 165:018 > 55656
+21:18:05 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:18:14 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:18:16 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+21:18:23 160:002 > f
+21:18:23 160:003 > fl
+21:18:24 160:004 > fle
+21:18:25 160:002 > flex-wrap: ;
+21:18:30 160:002 > f
+21:18:30 160:003 > fl
+21:18:30 160:004 > fle
+21:18:31 160:002 > flex-direction: ;
+21:18:33 160:018 > row-reverse
+
+21:18:38 155:002 > d
+21:18:39 155:003 > di
+21:18:39 155:004 > dis
+21:18:39 155:005 > disp
+21:18:39 155:006 > displ
+21:18:39 155:002 > display: ;
+21:18:40 155:011 > flex
+21:19:01 165:000 > display: flex;
+  justify-content: flex-start;
+21:19:05 155:011 > f
+21:19:06 155:012 > fl
+21:19:06 155:013 > fle
+21:19:06 155:014 > flex
+
+21:19:13 166:024 > c
+21:19:14 166:025 > cn
+21:19:14 166:026 > cne
+21:19:14 166:027 > cnet
+21:19:14 166:028 > cnete
+21:19:14 166:029 > cneter
+21:19:16 166:025 > cnetere
+21:19:16 166:026 > cneteren
+21:19:16 166:027 > cnetereny
+21:19:16 166:028 > cneterenyt
+21:19:16 166:029 > cneterenyte
+21:19:17 166:030 > cneterenyter
+21:19:19 166:027 > cneterenytert
+21:19:19 166:028 > cneterenyterte
+21:19:19 166:029 > cneterenyterter
+21:19:22 166:023 > cneterenyterter-
+21:19:29 166:019 > flex-end

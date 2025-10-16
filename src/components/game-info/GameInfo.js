@@ -3,7 +3,7 @@ import Player2 from '../../assets/images/astronauta-2.webp'
 
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
-    <section data-c2c="GameInfo.js|section#27"  className="game-information">
+    <section data-c2c="GameInfo.js|section#27"  className="game-information" >
       {xIsNext && !winner ? (
         <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
       ) : !xIsNext && !winner ? (
