@@ -486,3 +486,84 @@
 21:19:19 166:029 > cneterenyterter
 21:19:22 166:023 > cneterenyterter-
 21:19:29 166:019 > flex-end
+21:23:12 155:000 > display: flex;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: row-reverse;
+}
+
+.friends {
+  display: flex;
+  justify-content: flex-end;
+21:24:16 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+21:24:45 063:040 > s
+21:24:45 063:041 > st
+21:24:46 063:040 > style={}
+21:24:47 063:047 > c
+21:24:47 063:048 > co
+21:24:48 063:049 > col
+21:24:48 063:050 > colo
+21:24:48 063:051 > color
+21:24:57 063:048 > color d
+
+21:25:11 062:061 > g
+21:25:11 062:062 > gr
+21:25:12 062:063 > gre
+21:25:12 062:064 > gren
+21:25:30 062:062 > grenr
+21:25:30 062:063 > grenre
+21:25:31 062:064 > grenrey
+21:25:38 062:062 > ren
+21:25:45 062:060 > n
+21:25:45 062:061 > np
+21:25:45 062:062 > npm
+21:26:15 062:060 > npm  n
+21:26:15 062:061 > pm
+21:26:16 063:039 > s}
+21:26:21 062:061 >  g
+21:26:21 062:062 >  gr
+21:26:21 062:063 >  gre
+21:26:21 062:064 >  gree
+21:26:21 062:065 >  green
+21:26:31 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:27:22 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:27:24 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+21:28:22 062:062 >  green s
+21:28:23 062:063 >  green st
+21:28:23 062:064 >  green sty
+21:28:24 062:062 > style={}
+21:28:25 062:069 > {}
+21:28:25 062:070 > c
+21:28:26 062:071 > co
+21:28:26 062:072 > col
+21:28:26 062:070 > color
+21:28:35 062:075 > :
+21:28:43 062:075 > ::
+21:28:43 062:077 > :: g
+21:28:44 062:078 > :: ge
+21:28:46 062:077 > :: gey
+21:28:46 062:078 > :: geye
+21:28:47 062:077 > 'yellow'
+21:28:56 062:086 >  b
+21:28:59 062:086 > background
+21:28:59 062:085 > ,
+21:29:01 062:097 > ,:
+21:29:03 062:099 > ,: y
+21:29:03 062:100 > ,: ye
+21:29:05 062:097 > ,: yec
+21:29:05 062:098 > ,: yeco
+21:29:06 062:087 > backgroundColor
+21:29:07 062:102 > :
+21:29:07 062:104 > : y
+21:29:08 062:105 > : ye
+21:29:08 062:106 > : yel
+21:29:08 062:107 > : yelo
+21:29:08 062:104 > 'yellow'

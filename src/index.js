@@ -60,7 +60,7 @@ class Game extends React.Component {
     return (
       <React.Fragment data-c2c="index.js|React.Fragment#41" >
         <div data-c2c="index.js|div#37"  className="title">
-          <div data-c2c="index.js|div#38"  className="shadow"></div>
+          <div data-c2c="index.js|div#38"  className="shadow" style={{backgroundColor: 'yellow'}}></div>
           <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
         </div>
         <section data-c2c="index.js|section#40"  className="game">
