@@ -27,3 +27,60 @@
           />
 01:42:56 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
 ----------------------------------------
+02:03:36 Document switched to: Untitled-1
+----------------------------------------
+02:03:39 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+02:03:40 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+02:03:46 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+02:03:58 Document switched to: Untitled-1
+----------------------------------------
+02:04:01 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+02:06:17 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\public\manifest.json
+----------------------------------------
+02:06:30 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+02:06:51 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\public\robots.txt
+----------------------------------------
+02:07:00 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+02:07:11 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+02:07:34 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+02:07:39 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+02:07:42 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\helpers\calculateWinner.js
+----------------------------------------
+02:07:46 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+02:07:51 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+02:12:24 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+02:14:42 327:014 > rgb(255, 200, 0)
+02:14:46 327:014 > orange
+02:15:06 011:002 > --light-grey: rgb(221, 221, 221);
+02:18:52 012:002 > --vibrant-yellow: rgb(255, 215, 0);
+
+02:20:16 329:014 > v
+02:20:17 329:015 > vi
+02:20:18 329:014 > var(--vibrant-yellow)
+02:20:22 329:014 > vi
+02:20:23 329:014 > orange
+02:20:26 329:014 > orange
+02:20:28 329:013 > orange
+02:21:02 329:014 > orange
+02:21:03 329:020 > y
+02:21:04 329:021 > ye
+02:21:07 329:014 > yey
+02:21:07 329:015 > yeye
+02:21:08 329:016 > yeyel
+02:21:08 329:017 > yeyell
+02:21:09 329:014 > yellow
+02:21:27 012:000 > --vibrant-yellow: rgb(255, 215, 0);
+02:21:46 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------

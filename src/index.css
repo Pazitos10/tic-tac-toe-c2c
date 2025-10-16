@@ -9,6 +9,7 @@
   --light-blue: rgba(121, 185, 255, 255);
   --white: rgb(255, 255, 255);
   --light-grey: rgb(221, 221, 221);
+  --light-grey: rgb(221, 221, 221);
 }
 
 *,
@@ -325,7 +326,7 @@ h1 {
 }
 
 .title .shadow{
-  background: orange;
+  background: yellow;
   transform: skewX(-30deg) rotateZ(-2deg);
   height: 6vw;
   width: 100%;
