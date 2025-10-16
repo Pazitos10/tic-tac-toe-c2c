@@ -707,3 +707,269 @@ h1 {
     text-align: center; /* Centra el contenido (el botón) dentro del enlace */
 }
 04:59:26 372:004 > margin-top: 20px;
+05:03:28 128:000 > .btn-rules, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: yellow;
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 10px;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-items: center;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  /* position: relative;
+  top: -10px; */
+}
+
+.rules {
+  text-decoration: none;
+}
+
+.rules-button-wrapper a {
+    display: block; /* Ocupa todo el ancho disponible */
+    text-align: center; /* Centra el contenido (el botón) dentro del enlace */
+    margin-top: 20px;
+05:06:37 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+05:06:42 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+05:08:30 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+05:08:34 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+05:08:54 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+05:09:05 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+05:09:16 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+05:09:26 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+05:10:07 001:053 > -
+05:10:08 001:054 > -n
+05:10:08 001:055 > -na
+05:10:09 001:056 > -nar
+05:10:11 001:041 > astronauta-2-naranja.webp
