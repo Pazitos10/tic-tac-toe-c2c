@@ -1,0 +1,29 @@
+01:28:41 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+25-10-16 01:28 Session started
+----------------------------------------
+01:31:17 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\README.md
+----------------------------------------
+01:32:17 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+01:32:55 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:33:17 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+01:33:18 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+01:33:20 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\package-lock.json
+----------------------------------------
+01:33:21 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\.gitignore
+----------------------------------------
+01:33:22 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\package-lock.json
+----------------------------------------
+01:35:20 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+01:40:25 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+01:42:56 Document switched to: c:\Users\windows\Desktop\Taller Experimental\tic-tac-toe-c2c\src\index.css
+----------------------------------------
