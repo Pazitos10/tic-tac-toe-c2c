@@ -1,0 +1,20 @@
+25-10-16 16:37 Session started
+----------------------------------------
+16:37:56 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:39:09 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:39:23 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:39:30 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:39:37 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:39:44 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:39:50 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:40:35 Document switched to: tasks
+----------------------------------------
+16:40:36 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------

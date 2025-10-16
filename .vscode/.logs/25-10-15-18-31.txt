@@ -1,0 +1,44 @@
+25-10-15 18:31 Session started
+----------------------------------------
+18:56:17 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\package-lock.json
+----------------------------------------
+18:56:22 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:58:02 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+18:58:07 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\manifest.json
+----------------------------------------
+18:58:08 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\robots.txt
+----------------------------------------
+18:58:10 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+18:58:16 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+18:58:20 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:58:21 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+19:00:24 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\manifest.json
+----------------------------------------
+19:00:35 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:11:16 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+19:15:20 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:16:18 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+19:16:20 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+19:16:23 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:21:36 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:21:59 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:22:20 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:24:01 Document switched to: tasks
+----------------------------------------
+19:24:04 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
