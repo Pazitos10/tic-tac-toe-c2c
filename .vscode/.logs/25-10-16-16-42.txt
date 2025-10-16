@@ -503,3 +503,19 @@
 17:53:58 170:003 > di
 17:54:00 170:002 > direction: ;
 17:54:02 170:013 > ltr
+18:04:36 160:000 > direction: rtl;
+  
+}
+
+.friends {
+  display: flex;
+  justify-content: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+  direction: ltr;
+}
+
+.friends img {
+  height: 22rem;
+  margin: 0 10px;
