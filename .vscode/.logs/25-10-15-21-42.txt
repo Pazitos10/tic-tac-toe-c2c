@@ -51,3 +51,226 @@
 21:49:47 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
 ----------------------------------------
 21:49:53 327:014 > rgb(255, 230, 0)
+21:50:58 327:000 > background: rgb(255, 230, 0);
+21:51:06 327:000 > background: rgb(255, 230, 0);
+21:51:20 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:53:25 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+21:53:50 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:53:58 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+21:54:02 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+21:54:06 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+21:54:13 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:54:15 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+21:54:26 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+21:54:28 019:006 > <
+21:54:28 019:007 > <b
+21:54:28 019:008 > <bu
+21:54:29 019:007 > button
+21:54:30 019:013 > >
+21:54:30 019:014 > </button>
+21:54:31 020:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+21:54:56 020:017 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+
+21:55:02 020:075 > R
+21:55:03 020:076 > Re
+21:55:03 020:077 > Reg
+21:55:03 020:078 > Regl
+21:55:03 020:079 > Regla
+21:55:03 020:080 > Reglas
+21:55:12 020:082 > Reglas d
+21:55:12 020:083 > Reglas de
+21:55:13 020:084 > Reglas del
+21:55:13 020:086 > Reglas del j
+21:55:13 020:087 > Reglas del ju
+21:55:14 020:088 > Reglas del jue
+21:55:14 020:089 > Reglas del jueg
+21:55:14 020:090 > Reglas del juego
+21:55:21 018:000 > <button>
+21:55:21 019:000 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:55:22 021:000 > </button>
+21:55:23 022:006 > </button>
+21:55:24 020:012 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:55:25 019:012 > <button>
+21:56:01 019:000 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:56:03 019:000 > <button>
+21:56:04 022:000 > </button>
+21:56:05 020:075 > Texto_del_boton
+21:56:06 020:017 > http://una_url_valida_aqui
+21:56:11 020:008 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:56:13 020:008 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:56:25 019:014 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+21:56:35 020:006 > h
+21:56:35 020:007 > ho
+21:56:35 020:008 > hol
+21:56:35 020:009 > hola
+21:56:42 019:006 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button>Reglas del juego</button></a>
+
+21:56:48 019:004 > <
+21:56:53 019:102 > </div>
+21:56:55 018:102 > <img src={Player2}/>
+21:56:57 017:102 > <img src={Player1}/>
+21:56:58 016:000 > <img src={Player1}/>
+21:56:58 017:000 > <img src={Player2}/>
+21:56:58 018:000 > </div>
+21:57:01 019:014 > "
+21:57:04 019:063 > ""
+21:57:08 019:006 > ""<
+21:57:08 019:007 > ""<b
+21:57:09 019:008 > ""<bu
+21:57:09 019:009 > ""<but
+21:57:09 019:007 > button
+21:57:10 019:013 > >
+21:57:10 019:014 > </button>
+21:57:13 021:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+21:57:16 022:015 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+21:57:18 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+21:57:23 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+21:57:24 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+21:57:29 019:005 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+21:57:31 022:102 > </button>
+21:57:31 021:102 > Restart the game
+21:58:29 020:074 > data-c2c="Board.js|button#26" className="restart"
+22:00:15 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:00:20 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:00:36 019:152 > </div>
+22:00:46 018:000 > </div>
+22:00:49 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:00:54 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:00:58 019:114 > r
+22:00:58 019:115 > ru
+22:00:58 019:116 > rul
+22:00:58 019:117 > rule
+22:00:58 019:118 > ruler
+22:00:59 019:118 > rulers
+22:01:00 019:119 > rulers-
+22:01:00 019:120 > rulers-c
+22:01:00 019:121 > rulers-co
+22:01:00 019:122 > rulers-con
+22:01:01 019:123 > rulers-cont
+22:01:01 019:124 > rulers-conta
+22:01:01 019:125 > rulers-contai
+22:01:01 019:126 > rulers-contain
+22:01:01 019:127 > rulers-containe
+22:01:01 019:128 > rulers-container
+22:01:05 019:118 > rulers-containerr
+22:01:06 019:114 > restart
+22:01:12 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:01:45 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:01:46 019:114 > r
+22:01:46 019:115 > ru
+22:01:47 019:116 > rul
+22:01:47 019:117 > rule
+22:01:47 019:118 > rules
+22:01:51 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:02:01 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:02:07 019:100 > rules7
+22:02:15 019:100 > rules76
+22:02:23 019:083 > rules76G
+22:02:23 019:084 > rules76Ga
+22:02:23 019:085 > rules76Gam
+22:02:24 019:086 > rules76Game
+22:02:24 019:087 > rules76GameI
+22:02:26 019:088 > rules76GameIn
+22:02:26 019:089 > rules76GameInf
+22:02:26 019:090 > rules76GameInfo
+22:02:42 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:03:04 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:03:15 019:073 > rules76GameInfo v
+22:03:15 019:074 > rules76GameInfo ve
+22:03:15 019:075 > rules76GameInfo ven
+22:03:15 019:076 > rules76GameInfo vent
+22:03:16 019:077 > rules76GameInfo vente
+22:03:16 019:078 > rules76GameInfo venter
+22:03:18 019:073 > rules76GameInfo venterv
+22:03:18 019:073 > rules76GameInfo ventervc
+22:03:18 019:074 > rules76GameInfo ventervce
+22:03:19 019:075 > rules76GameInfo ventervcen
+22:03:19 019:076 > rules76GameInfo ventervcent
+22:03:19 019:077 > rules76GameInfo ventervcente
+22:03:19 019:078 > rules76GameInfo ventervcenter
+22:03:25 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:03:37 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:03:40 019:154 > </div>
+22:03:43 018:154 > <img src={Player2} />
+22:03:43 017:154 > <img src={Player1} />
+22:03:43 016:154 > <div data-c2c="GameInfo.js|div#32" className='friends'>
+22:03:46 015:000 > <div data-c2c="GameInfo.js|div#32" className='friends'>
+22:03:48 016:000 > <img src={Player1} />
+22:03:50 017:154 > <img src={Player1} />
+22:03:50 016:154 > <div data-c2c="GameInfo.js|div#32" className='friends'>
+22:03:50 015:154 > )}
+22:03:53 014:154 > <h3 data-c2c="GameInfo.js|h3#31" className="player-o">Wohoo! I made it!</h3>
+22:03:55 013:156 > ) : (
+22:03:55 012:156 > <h3 data-c2c="GameInfo.js|h3#30" className="player-x">Nice! I won! </h3>
+22:03:55 011:156 > ) : winner && status === 'Winner: X' ? (
+22:03:55 010:156 > <h3 data-c2c="GameInfo.js|h3#29" className="player-o">Now you, player O! </h3>
+22:03:55 009:156 > ) : !xIsNext && !winner ? (
+22:03:56 008:156 > <h3 data-c2c="GameInfo.js|h3#28" className="player-x">It's your turn, player X</h3>
+22:03:58 007:156 > {xIsNext && !winner ? (
+22:04:00 006:154 > <section data-c2c="GameInfo.js|section#27" className="game-information">
+22:04:02 005:000 > <section data-c2c="GameInfo.js|section#27" className="game-information">
+22:04:02 006:000 > {xIsNext && !winner ? (
+22:04:03 007:000 > <h3 data-c2c="GameInfo.js|h3#28" className="player-x">It's your turn, player X</h3>
+22:04:03 008:000 > ) : !xIsNext && !winner ? (
+22:04:03 009:000 > <h3 data-c2c="GameInfo.js|h3#29" className="player-o">Now you, player O! </h3>
+22:04:03 010:000 > ) : winner && status === 'Winner: X' ? (
+22:04:03 011:000 > <h3 data-c2c="GameInfo.js|h3#30" className="player-x">Nice! I won! </h3>
+22:04:03 012:000 > ) : (
+22:04:03 013:000 > <h3 data-c2c="GameInfo.js|h3#31" className="player-o">Wohoo! I made it!</h3>
+22:04:03 014:000 > )}
+22:04:03 015:000 > <div data-c2c="GameInfo.js|div#32" className='friends'>
+22:04:03 016:000 > <img src={Player1} />
+22:04:03 017:000 > <img src={Player2} />
+22:04:03 018:000 > </div>
+22:04:03 019:000 > </section>
+
+22:04:03 020:000 > )
+
+22:04:04 021:150 > )
+22:04:06 020:150 > </section>
+22:04:09 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:04:10 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:04:22 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:04:25 005:004 > <section data-c2c="Board.js|section#21"  className="game-section">
+22:04:33 022:000 > </section>
+22:04:41 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+22:04:49 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:04:52 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:04:58 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:05:05 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:05:14 022:016 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button data-c2c="GameInfo.js|button#26" className="rules">Reglas del juego</button></a>
