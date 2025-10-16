@@ -1,0 +1,27 @@
+11:03:19 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+25-10-16 11:03 Session started
+----------------------------------------
+11:05:08 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+11:05:43 017:017 > src/assets/images/luchador.png
+
+11:05:46 017:047 > "
+11:05:50 017:017 > ""
+11:06:42 017:018 > src/
+11:06:57 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+11:07:09 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+11:07:14 017:017 > {Player2}
+11:07:19 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+11:07:33 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+11:08:00 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+11:08:01 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+11:08:12 001:027 > src/assets/images/luchador.png
+
+11:08:23 001:053 > '

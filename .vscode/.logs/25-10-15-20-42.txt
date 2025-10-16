@@ -869,3 +869,14 @@
 21:49:36 020:119 > "8
 21:49:37 020:120 > "8p
 21:49:37 020:121 > "8px
+21:50:50 019:000 > <a href='https://es.wikipedia.org/wiki/Tres_en_línea' style={{display:'flex', justifyContent: 'center', textDecoration: "none"}}>
+        <button style={{backgroundColor:  "#3b82f6", color:'white', border: "20px", padding: "10px 20px",borderRadius:"8px" }}>Reglas del juego</button>
+      </a>
+21:57:03 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+21:57:18 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+21:57:26 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+21:57:31 Document switched to: c:\Users\macar\OneDrive\Escritorio\Investigacion\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
