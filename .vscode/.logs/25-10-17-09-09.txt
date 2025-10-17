@@ -97,3 +97,44 @@
 ----------------------------------------
 09:31:03 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
 ----------------------------------------
+09:32:53 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-16-21-57.txt
+----------------------------------------
+09:32:55 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-17-09-09.txt
+----------------------------------------
+09:37:03 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-16-21-57.txt
+----------------------------------------
+09:37:04 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:37:07 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:37:15 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:37:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:37:30 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:37:31 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:37:32 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:37:33 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:37:58 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:39:40 327:014 > rgb(255, 247, 0)
+09:40:02 327:014 > rgb(255, 247, 0)
+09:40:07 327:014 > rgb(255, 247, 0)
+09:40:08 327:014 > orange
+
+09:40:10 327:014 > y
+09:40:10 327:015 > ye
+09:40:11 327:016 > yel
+09:40:11 327:017 > yell
+09:40:11 327:018 > yello
+09:40:11 327:019 > yellow
+09:40:11 327:014 > yellow
+09:40:48 327:000 > background: yellow;
+09:41:01 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-17-09-09.txt
+----------------------------------------
+09:41:24 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
