@@ -1,0 +1,35 @@
+25-10-17 11:30 Session started
+----------------------------------------
+11:37:12 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+12:30:46 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:32:00 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:32:16 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:32:29 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:34:23 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:34:30 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:34:39 006:006 > <div data-c2c="GameInfo.js|div#32"  className='friends'>
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+12:34:52 015:000 > <div data-c2c="GameInfo.js|div#32"  className='friends'>
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+12:34:56 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:35:21 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:35:30 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+12:35:45 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
