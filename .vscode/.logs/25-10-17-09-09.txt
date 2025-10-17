@@ -1,0 +1,99 @@
+25-10-17 09:09 Session started
+----------------------------------------
+09:11:55 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:12:50 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:13:10 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+
+09:13:18 008:076 > ·
+09:13:19 008:076 > ··
+09:13:23 008:076 > ··#
+09:13:24 008:076 > ··#&
+09:13:25 008:076 > ··#&?
+09:13:26 008:076 > ··#&?/
+09:13:27 008:077 > ··#&?//
+09:13:28 008:076 > */}
+09:13:28 008:006 > {/*
+09:13:33 008:076 > //
+09:13:33 008:076 > ?
+09:13:34 008:076 > ?&
+09:13:34 008:076 > ?&#
+09:13:34 008:076 > ?&#·
+09:13:35 008:076 > ?&#··
+09:13:51 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:14:04 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:15:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:16:23 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:17:35 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:17:51 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:18:14 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:19:09 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:19:18 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:20:28 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:20:59 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:21:11 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:21:24 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:21:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:21:27 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:21:28 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:21:29 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:21:48 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:22:10 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:22:52 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:23:45 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:23:51 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:24:05 072:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+09:26:05 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:26:08 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:26:14 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:26:16 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:26:17 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:26:18 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:26:28 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:26:31 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:26:39 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:26:48 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:27:32 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:28:26 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:31:03 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
