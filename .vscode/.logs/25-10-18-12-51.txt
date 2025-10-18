@@ -14,3 +14,295 @@
 12:55:24 327:018 > yello
 12:55:24 327:019 > yellow
 12:55:25 327:014 > yellow
+12:56:15 327:000 > background: yellow;
+12:57:25 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+12:57:53 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:58:25 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:58:28 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+12:58:40 019:000 > </section>
+12:58:41 020:079 > </section>
+
+12:58:43 019:041 > "
+12:58:43 019:014 > ""
+12:58:56 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:59:02 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:59:13 019:051 > ""R
+12:59:13 019:052 > ""RE
+12:59:13 019:053 > ""REg
+12:59:14 019:054 > ""REgl
+12:59:14 019:052 > ""REgle
+12:59:15 019:053 > ""REgleg
+12:59:15 019:054 > ""REglegl
+12:59:15 019:055 > ""REglegla
+12:59:15 019:056 > ""REgleglas
+12:59:15 019:058 > ""REgleglas d
+12:59:15 019:059 > ""REgleglas de
+12:59:16 019:060 > ""REgleglas del
+12:59:17 019:062 > ""REgleglas del J
+12:59:17 019:063 > ""REgleglas del Ju
+12:59:17 019:064 > ""REgleglas del Jue
+12:59:17 019:065 > ""REgleglas del Jueg
+12:59:18 019:066 > ""REgleglas del Juego
+12:59:53 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+13:00:08 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:00:12 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+13:00:25 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:00:29 019:065 >  c
+13:00:29 019:066 >  cl
+13:00:29 019:067 >  cla
+13:00:29 019:068 >  clas
+13:00:29 019:069 >  class
+13:00:30 019:065 > className=''
+13:00:32 019:076 > r
+13:00:32 019:077 > ru
+13:00:32 019:078 > rul
+13:00:32 019:079 > rule
+13:00:32 019:080 > rules
+13:01:18 019:091 > rules c
+13:01:20 019:091 > className=''
+13:01:21 019:102 > r
+13:01:21 019:103 > ru
+13:01:21 019:104 > rul
+13:01:21 019:105 > rule
+13:01:21 019:106 > rules
+13:02:05 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:02:06 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+13:02:30 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:02:31 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:02:34 019:065 > rules  c
+13:02:35 019:066 > rules  cl
+13:02:35 019:065 > className=''
+13:02:36 019:076 > r
+13:02:36 019:077 > ru
+13:02:36 019:078 > rul
+13:02:36 019:079 > rule
+13:02:36 019:080 > rules
+13:02:37 019:081 > rulesc
+13:02:38 019:081 > rulescC
+13:02:38 019:082 > rulescCi
+13:02:38 019:083 > rulescCib
+13:02:39 019:082 > rulescCibo
+13:02:40 019:083 > rulescCibon
+13:02:40 019:084 > rulescCibont
+13:02:40 019:085 > rulescCibonta
+13:02:40 019:086 > rulescCibontai
+13:02:40 019:087 > rulescCibontain
+13:02:41 019:088 > rulescCibontaine
+13:02:41 019:089 > rulescCibontainer
+13:02:52 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+13:02:54 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:02:55 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:03:05 019:120 > </div>
+13:03:19 018:000 > </div>
+13:03:28 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+13:03:43 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:03:55 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+13:04:14 354:000 > .
+13:04:15 354:001 > .b
+13:04:15 354:002 > .bo
+13:04:15 354:003 > .bot
+13:04:15 354:004 > .boto
+13:04:15 354:005 > .boton
+13:04:16 354:006 > .boton_
+13:04:16 354:007 > .boton_:
+13:04:18 354:007 > .boton_:r
+13:04:18 354:008 > .boton_:re
+13:04:19 354:009 > .boton_:reg
+13:04:20 354:010 > .boton_:regl
+13:04:20 354:011 > .boton_:regla
+13:04:20 354:012 > .boton_:reglas
+13:04:22 354:000 > .boton_:reglas.
+13:04:22 354:001 > .boton_:reglas.r
+13:04:22 354:002 > .boton_:reglas.ru
+13:04:23 354:003 > .boton_:reglas.rul
+13:04:23 354:004 > .boton_:reglas.rule
+13:04:23 354:005 > .boton_:reglas.rules
+13:04:23 354:006 > .boton_:reglas.rules_
+13:04:23 354:007 > .boton_:reglas.rules_b
+13:04:24 354:008 > .boton_:reglas.rules_bu
+13:04:27 354:006 > .boton_:reglas.rules_bu-
+13:04:27 354:007 > .boton_:reglas.rules_bu-b
+13:04:27 354:008 > .boton_:reglas.rules_bu-bu
+13:04:28 354:009 > .boton_:reglas.rules_bu-but
+13:04:28 354:010 > .boton_:reglas.rules_bu-butt
+13:04:28 354:011 > .boton_:reglas.rules_bu-butto
+13:04:28 354:012 > .boton_:reglas.rules_bu-button
+13:04:29 354:014 > {}
+
+13:04:42 355:002 > d
+13:04:42 355:003 > di
+13:04:42 355:004 > dis
+13:04:42 355:005 > disp
+13:04:42 355:006 > displ
+13:04:43 355:002 > display: ;
+13:04:44 355:011 > flex
+13:04:47 356:000 > justify-content: center;
+13:04:50 357:000 > margin-top: 20px;
+13:04:52 358:000 > align-items: center;
+13:04:55 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+13:05:01 019:065 > c
+13:05:01 019:066 > cl
+13:05:01 019:067 > cla
+13:05:01 019:065 > className=''
+13:05:02 019:076 > r
+13:05:02 019:077 > ru
+13:05:03 019:078 > rul
+13:05:03 019:079 > rule
+13:05:03 019:080 > rules
+13:05:03 019:081 > rules-
+13:05:04 019:082 > rules-b
+13:05:04 019:083 > rules-bu
+13:05:04 019:084 > rules-but
+13:05:04 019:085 > rules-butt
+13:05:04 019:086 > rules-butto
+13:05:05 019:087 > rules-button
+13:05:22 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:05:24 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+13:05:31 355:002 > b
+13:05:31 355:003 > ba
+13:05:32 355:004 > bac
+13:05:32 355:005 > back
+13:05:33 355:002 > background-color: ;
+13:05:58 355:020 > v
+13:05:58 355:021 > va
+13:05:58 355:022 > var
+13:05:59 355:020 > var()
+13:06:00 355:024 > -
+13:06:00 355:025 > --
+13:06:01 355:024 > --dark-blue
+13:06:13 355:000 > background-color: transparent;
+
+13:06:48 115:016 > ,
+13:06:50 115:018 > , r
+13:06:50 115:019 > , ru
+13:06:51 115:020 > , rul
+13:06:51 115:021 > , rule
+13:06:51 115:022 > , rules
+13:06:53 115:018 > , rules.
+13:06:53 115:018 > .rules-button
+
+13:07:14 355:002 > b
+13:07:14 355:003 > bi
+13:07:14 355:004 > bio
+13:07:14 355:005 > bior
+13:07:15 355:003 > bioro
+13:07:15 355:004 > bioror
+13:07:16 355:005 > biorord
+13:07:16 355:006 > biororde
+13:07:16 355:002 > border: ;
+13:07:17 355:010 > none
+
+13:07:57 354:007 > a
+13:07:57 354:008 > an
+13:07:57 354:009 > anc
+13:07:57 354:010 > anch
+13:07:57 354:011 > ancho
+13:07:57 354:012 > anchor
+13:07:59 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+13:08:02 019:082 > a
+13:08:02 019:083 > an
+13:08:02 019:084 > anc
+13:08:02 019:085 > anch
+13:08:02 019:086 > ancho
+13:08:02 019:087 > anchor
+13:08:14 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+13:08:43 126:002 > %
+13:08:45 126:002 > %&
+13:08:51 126:004 > %& b
+13:08:52 126:005 > %& bu
+13:08:55 126:004 > %& bub
+13:08:56 126:005 > %& bubu
+13:08:56 126:006 > %& bubut
+13:08:56 126:007 > %& bubutt
+13:08:56 126:008 > %& bubutto
+13:08:56 126:009 > %& bubutton
+13:08:57 126:010 > %& bubutton:
+13:08:59 126:010 > %& bubutton:.
+13:09:02 126:011 > {}
+
+13:09:22 362:000 > r
+13:09:22 362:001 > ru
+13:09:23 362:000 > ru.
+13:09:24 362:001 > ru.r
+13:09:24 362:002 > ru.ru
+13:09:24 362:003 > ru.rul
+13:09:24 362:004 > ru.rule
+13:09:24 362:005 > ru.rules
+13:09:25 362:006 > ru.rules-
+13:09:25 362:007 > ru.rules-b
+13:09:25 362:008 > ru.rules-bu
+13:09:26 362:009 > ru.rules-but
+13:09:26 362:010 > ru.rules-butt
+13:09:26 362:011 > ru.rules-butto
+13:09:26 362:012 > ru.rules-buttoi
+13:09:26 362:013 > ru.rules-buttoin
+13:09:27 362:012 > ru.rules-buttoinn
+13:09:27 362:014 > ru.rules-buttoinn ñ
+13:09:29 362:014 > {}
+13:09:45 363:002 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+
+13:09:52 367:029 > k
+13:09:53 367:024 > --dark-blue
+
+13:09:57 366:031 > b
+13:09:57 366:032 > bl
+13:09:58 366:024 > --dark-blue
+13:10:16 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+13:10:20 019:114 > -
+13:10:20 019:115 > -b
+13:10:20 019:116 > -bu
+13:10:20 019:117 > -but
+13:10:20 019:118 > -butt
+13:10:20 019:119 > -butto
+13:10:20 019:120 > -button
+13:10:28 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+13:10:30 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+13:10:32 355:002 > d
+13:10:32 355:003 > de
+13:10:32 355:004 > dec
+13:10:32 355:005 > deco
+13:10:33 355:006 > decor
+13:10:34 355:000 > decoration: none;
+13:10:36 355:002 > text-
