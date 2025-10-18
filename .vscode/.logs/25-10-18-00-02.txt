@@ -1,0 +1,34 @@
+00:02:53 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+25-10-18 00:02 Session started
+----------------------------------------
+00:05:48 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+00:06:22 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+00:06:38 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+00:06:48 002:002 > x
+00:07:44 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+00:07:55 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+00:07:56 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+00:08:06 Document switched to: /home/facu/Desktop/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+00:08:10 001:041 > l
+00:08:10 001:042 > ll
+00:08:11 001:043 > llu
+00:08:11 001:044 > lluc
+00:08:11 001:045 > lluch
+00:08:11 001:046 > llucha
+00:08:11 001:047 > lluchad
+00:08:11 001:048 > lluchado
+00:08:11 001:049 > lluchador
+00:08:12 001:050 > lluchador.
+00:08:12 001:051 > lluchador.p
+00:08:13 001:052 > lluchador.pn
+00:08:13 001:053 > lluchador.png

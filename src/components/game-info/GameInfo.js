@@ -1,6 +1,6 @@
 import Player1 from '../../assets/images/astronauta-1.webp'
-import Player2 from '../../assets/images/astronauta-2.webp'
-
+import Player2 from '../../assets/images/luchador.png'
+  
 const GameInfo = ({ status, winner, xIsNext }) => {
   return (
     <section data-c2c="Board.js|section#21" className="game-section">
