@@ -53,3 +53,20 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+19:53:55 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+20:01:10 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+20:02:12 327:014 > y
+20:02:12 327:015 > ye
+20:02:12 327:016 > yel
+20:02:13 327:017 > yell
+20:02:14 327:014 > yellow
