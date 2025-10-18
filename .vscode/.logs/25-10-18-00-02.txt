@@ -32,3 +32,5 @@
 00:08:12 001:051 > lluchador.p
 00:08:13 001:052 > lluchador.pn
 00:08:13 001:053 > lluchador.png
+00:08:58 001:000 > import Player2 from '../../assets/images/luchador.png'
+00:09:13 001:000 > import Player2 from '../../assets/images/luchador.png'
