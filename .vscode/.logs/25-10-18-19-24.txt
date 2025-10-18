@@ -366,3 +366,29 @@
 20:30:33 131:002 > /*
 20:30:51 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
 ----------------------------------------
+20:32:23 019:000 > <div data-c2c="GameInfo.js|div#41"  className="rules-container">
+        <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='rules'>Reglas del juego</button></a>
+      </div>
+20:35:14 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+20:35:17 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:35:19 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+20:35:24 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:36:47 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+20:36:54 001:041 > l
+20:36:54 001:042 > lu
+20:36:54 001:043 > luc
+20:36:54 001:044 > luch
+20:36:54 001:045 > lucha
+20:36:54 001:046 > luchad
+20:36:54 001:047 > luchado
+20:36:55 001:048 > luchador
+20:36:56 001:049 > luchador.
+20:36:56 001:050 > luchador.p
+20:36:56 001:051 > luchador.pn
+20:36:56 001:052 > luchador.png
