@@ -70,3 +70,299 @@
 20:02:12 327:016 > yel
 20:02:13 327:017 > yell
 20:02:14 327:014 > yellow
+20:03:21 327:000 > background: yellow;
+20:05:37 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:05:55 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:06:09 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:06:24 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:07:23 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+20:10:16 018:016 > ""
+20:10:17 018:017 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+
+20:10:23 018:075 > R
+20:10:23 018:076 > Re
+20:10:24 018:077 > Reg
+20:10:24 018:078 > Regl
+20:10:25 018:079 > Regla
+20:10:25 018:080 > Reglas
+20:10:25 018:082 > Reglas d
+20:10:25 018:083 > Reglas de
+20:10:26 018:084 > Reglas del
+20:10:26 018:086 > Reglas del j
+20:10:27 018:087 > Reglas del ju
+20:10:27 018:088 > Reglas del jue
+20:10:27 018:089 > Reglas del jueg
+20:10:27 018:090 > Reglas del juego
+20:11:09 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:11:17 076:010 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+20:11:39 075:012 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+20:11:50 076:000 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+20:11:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:12:03 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:12:07 071:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+20:12:11 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+20:12:13 076:010 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+20:12:21 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:12:24 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:12:27 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:12:34 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+20:12:43 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button>Reglas del juego</button></a>
+
+20:13:17 019:073 > c
+20:13:17 019:074 > cl
+20:13:18 019:075 > cls
+20:13:18 019:075 > clsa
+20:13:19 019:076 > clsas
+20:13:20 019:077 > clsass
+20:13:23 019:073 > className=''
+20:13:33 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:13:45 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:13:47 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:13:49 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:14:32 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:14:36 019:084 > r
+20:14:36 019:085 > ru
+20:14:36 019:086 > rul
+20:14:36 019:087 > rule
+20:14:36 019:088 > rules
+20:14:42 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:14:45 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:14:46 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:15:17 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:15:32 021:004 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='rules'>Reglas del juego</button></a>
+20:15:42 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='rules'>Reglas del juego</button></a>
+20:15:55 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+20:16:30 126:001 > 7
+20:16:31 126:002 > 77
+20:16:39 128:000 > .rules
+20:16:40 128:007 > {}
+20:16:46 129:000 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+
+20:17:49 133:031 > b
+20:17:49 133:032 > bl
+20:17:50 133:024 > --dark-blue
+
+20:18:04 132:031 > b
+20:18:04 132:032 > bl
+20:18:05 132:033 > blu
+20:18:05 132:034 > blue
+20:18:05 132:024 > --dark-blue
+20:18:11 128:008 > background-color: transparent;
+
+20:18:13 129:002 > a
+20:18:13 129:003 > al
+20:18:14 129:004 > ali
+20:18:15 129:002 > align-self: ;
+20:18:16 129:014 > center
+20:18:26 129:000 > align-items: center;
+20:18:42 129:006 > n
+20:18:42 129:007 > nm
+20:18:45 129:008 > nme
+20:18:48 129:002 > align-content: ;
+20:18:49 129:017 > center
+20:19:01 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:19:32 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:19:41 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:19:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:20:07 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:20:08 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:20:09 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:20:10 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:20:15 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:20:36 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:20:41 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:20:54 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:21:00 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+20:21:55 130:011 > 2
+20:21:55 130:011 > 21
+20:22:02 130:011 > 212
+20:22:03 130:011 > 2123
+20:22:07 130:011 > 21232
+20:22:08 130:011 > 212321
+20:22:08 130:011 > 2123212
+20:22:09 130:011 > 0.5
+
+20:22:19 131:002 > s
+20:22:23 131:002 > sp
+20:22:25 131:002 > spa
+20:22:42 131:002 > spam
+20:22:42 131:003 > spama
+20:22:42 131:004 > spamar
+20:22:42 131:005 > spamarg
+20:22:44 131:002 > margin: ;
+20:22:48 131:010 > 1
+20:22:49 131:011 > 1r
+20:22:49 131:012 > 1re
+20:22:49 131:013 > 1rem
+20:23:20 131:010 > 1rem2
+20:25:32 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:25:44 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:26:30 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:26:35 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:27:13 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+20:27:19 019:006 > d
+20:27:19 019:007 > dv
+20:27:20 019:007 > dvi
+20:27:20 019:008 > dviv
+20:27:21 019:006 > div
+20:27:25 019:006 > <
+20:27:25 019:007 > <<
+20:27:26 019:007 > <<d
+20:27:27 019:008 > <<di
+20:27:27 019:009 > <<div
+20:27:34 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:27:35 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:27:38 019:000 > <div data-c2c="GameInfo.js|div#33"  className="status">{status}</div>
+20:27:43 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:27:46 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:27:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:27:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:28:00 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+20:28:02 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:28:04 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:28:06 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:28:14 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:28:15 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:28:16 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:28:20 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:28:24 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:28:25 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:28:36 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+20:28:38 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+20:28:40 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:28:42 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+20:28:46 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:28:51 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:28:57 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:29:00 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+20:29:06 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:29:08 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+20:29:10 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+20:29:12 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:29:13 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:29:18 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+20:29:20 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+20:29:23 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:29:27 019:037 > 4
+20:29:27 019:038 > 42
+20:29:28 019:038 > 421
+20:29:34 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:29:41 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:29:44 019:053 > 421r
+20:29:45 019:054 > 421ru
+20:29:45 019:055 > 421rul
+20:29:45 019:056 > 421rule
+20:29:45 019:057 > 421rules
+20:29:46 019:058 > 421rules-
+20:29:46 019:059 > 421rules-c
+20:29:46 019:060 > 421rules-co
+20:29:46 019:061 > 421rules-con
+20:29:47 019:062 > 421rules-cont
+20:29:47 019:063 > 421rules-conta
+20:29:47 019:064 > 421rules-contai
+20:29:47 019:065 > 421rules-contain
+20:29:47 019:066 > 421rules-containe
+20:29:48 019:067 > 421rules-container
+20:29:49 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:29:51 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:30:05 020:008 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button className='rules'>Reglas del juego</button></a>
+20:30:21 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:30:33 131:015 > */
+20:30:33 131:002 > /*
+20:30:51 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
