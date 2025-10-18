@@ -306,3 +306,41 @@
 13:10:33 355:006 > decor
 13:10:34 355:000 > decoration: none;
 13:10:36 355:002 > text-
+13:12:01 352:001 > .rules-anchor {
+  text-decoration: none;
+  background-color: transparent;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  align-items: center;
+}
+
+.rules-button {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+13:13:20 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:13:24 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+13:13:30 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+13:13:50 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+13:14:17 001:051 > -
+13:14:20 001:041 > -k
+13:14:24 001:041 > -kl
+13:14:24 001:042 > -klu
+13:14:24 001:043 > -kluc
+13:14:24 001:044 > -kluch
+13:14:24 001:045 > -klucha
+13:14:25 001:041 > luchador.png
