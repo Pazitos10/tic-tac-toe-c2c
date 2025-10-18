@@ -279,3 +279,43 @@
 ----------------------------------------
 10:19:52 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
 ----------------------------------------
+10:20:06 127:000 > .reglas {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);  
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+  margin-left: 12rem;
+  margin-top: 25px;
+}
+10:22:21 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:22:28 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\node_modules\react-scripts\lib\react-app.d.ts
+----------------------------------------
+10:22:36 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:23:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:23:26 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+10:23:27 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:23:27 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:23:34 001:041 > l
+10:23:34 001:042 > lu
+10:23:35 001:043 > luc
+10:23:35 001:044 > luch
+10:23:35 001:045 > lucha
+10:23:35 001:046 > luchad
+10:23:35 001:047 > luchado
+10:23:35 001:048 > luchador
+10:23:36 001:041 > luchador.png
+10:24:37 002:000 > C:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\assets\images\luchador.png
+10:24:43 002:000 > src\assets\images\luchador.png
