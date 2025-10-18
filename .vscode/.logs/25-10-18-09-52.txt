@@ -1,0 +1,281 @@
+25-10-18 09:52 Session started
+----------------------------------------
+09:52:35 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-18-09-52.txt
+----------------------------------------
+09:52:42 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-17-09-09.txt
+----------------------------------------
+09:53:13 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-16-21-57.txt
+----------------------------------------
+09:53:17 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-18-09-52.txt
+----------------------------------------
+09:53:27 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\settings.json
+----------------------------------------
+09:53:44 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\public\manifest.json
+----------------------------------------
+09:53:49 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+09:54:03 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\package.json
+----------------------------------------
+09:54:06 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\README.md
+----------------------------------------
+09:54:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\package.json
+----------------------------------------
+09:54:27 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\package-lock.json
+----------------------------------------
+09:54:35 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+09:54:37 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+09:54:39 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:54:58 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:55:09 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:56:02 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:56:03 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:56:05 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+09:56:08 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:56:11 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\helpers\calculateWinner.js
+----------------------------------------
+09:56:52 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:56:59 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+09:57:02 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:57:04 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+09:57:10 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:57:13 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:57:30 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:58:41 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:00:18 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:00:46 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:00:47 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:00:48 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:01:30 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:02:00 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:02:12 019:006 > #
+10:02:13 019:006 > #-
+10:02:13 019:007 > #--
+10:02:19 019:006 > #--/
+10:02:19 019:007 > #--//
+10:02:21 019:006 > {/*  */}
+10:02:23 019:010 > I
+10:02:23 019:011 > In
+10:02:23 019:012 > Inc
+10:02:23 019:013 > Inco
+10:02:23 019:014 > Incor
+10:02:23 019:015 > Incorp
+10:02:23 019:016 > Incorpo
+10:02:24 019:017 > Incorpor
+10:02:24 019:018 > Incorpora
+10:02:24 019:019 > Incorporac
+10:02:24 019:020 > Incorporaci
+10:02:24 019:021 > Incorporacio
+10:02:24 019:022 > Incorporacion
+10:02:25 019:024 > Incorporacion T
+10:02:25 019:025 > Incorporacion Ta
+10:02:25 019:026 > Incorporacion Tar
+10:02:25 019:027 > Incorporacion Tare
+10:02:25 019:028 > Incorporacion Tarea
+10:02:26 019:030 > Incorporacion Tarea a
+10:02:26 019:031 > Incorporacion Tarea ac
+10:02:26 019:032 > Incorporacion Tarea act
+10:02:26 019:033 > Incorporacion Tarea acti
+10:02:26 019:034 > Incorporacion Tarea activ
+10:02:26 019:035 > Incorporacion Tarea activi
+10:02:26 019:036 > Incorporacion Tarea activid
+10:02:26 019:037 > Incorporacion Tarea activida
+10:02:26 019:038 > Incorporacion Tarea actividad
+10:02:27 019:040 > Incorporacion Tarea actividad 3
+10:02:32 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:04:49 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:04:50 020:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+10:04:57 020:014 > "
+10:04:59 020:041 > ""
+10:05:22 020:016 > https://es.wikipedia.org/wiki/Las_reglas_del_juego
+10:05:26 020:015 > https://es.wikipedia.org/wiki/Las_reglas_del_juego
+10:05:30 020:075 > R
+10:05:31 020:076 > Re
+10:05:31 020:077 > Reg
+10:05:31 020:078 > Regl
+10:05:31 020:079 > Regla
+10:05:31 020:080 > Reglas
+10:05:31 020:082 > Reglas d
+10:05:31 020:083 > Reglas de
+10:05:32 020:084 > Reglas del
+10:05:32 020:086 > Reglas del J
+10:05:33 020:087 > Reglas del Ju
+10:05:33 020:088 > Reglas del Jue
+10:05:33 020:089 > Reglas del Jueg
+10:05:33 020:090 > Reglas del Juego
+10:05:47 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:06:04 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:06:12 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:06:21 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:06:28 023:000 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+10:06:35 021:015 > data-c2c="Board.js|button#26"
+10:06:36 021:016 > data-c2c="Board.js|button#26"
+
+10:06:39 021:042 > 3
+10:06:39 021:043 > 33
+10:07:15 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+10:07:17 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:07:22 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+10:07:24 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:07:25 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:07:32 021:046 > className="restart"
+10:07:38 021:057 >  r
+10:07:38 021:058 >  re
+10:07:38 021:059 >  reg
+10:07:38 021:060 >  regl
+10:07:38 021:061 >  regla
+10:07:38 021:062 >  reglas
+10:08:07 021:057 >  reglasr
+10:08:07 021:058 >  reglasru
+10:08:07 021:059 >  reglasrul
+10:08:07 021:060 >  reglasrule
+10:08:07 021:061 >  reglasrules
+10:08:23 021:057 >  reglasrulesr
+10:08:23 021:058 >  reglasrulesre
+10:08:23 021:059 >  reglasrulesres
+10:08:24 021:059 >  reglasrulesresg
+10:08:24 021:060 >  reglasrulesresgl
+10:08:24 021:061 >  reglasrulesresgla
+10:08:24 021:062 >  reglasrulesresglas
+10:08:30 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+10:08:35 127:000 > .
+
+10:08:37 128:000 > .
+10:08:37 128:001 > .r
+10:08:37 128:002 > .ru
+10:08:38 128:002 > .rue
+10:08:38 128:003 > .rueg
+10:08:38 128:004 > .ruegl
+10:08:38 128:005 > .ruegla
+10:08:39 128:006 > .rueglas
+10:08:41 128:007 > .rueglas_
+10:08:42 128:008 > {}
+10:08:53 129:002 > background-color: transparent;
+10:09:12 130:002 > padding: 0.5rem 4rem;
+10:09:35 118:002 > cursor: pointer;
+10:09:37 131:002 > cursor: pointer;
+10:09:52 130:002 > padding: 0.5rem 4rem;
+10:09:53 131:002 > cursor: pointer;
+10:10:01 132:002 > color: var(--white);
+10:10:15 134:002 > font-family: var(--speech-font);
+10:10:25 135:002 > font-weight: 400;
+
+10:10:30 136:002 > z
+10:10:34 136:002 > font-weight: 400;
+10:10:45 136:002 > z
+10:10:48 135:002 > font-weight: 400;
+10:10:59 135:002 > font-weight: 400;
+10:11:04 124:002 > border-radius: 5px;
+10:11:07 136:002 > border-radius: 5px;
+10:11:14 137:002 > transition: all ease-in-out 0.3s;
+10:11:27 136:002 > border-radius: 5px;
+10:11:28 137:002 > transition: all ease-in-out 0.3s;
+10:11:43 132:000 > border: 1px solid var(--dark-purple);
+10:12:04 133:000 > background-color: var(--dark-purple);
+
+10:12:26 133:031 > b
+10:12:26 133:032 > bl
+10:12:27 133:033 > blu
+10:12:27 133:034 > blue
+10:12:30 133:024 > --dark-blue
+
+10:12:38 132:002 > #
+10:12:46 132:002 > border: 1px solid var(--dark-purple);
+10:12:50 132:031 > b
+10:12:50 132:032 > bl
+10:12:50 132:033 > blu
+10:12:50 132:034 > blue
+10:12:51 132:024 > --dark-blue
+10:13:31 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:13:37 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:13:38 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:13:57 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:14:05 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:14:28 139:002 > align-items: center;
+10:15:12 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+10:15:13 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:15:27 020:006 > d
+10:15:27 020:007 > di
+10:15:27 020:008 > div
+10:15:27 020:006 > div
+10:15:29 020:009 > >
+10:15:29 020:006 > ><
+10:15:34 020:010 > ><>
+10:15:34 020:011 > </div>
+10:15:39 024:006 > </div>
+10:15:52 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:16:02 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:16:29 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:16:45 139:000 > margin-left: 3rem;
+
+10:16:48 139:015 > 2
+10:16:48 139:016 > 20
+10:16:58 139:015 > 201
+10:16:58 139:016 > 2015
+10:17:02 139:016 > 20150
+10:17:29 140:002 > margin-top: -1px;
+
+10:17:33 140:014 > 5
+
+10:17:37 139:016 > 2
+
+10:17:47 140:014 > 1
+10:17:48 140:015 > 10
+10:17:51 140:016 > 100
+10:17:56 140:014 > 1002
+10:17:56 140:015 > 10020
+10:18:10 140:015 > 100205
+10:19:32 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\.vscode\.logs\25-10-17-09-09.txt
+----------------------------------------
+10:19:52 Document switched to: c:\Users\denni\Desktop\ReposGithub\tic-tac-toe-c2c\src\index.css
+----------------------------------------

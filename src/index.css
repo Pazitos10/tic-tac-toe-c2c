@@ -125,6 +125,21 @@ h1 {
   border-radius: 5px;
   transition: all ease-in-out 0.3s;
 }
+
+.reglas {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);  
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+  margin-left: 12rem;
+  margin-top: 25px;
+}
 .status {
   margin-bottom: 10px;
 }

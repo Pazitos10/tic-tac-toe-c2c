@@ -17,6 +17,12 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      {/* Incorporacion Tarea actividad 3 */}
+      <div>
+      <a href="https://es.wikipedia.org/wiki/Las_reglas_del_juego">
+        <button data-c2c="Board.js|button#33" className="reglas">Reglas del Juego</button>
+      </a>
+      </div>
     </section>
   )
 }
