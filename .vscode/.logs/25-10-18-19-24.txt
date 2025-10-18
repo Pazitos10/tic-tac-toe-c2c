@@ -1,0 +1,55 @@
+25-10-18 19:24 Session started
+----------------------------------------
+19:40:24 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:41:11 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:41:27 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:41:47 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:41:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+19:42:02 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:42:49 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:43:07 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:43:30 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:43:59 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:44:15 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:44:32 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+19:45:30 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:45:43 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:46:41 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:46:55 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+19:46:58 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+19:47:02 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:47:22 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+19:48:15 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:48:26 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+19:48:49 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+19:48:50 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+19:48:55 Document switched to: c:\Users\Gonzalez\Documents\GitHub\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+19:49:13 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
