@@ -1,0 +1,16 @@
+25-10-18 12:51 Session started
+----------------------------------------
+12:51:34 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+12:54:41 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:54:46 Document switched to: /home/daniace/Work/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+12:55:24 327:014 > y
+12:55:24 327:015 > ye
+12:55:24 327:016 > yel
+12:55:24 327:017 > yell
+12:55:24 327:018 > yello
+12:55:24 327:019 > yellow
+12:55:25 327:014 > yellow

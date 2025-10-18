@@ -90,3 +90,12 @@
 22:21:55 068:000 > onClick={(i) => this.handleClick(i)}
 22:21:55 069:000 > jumpTo={(i) => this.jumpTo(i)}
 22:21:56 070:000 > />
+22:24:43 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
