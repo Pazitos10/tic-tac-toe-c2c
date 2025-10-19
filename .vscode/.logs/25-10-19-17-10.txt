@@ -21,3 +21,27 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+18:01:37 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+18:07:30 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+18:07:35 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:07:45 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+18:08:04 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:08:25 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+18:09:19 327:014 > y
+18:09:20 327:015 > ye
+18:09:21 327:014 > yellow
