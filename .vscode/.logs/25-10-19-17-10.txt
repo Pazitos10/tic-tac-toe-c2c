@@ -1,0 +1,23 @@
+17:45:43 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:45:58 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:46:33 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+17:46:36 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+17:46:45 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+17:47:13 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:50:13 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:50:32 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:54:13 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:56:41 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
