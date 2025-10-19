@@ -65,3 +65,226 @@
 
 18:55:39 358:013 > 2
 18:55:42 358:014 > 25
+18:57:07 162:000 > .friends  {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+  
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+  50% {
+    transform: translatey(-5px);
+  }
+  100% {
+    transform: translatey(0px);
+  }
+}
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-20px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+  55% {
+    transform: translatey(-5px);
+  }
+  60% {
+    line-height: 10px;
+  }
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+  .restart:hover, .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow{
+  background: yellow;
+  transform: skewX(-30deg) rotateZ(-2deg);
+  height: 6vw;
+  width: 100%;
+  z-index: 0;
+  position: relative;
+  top: 10px;
+}
+
+.game-info {
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  /* position: relative;
+  top: -10px; */
+}
+
+.rules {
+  text-decoration: none;
+}
+
+.reglas button{
+  color: aliceblue;
+  background-color: var(--dark-blue);
+  font-size: 25px;
+}
+.reglas {
+  text-align: center;
+  margin-top: 15px;
+18:58:18 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+18:58:43 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+18:59:58 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+19:00:04 001:041 > L
+19:00:05 001:042 > LU
+19:00:05 001:043 > LUC
+19:00:05 001:044 > LUCH
+19:00:05 001:045 > LUCHA
+19:00:06 001:041 > luchador.png
+19:01:12 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+19:01:30 357:031 > p
+19:01:31 357:032 > pu
+19:01:31 357:033 > pur
+19:01:31 357:034 > purp
+19:01:31 357:035 > purpl
+19:01:31 357:036 > purple
