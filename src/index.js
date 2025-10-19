@@ -74,8 +74,8 @@ class Game extends React.Component {
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
-
         </section>
+        
       </React.Fragment>
     )
   }

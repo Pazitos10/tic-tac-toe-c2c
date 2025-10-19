@@ -45,3 +45,23 @@
 18:09:19 327:014 > y
 18:09:20 327:015 > ye
 18:09:21 327:014 > yellow
+18:49:50 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+18:49:52 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:49:53 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+18:51:00 020:019 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+18:51:04 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+18:55:05 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+18:55:08 Document switched to: c:\Users\claud\Desktop\Taller\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+18:55:22 357:031 > b
+18:55:22 357:032 > bl
+18:55:23 357:033 > blu
+18:55:23 357:034 > blue
+
+18:55:39 358:013 > 2
+18:55:42 358:014 > 25
