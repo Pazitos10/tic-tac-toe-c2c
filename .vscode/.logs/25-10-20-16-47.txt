@@ -1,0 +1,47 @@
+25-10-20 16:47 Session started
+----------------------------------------
+16:54:44 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\helpers\calculateWinner.js
+----------------------------------------
+16:54:59 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:55:04 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:55:11 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:55:19 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:55:52 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:55:55 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:55:55 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:56:00 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+16:56:01 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+16:56:03 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+16:56:04 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:56:34 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:57:08 016:008 > <img src={Player2}/>
+16:57:43 017:000 > <img src={Player2}/>
+16:58:02 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:58:17 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:58:28 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:58:42 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+16:58:44 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:58:48 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:58:56 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
