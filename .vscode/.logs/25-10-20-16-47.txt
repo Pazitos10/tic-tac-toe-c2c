@@ -270,3 +270,51 @@
           <button className="rules">Reglas del juego</button>
         </a>
 17:25:54 021:066 > className ="rules-container"
+17:27:24 005:000 > <section>
+      <section data-c2c="GameInfo.js|section#27" className="game-information">
+        {xIsNext && !winner ? (
+          <h3 data-c2c="GameInfo.js|h3#28" className="player-x">It's your turn, player X</h3>
+        ) : !xIsNext && !winner ? (
+          <h3 data-c2c="GameInfo.js|h3#29" className="player-o">Now you, player O! </h3>
+        ) : winner && status === 'Winner: X' ? (
+          <h3 data-c2c="GameInfo.js|h3#30" className="player-x">Nice! I won! </h3>
+        ) : (
+          <h3 data-c2c="GameInfo.js|h3#31" className="player-o">Wohoo! I made it!</h3>
+        )}
+        <div data-c2c="GameInfo.js|div#32" className='friends'>
+          <img src={Player1} />
+          <img src={Player2} />
+        </div>
+
+        <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea' className ="rules-container">
+          <button className="rules">Reglas del juego</button>
+        </a>
+      </section>
+
+17:31:12 001:053 > -
+17:31:12 001:054 > -a
+17:31:13 001:055 > -am
+17:31:13 001:056 > -ama
+17:31:13 001:057 > -amar
+17:31:13 001:058 > -amari
+17:31:14 001:059 > -amaril
+17:31:14 001:060 > -amarill
+17:31:14 001:061 > -amarillo
+17:31:27 001:054 > -amarillon
+17:31:27 001:055 > -amarillona
+17:31:27 001:056 > -amarillonar
+17:31:27 001:057 > -amarillonara
+17:31:27 001:058 > -amarillonaran
+17:31:28 001:059 > -amarillonaranj
+17:31:28 001:060 > -amarillonaranja
+17:31:39 001:041 > -amarillonaranjal
+17:31:40 001:042 > -amarillonaranjalu
+17:31:40 001:043 > -amarillonaranjaluc
+17:31:40 001:044 > -amarillonaranjaluch
+17:31:40 001:045 > -amarillonaranjalucha
+17:31:40 001:046 > -amarillonaranjaluchad
+17:31:40 001:047 > -amarillonaranjaluchado
+17:31:41 001:048 > -amarillonaranjaluchador
+17:31:49 001:050 > -amarillonaranjaluchadorp
+17:31:49 001:051 > -amarillonaranjaluchadorpn
+17:31:49 001:052 > -amarillonaranjaluchadorpng
