@@ -45,3 +45,27 @@
 ----------------------------------------
 16:58:56 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
 ----------------------------------------
+17:02:20 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+17:03:32 063:036 > 5
+17:03:32 063:037 > 56
+17:04:45 063:036 > 39
+17:05:49 Document switched to: c:\Users\Usuario\AppData\Local\Microsoft\TypeScript\6.0\node_modules\@types\react\index.d.ts
+----------------------------------------
+17:05:59 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:07:15 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+17:07:33 327:014 > y
+17:07:34 327:015 > ye
+17:07:34 327:016 > yel
+17:07:34 327:017 > yell
+17:07:34 327:018 > yello
+17:07:34 327:019 > yellow
+17:07:36 327:014 > yellow
+17:08:00 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:08:08 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
