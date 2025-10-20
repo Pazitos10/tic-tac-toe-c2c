@@ -69,3 +69,204 @@
 ----------------------------------------
 17:08:08 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
 ----------------------------------------
+17:11:53 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:12:04 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:12:19 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:12:26 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:12:30 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:12:45 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+17:12:49 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:12:50 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:13:02 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:14:45 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:14:53 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:14:56 019:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+17:15:59 019:024 > G
+17:16:00 019:025 > Ga
+17:16:00 019:026 > Gam
+17:16:00 019:027 > Game
+17:16:01 019:028 > GameI
+17:16:02 019:029 > GameIn
+17:16:02 019:030 > GameInf
+17:16:02 019:031 > GameInfo
+17:16:30 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+17:16:55 019:014 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+17:17:00 019:014 > '
+17:17:01 019:063 > ''
+17:17:06 019:073 > ''R
+17:17:07 019:074 > ''Re
+17:17:07 019:075 > ''Reg
+17:17:07 019:076 > ''Regl
+17:17:08 019:077 > ''Regla
+17:17:08 019:078 > ''Reglas
+17:17:08 019:080 > ''Reglas d
+17:17:08 019:081 > ''Reglas de
+17:17:08 019:082 > ''Reglas del
+17:17:09 019:084 > ''Reglas del j
+17:17:09 019:085 > ''Reglas del ju
+17:17:09 019:086 > ''Reglas del jue
+17:17:09 019:087 > ''Reglas del jueg
+17:17:09 019:088 > ''Reglas del juego
+17:17:28 019:065 > ''Reglas del juego c
+17:17:28 019:066 > ''Reglas del juego cl
+17:17:28 019:067 > ''Reglas del juego cla
+17:17:28 019:068 > ''Reglas del juego clas
+17:17:28 019:069 > ''Reglas del juego class
+17:17:31 019:070 > ''Reglas del juego classN
+17:17:32 019:071 > ''Reglas del juego classNa
+17:17:32 019:072 > ''Reglas del juego classNam
+17:17:32 019:073 > ''Reglas del juego className
+17:17:34 019:074 > ''Reglas del juego className=
+17:17:36 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:17:40 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:17:42 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:17:44 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:17:45 019:075 > ""
+17:17:45 019:076 > "
+17:17:47 019:076 > restart
+17:17:49 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:17:51 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:18:50 019:063 > ' className="restart"
+17:18:57 020:016 > className="restart"
+17:19:09 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:19:17 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:19:31 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:19:37 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+17:19:39 005:004 > <
+17:19:40 005:005 > <s
+17:19:40 005:006 > <se
+17:19:41 005:007 > <sec
+17:19:42 005:008 > <sect
+17:19:42 005:009 > <secti
+17:19:42 005:010 > <sectio
+17:19:43 005:011 > <section
+17:19:47 005:012 > <section>
+17:19:47 005:013 > </section>
+17:19:55 007:006 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'>
+        <button className="restart">Reglas del juego</button>
+      </a>
+17:20:07 006:006 > <section data-c2c="GameInfo.js|section#27"  className="game-information">
+      {xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+      )}
+      <div data-c2c="GameInfo.js|div#32"  className='friends'>
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+    </section>
+17:20:26 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:20:41 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+17:20:48 021:006 > s
+17:20:48 021:007 > se
+17:20:48 021:008 > sec
+17:20:48 021:009 > sect
+17:20:49 021:010 > secti
+17:20:49 021:011 > sectio
+17:20:49 021:012 > section
+17:20:52 021:006 > section<
+17:20:53 021:007 > section<s
+17:20:53 021:008 > section<se
+17:20:53 021:009 > section<sec
+17:20:55 021:010 > section<sect
+17:20:55 021:011 > section<secti
+17:20:55 021:012 > section<sectio
+17:20:55 021:013 > section<section
+17:20:56 021:014 > section<section>
+17:20:56 021:015 > </section>
+17:21:06 022:008 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'>
+        <button className="restart">Reglas del juego</button>
+      </a>
+17:21:38 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+17:21:53 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+17:21:59 023:029 > r
+17:21:59 023:030 > ru
+17:22:00 023:031 > rul
+17:22:00 023:032 > rule
+17:22:00 023:033 > rules
+17:22:01 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:22:03 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+17:22:05 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+17:22:11 021:015 > c
+17:22:11 021:016 > cl
+17:22:11 021:017 > cla
+17:22:11 021:018 > clas
+17:22:12 021:019 > class
+17:22:13 021:020 > classN
+17:22:13 021:021 > classNa
+17:22:13 021:022 > classNam
+17:22:13 021:023 > className
+17:22:16 021:000 > <section className ="rules-link">
+17:22:19 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:22:21 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+17:22:39 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:22:44 021:033 > c
+17:22:45 021:034 > co
+17:22:45 021:035 > con
+17:22:45 021:036 > cont
+17:22:45 021:037 > conta
+17:22:45 021:038 > contai
+17:22:46 021:039 > contain
+17:22:46 021:040 > containe
+17:22:46 021:041 > container
+17:22:48 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+17:23:01 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:23:27 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+17:25:18 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:25:20 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:25:21 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+17:25:27 Document switched to: d:\Users\Usuario\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+17:25:47 021:008 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'>
+          <button className="rules">Reglas del juego</button>
+        </a>
+17:25:54 021:066 > className ="rules-container"
