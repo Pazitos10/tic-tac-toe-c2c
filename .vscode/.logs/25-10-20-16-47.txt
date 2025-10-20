@@ -318,3 +318,4 @@
 17:31:49 001:050 > -amarillonaranjaluchadorp
 17:31:49 001:051 > -amarillonaranjaluchadorpn
 17:31:49 001:052 > -amarillonaranjaluchadorpng
+17:32:44 001:000 > import Player2 from '../../assets/images/luchador.png'
