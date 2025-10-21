@@ -113,17 +113,23 @@ h1 {
   gap: 1rem;
   align-items: center;
 }
-.restart, .rules {
+.button-base {
   background-color: transparent;
   padding: 0.5rem 4rem;
   cursor: pointer;
-  border: 1px solid var(--dark-purple);
-  background-color: var(--dark-purple);
   color: var(--white);
   font-family: var(--speech-font);
   font-weight: 400;
   border-radius: 5px;
   transition: all ease-in-out 0.3s;
+}
+.restart {
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+}
+.rules {
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
 }
 .status {
   margin-bottom: 10px;
