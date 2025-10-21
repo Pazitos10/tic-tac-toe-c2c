@@ -1,0 +1,359 @@
+09:45:33 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+25-10-21 09:45 Session started
+----------------------------------------
+09:45:41 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+09:45:43 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+09:45:44 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+09:47:28 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:48:05 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:49:21 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:49:33 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:49:41 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:49:57 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:49:59 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:50:08 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+09:50:40 327:014 > y
+09:50:40 327:015 > ye
+09:50:41 327:014 > yellow
+09:52:36 327:000 > background: yellow;
+09:52:47 327:000 > background: orange;
+09:52:51 327:000 > background: yellow;
+09:53:03 327:000 > background: yellow;
+10:06:46 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:06:53 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+10:07:40 019:006 > d
+10:07:40 019:007 > di
+10:07:41 019:008 > div
+10:07:41 019:006 > div
+10:07:44 019:006 > >
+10:07:45 019:006 > ><
+10:07:45 019:007 > ><d
+10:07:45 019:008 > ><di
+10:07:46 019:009 > ><div
+10:07:46 019:010 > ><div>
+10:07:46 019:011 > </div>
+10:07:59 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:08:09 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:08:15 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:08:27 019:011 > data-c2c="GameInfo.js|div#32"
+10:08:31 019:033 > b
+10:08:31 019:034 > bu
+10:08:32 019:035 > but
+10:08:32 019:036 > butt
+10:08:32 019:037 > butto
+10:08:32 019:038 > button
+10:08:42 019:033 > buttond
+10:08:42 019:034 > buttondi
+10:08:42 019:035 > buttondiv
+10:08:44 019:038 > buttondiv3
+10:08:54 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:09:29 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:09:55 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:10:11 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:11:43 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:11:58 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:12:33 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+10:12:34 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+10:12:36 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:12:44 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:12:46 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:12:49 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:12:50 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:12:56 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:12:59 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:13:02 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:13:06 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:13:08 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:13:11 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:13:13 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:13:16 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:13:31 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/helpers/calculateWinner.js
+----------------------------------------
+10:13:34 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:13:42 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:13:46 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:13:52 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:13:55 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:13:59 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:14:03 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:14:04 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:14:13 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:14:15 019:037 > buttondiv34
+10:14:16 019:038 > buttondiv342
+
+10:14:20 020:008 > <
+10:14:21 020:009 > <b
+10:14:21 020:010 > <bu
+10:14:21 020:011 > <but
+10:14:21 020:012 > <butt
+10:14:22 020:013 > <butto
+10:14:23 020:014 > <button
+10:14:23 020:015 > <button>
+10:14:23 020:016 > </button>
+10:14:35 020:016 > data-c2c="GameInfo.js|div#42"
+10:14:37 020:043 > 3
+10:15:10 020:046 > 3R
+10:15:11 020:047 > 3Re
+10:15:11 020:048 > 3Reg
+10:15:11 020:049 > 3Regl
+10:15:11 020:050 > 3Regla
+10:15:11 020:051 > 3Reglas
+10:15:12 020:053 > 3Reglas d
+10:15:12 020:054 > 3Reglas de
+10:15:12 020:055 > 3Reglas del
+10:15:13 020:057 > 3Reglas del j
+10:15:13 020:058 > 3Reglas del ju
+10:15:13 020:059 > 3Reglas del jue
+10:15:13 020:060 > 3Reglas del jueg
+10:15:13 020:061 > 3Reglas del juego
+10:15:39 Document switched to: tasks
+----------------------------------------
+10:15:40 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:16:16 019:041 > className='friends'
+10:16:38 019:052 > instructions
+10:16:48 020:038 > b
+10:16:48 020:039 > bu
+10:16:48 020:040 > but
+10:16:49 020:041 > butt
+10:16:49 020:042 > butto
+10:16:49 020:043 > button
+10:16:56 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:17:16 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:17:23 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:17:36 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:18:20 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:18:22 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:18:30 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:19:16 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:19:56 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:20:09 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:20:18 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:20:20 019:052 > rules
+10:20:28 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:20:35 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:20:42 019:052 > instructions
+10:20:47 020:049 >   c
+10:20:47 020:050 >   cl
+10:20:47 020:049 > className
+10:20:48 020:058 > =
+10:20:50 020:059 > ''
+10:20:51 020:060 > rules
+10:21:34 020:000 > </div>
+10:21:34 019:000 > <div data-c2c="GameInfo.js|div#42" className='instructions'>
+10:32:26 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:32:27 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:32:40 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:32:47 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:32:49 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:37:03 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:37:27 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:37:52 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+10:37:53 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:37:56 019:052 > rules-container
+10:46:13 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+10:47:02 120:031 > b
+10:47:02 120:032 > bl
+10:47:03 120:033 > blu
+10:47:03 120:034 > blue
+10:47:18 120:031 > purple
+10:47:24 127:000 > .restart, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+10:47:30 131:031 > b
+10:47:30 131:032 > bl
+10:47:30 131:033 > blu
+10:47:30 131:034 > blue
+
+10:47:33 132:031 > b
+10:47:33 132:032 > bl
+10:47:33 132:033 > blu
+10:47:33 132:034 > blue
+10:49:19 115:000 > .restart {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+10:49:21 115:001 > b
+10:49:21 115:002 > bu
+10:49:22 115:003 > but
+10:49:22 115:004 > butt
+10:49:22 115:005 > butto
+10:49:22 115:006 > button
+10:49:23 115:007 > button-
+10:49:24 115:008 > button-b
+10:49:24 115:009 > button-ba
+10:49:24 115:010 > button-bas
+10:49:24 115:011 > button-base
+10:49:49 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:49:53 025:056 > button-base
+10:49:57 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:50:05 020:060 > button-base
+10:50:08 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+10:50:11 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+10:50:18 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:51:13 115:000 > .button-base {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.restart {
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+}
+.rules {
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+10:51:20 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+10:51:27 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+10:51:35 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:51:53 115:000 > .button-base {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.restart {
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+}
+.rules {
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+10:52:32 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+10:54:06 020:009 > a
+10:54:09 020:093 > aa
+10:54:15 020:074 > aa  h
+10:54:27 020:074 > href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+10:55:15 020:130 > t
+10:55:15 020:131 > ta
+10:55:15 020:132 > tar
+10:55:16 020:133 > targ
+10:55:16 020:134 > targe
+10:55:16 020:135 > target
+10:55:18 020:136 > target=
+10:55:19 020:137 > ''
+10:55:20 020:138 > b
+10:55:20 020:139 > bl
+10:55:20 020:140 > bla
+10:55:26 020:138 > bla_
+10:55:26 020:139 > bla_b
+10:55:26 020:140 > bla_bl
+10:55:26 020:141 > bla_bla
+10:55:27 020:142 > bla_blan
+10:55:27 020:143 > bla_blank
+10:55:28 020:146 > rel="noreferrer"
+10:55:33 020:146 > rel="noreferrer"
+10:56:00 020:000 > <a data-c2c="GameInfo.js|button#43" className='button-base rules' href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target='_blank' rel="noreferrer" >Reglas del juego</a>
+10:56:06 020:000 > <button data-c2c="GameInfo.js|button#43" className='button-base rules' >Reglas del juego</button>
+10:56:28 020:000 > <button data-c2c="GameInfo.js|button#43" className='button-base rules' >Reglas del juego</button>

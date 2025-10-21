@@ -1,0 +1,53 @@
+10:57:20 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+25-10-21 10:57 Session started
+----------------------------------------
+10:57:29 020:000 > <a data-c2c="GameInfo.js|button#43" className='button-base rules' href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target='_blank' rel="noreferrer" >Reglas del juego</a>
+10:57:44 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+10:57:55 020:033 > a
+10:58:01 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:58:02 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-10-57.txt
+----------------------------------------
+10:58:06 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+10:58:07 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+10:58:09 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:58:15 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:58:21 019:000 > <div data-c2c="GameInfo.js|div#42" className='rules-container'>
+        <a data-c2c="GameInfo.js|a#43" className='button-base rules' href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target='_blank' rel="noreferrer" >Reglas del juego</a>
+      </div>
+10:58:26 019:000 > <div data-c2c="GameInfo.js|div#42" className='rules-container'>
+        <a data-c2c="GameInfo.js|a#43" className='button-base rules' href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea" target='_blank' rel="noreferrer" >Reglas del juego</a>
+      </div>
+10:59:52 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+11:00:25 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+11:00:29 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+11:01:02 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+11:01:07 001:041 > astronauta-2-amarillo.webp
+11:01:56 001:000 > import Player2 from '../../assets/images/astronauta-2-amarillo.webp'
+11:01:56 001:000 > import Player2 from '../../assets/images/astronauta-2-amarillo.webp'
+11:02:01 001:000 > import Player2 from '../../assets/images/astronauta-2-amarillo.webp'
+11:02:52 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+11:03:01 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+11:03:51 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-10-57.txt
+----------------------------------------
+11:04:18 039:000 > 11:02:52 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-17-11-30.txt
+----------------------------------------
+11:03:01 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-09-45.txt
+----------------------------------------
+11:03:51 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/.vscode/.logs/25-10-21-10-57.txt
+----------------------------------------
+11:04:22 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------

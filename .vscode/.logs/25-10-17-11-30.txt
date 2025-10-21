@@ -33,3 +33,27 @@
             onClick={(i) => this.handleClick(i)}
             jumpTo={(i) => this.jumpTo(i)}
           />
+12:37:07 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+12:38:37 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+12:41:13 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+12:41:32 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+12:41:42 Document switched to: /home/users/laallende/Escritorio/Repos/Lucila/tic-tac-toe-c2c/src/index.css
+----------------------------------------
