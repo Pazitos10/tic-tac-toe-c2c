@@ -415,3 +415,46 @@
 
 10:01:19 359:016 > 3
 10:01:20 359:016 > 34
+10:03:39 352:001 > .reglas {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  margin-left: 14rem;
+  margin-top: 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+10:16:01 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:16:02 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:16:03 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:16:03 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+10:18:56 001:041 > L
+10:18:56 001:042 > LU
+10:18:56 001:043 > LUC
+10:18:56 001:044 > LUCH
+10:18:56 001:045 > LUCHA
+10:18:56 001:046 > LUCHAD
+10:18:56 001:047 > LUCHADO
+10:18:57 001:048 > LUCHADOR
+10:18:59 001:041 > LUCHADORl
+10:18:59 001:042 > LUCHADORlu
+10:18:59 001:043 > LUCHADORluc
+10:18:59 001:044 > LUCHADORluch
+10:18:59 001:045 > LUCHADORlucha
+10:19:00 001:046 > LUCHADORluchad
+10:19:00 001:047 > LUCHADORluchado
+10:19:00 001:048 > LUCHADORluchador
+10:19:01 001:049 > LUCHADORluchador.
+10:19:01 001:050 > LUCHADORluchador.p
+10:19:02 001:051 > LUCHADORluchador.pn
+10:19:02 001:052 > LUCHADORluchador.png
