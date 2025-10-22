@@ -1,0 +1,25 @@
+25-10-22 09:17 Session started
+----------------------------------------
+09:27:51 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:29:15 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:29:40 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:29:57 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:30:53 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:31:12 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:31:15 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:31:26 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:31:30 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:31:39 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
