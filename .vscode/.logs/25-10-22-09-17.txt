@@ -41,3 +41,377 @@
 09:37:55 327:017 > yell
 09:37:55 327:018 > yello
 09:37:55 327:014 > yellow
+09:39:17 327:000 > background: yellow;
+09:40:34 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:40:48 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:41:02 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:41:03 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:41:04 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:41:06 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+09:42:10 019:006 > a
+09:42:12 019:006 > as
+09:42:13 019:008 >  h
+09:42:14 019:009 >  hr
+09:42:14 019:010 >  hre
+09:42:14 019:011 >  href
+09:42:15 019:006 >  href<
+09:42:16 019:007 >  href<a
+09:42:18 019:000 > <a href="
+09:42:19 019:015 > >
+09:42:20 019:015 > >"
+09:42:23 019:017 > >" b
+09:42:23 019:018 > >" bu
+09:42:23 019:019 > >" but
+09:42:23 019:020 > >" butt
+09:42:23 019:021 > >" butto
+09:42:23 019:022 > >" buttom
+09:42:33 019:017 > >" buttom<
+09:42:33 019:017 > >" buttom<b
+09:42:34 019:018 > >" buttom<bu
+09:42:34 019:019 > >" buttom<but
+09:42:34 019:020 > >" buttom<butt
+09:42:34 019:021 > >" buttom<butto
+09:42:34 019:022 > >" buttom<buttom
+09:42:36 019:022 > >" buttom<buttomn
+09:42:38 019:017 > button
+09:42:41 019:017 > <
+09:42:41 019:018 > <>
+09:42:42 019:019 > </>
+09:42:42 019:018 > b
+09:42:42 019:019 > bu
+09:42:43 019:020 > but
+09:42:43 019:021 > butt
+09:42:43 019:018 > button
+09:42:55 019:000 > <a href=""><button> </> on GitHub</button></a>
+09:42:56 019:051 > a
+09:42:57 019:051 > a>
+09:43:28 019:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+09:43:33 019:077 > R
+09:43:33 019:078 > RE
+09:43:34 019:078 > REe
+09:43:35 019:079 > REeg
+09:43:35 019:080 > REegl
+09:43:35 019:081 > REegla
+09:43:35 019:082 > REeglas
+09:43:35 019:084 > REeglas d
+09:43:35 019:085 > REeglas de
+09:43:36 019:086 > REeglas del
+09:43:36 019:088 > REeglas del j
+09:43:36 019:089 > REeglas del ju
+09:43:36 019:090 > REeglas del jue
+09:43:36 019:091 > REeglas del jueg
+09:43:36 019:092 > REeglas del juegi
+09:43:36 019:093 > REeglas del juegio
+09:43:37 019:092 > REeglas del juegioo
+09:44:41 018:008 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button> Reglas del juego</button></a>
+09:44:51 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button> Reglas del juego</button></a>
+09:45:30 021:004 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button> Reglas del juego</button></a>
+09:45:38 019:006 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"><button> Reglas del juego</button></a>
+09:45:52 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:45:57 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:46:37 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:46:59 356:000 > .restart, .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+.status {
+  margin-bottom: 10px;
+}
+09:47:10 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:47:10 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:47:11 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:47:13 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:47:14 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:47:16 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:47:21 019:065 >  c
+09:47:21 019:066 >  cl
+09:47:22 019:067 >  cla
+09:47:22 019:068 >  clas
+09:47:25 019:065 > className=''
+09:47:27 019:076 > r
+09:47:27 019:077 > re
+09:47:28 019:078 > reg
+09:47:28 019:079 > regl
+09:47:28 019:080 > regla
+09:47:28 019:081 > reglas
+09:47:33 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:47:34 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:47:42 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+09:47:44 356:001 > r
+09:47:44 356:002 > re
+09:47:45 356:003 > reg
+09:47:45 356:004 > regl
+09:47:45 356:005 > regla
+09:47:45 356:006 > reglas
+09:47:47 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:48:01 019:074 > className='reglas'
+09:48:29 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+09:49:00 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:49:20 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:50:18 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+09:50:34 021:002 > d
+09:50:34 021:003 > di
+09:50:34 021:004 > div
+09:50:34 021:002 > div
+09:50:37 021:002 > d
+09:50:37 021:003 > di
+09:50:37 021:004 > div
+09:50:37 021:002 > div
+09:50:38 021:002 > >
+09:50:38 021:003 > >>
+09:50:39 021:002 > >>>
+09:50:40 021:002 > >>><
+09:50:40 021:003 > >>><>
+09:50:40 021:004 > </>
+09:50:41 021:003 > d
+09:50:41 021:004 > di
+09:50:41 021:005 > div
+09:50:42 021:003 > div
+09:50:44 021:009 > d
+09:50:44 021:010 > di
+09:50:44 021:011 > div
+09:50:45 021:009 > div
+
+09:51:04 005:004 > <
+09:51:05 005:005 > <>
+09:51:05 005:006 > </>
+09:51:06 005:005 > s
+09:51:07 005:006 > sc
+09:51:07 005:006 > sce
+09:51:07 005:007 > scec
+09:51:08 005:005 > section
+09:51:18 022:004 > </section>
+09:51:23 022:006 > </section>
+
+09:51:24 022:006 > a
+09:51:25 022:008 > a h
+09:51:25 022:009 > a hr
+09:51:26 022:010 > a hre
+09:51:26 022:011 > a href
+09:51:26 022:011 > a hrefd
+09:51:34 022:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+09:51:49 022:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+09:51:59 022:073 > R
+09:51:59 022:074 > RE
+09:51:59 022:075 > REg
+09:51:59 022:076 > REgl
+09:52:00 022:074 > REgle
+09:52:00 022:075 > REgleg
+09:52:00 022:076 > REglegl
+09:52:00 022:077 > REglegla
+09:52:00 022:078 > REgleglas
+09:54:33 022:073 > REgleglas c
+09:54:33 022:074 > REgleglas cl
+09:54:33 022:075 > REgleglas cla
+09:54:33 022:076 > REgleglas clas
+09:54:33 022:077 > REgleglas class
+09:54:35 022:073 > className=''
+09:54:36 022:084 > r
+09:54:36 022:085 > re
+09:54:36 022:086 > reg
+09:54:36 022:087 > regl
+09:54:37 022:088 > regla
+09:54:37 022:089 > reglas
+09:54:44 022:006 > reglasd
+09:54:44 022:007 > reglasdi
+09:54:44 022:008 > reglasdiv
+09:54:45 022:006 > div
+09:54:50 022:006 > <div
+09:54:51 022:010 > >
+09:54:51 022:011 > </div>
+09:54:56 024:008 > </div>
+
+09:55:39 005:013 > d
+09:55:39 005:014 > da
+09:55:50 005:000 > <section data-c2c="GameInfo.js|section#26"  className="game-info">
+09:55:57 005:059 > a
+09:55:59 005:023 > aa
+
+09:56:07 022:011 > d
+09:56:07 022:012 > da
+09:56:08 022:013 > dar
+09:56:08 022:014 > dart
+09:56:10 022:000 > <div data-c2c="GameInfo.js|div#33"  className="rules-container">
+09:56:15 022:021 > b
+09:56:55 020:008 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button className='reglas'>Reglas</button></a>
+      </div>
+09:56:58 019:010 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button className='reglas'>Reglas</button></a>
+      </div>
+09:57:08 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:57:09 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:57:11 028:006 > <a href=”https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea”><button className='reglas'>Reglas</button></a>
+      </div>
+09:57:25 029:005 > </div>
+
+09:57:26 028:006 > a
+09:57:28 028:006 > a>
+09:57:28 028:006 > a><
+09:57:28 028:007 > a><>
+09:57:28 028:008 > </>
+09:57:29 028:007 > a
+09:57:30 028:007 > aa
+09:57:31 028:009 > aa h
+09:57:31 028:010 > aa hr
+09:57:31 028:011 > aa hre
+09:57:31 028:009 > href=''
+09:57:36 028:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+09:57:39 028:067 > a
+09:57:42 028:066 > a b
+09:57:43 028:067 > a bu
+09:57:43 028:068 > a but
+09:57:43 028:069 > a butt
+09:57:43 028:070 > a butto
+09:57:43 028:066 > button
+09:57:45 028:066 > <
+09:57:47 028:073 > <>
+09:57:47 028:074 > </button>
+09:57:49 028:075 >  R
+09:57:49 028:076 >  RE
+09:57:50 028:077 >  REg
+09:57:50 028:076 >  REge
+09:57:50 028:077 >  REgeg
+09:57:50 028:078 >  REgegl
+09:57:51 028:079 >  REgegla
+09:57:51 028:080 >  REgeglas
+09:57:53 028:074 >  REgeglas c
+09:57:53 028:075 >  REgeglas cl
+09:57:53 028:076 >  REgeglas cla
+09:57:53 028:077 >  REgeglas clas
+09:57:53 028:078 >  REgeglas class
+09:57:54 028:074 > class name {
+        constructor(parameters) {
+          
+        }
+      }
+09:57:55 028:079 > name
+09:57:55 028:074 > class
+09:57:57 028:078 > s
+09:57:58 028:074 > className=''
+09:57:59 028:085 > r
+09:57:59 028:086 > re
+09:57:59 028:087 > reg
+09:57:59 028:088 > regl
+09:57:59 028:089 > regla
+09:58:00 028:090 > reglas
+09:58:11 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+09:58:21 023:006 > d
+09:58:22 023:007 > di
+09:58:22 023:008 > div
+09:58:22 023:006 > div
+09:58:23 023:006 > <
+09:58:24 023:007 > <d
+09:58:24 023:008 > <di
+09:58:24 023:009 > <div
+09:58:24 023:007 > div
+09:58:25 023:010 > >
+09:58:25 023:011 > </div>
+09:58:26 024:008 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'> <button className='reglas'> Reglas</button></a>
+09:58:32 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+09:58:33 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+09:58:36 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+09:58:56 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+09:59:03 358:011 > 2
+09:59:06 358:011 > 0.5
+
+09:59:15 359:002 > t
+09:59:15 359:003 > to
+09:59:15 359:004 > top
+09:59:17 359:002 > topl
+09:59:17 359:003 > tople
+09:59:17 359:004 > toplef
+09:59:17 359:005 > topleft
+09:59:17 359:002 > left: ;
+09:59:19 359:008 > 1
+09:59:19 359:009 > 1r
+09:59:19 359:010 > 1re
+09:59:19 359:011 > 1rem
+09:59:23 359:002 > 1remm
+09:59:23 359:003 > 1remma
+09:59:23 359:004 > 1remmar
+09:59:24 359:005 > 1remmart
+09:59:26 359:002 > margin-left: ;
+09:59:27 359:015 > 2
+09:59:27 359:016 > 2r
+09:59:27 359:017 > 2re
+09:59:27 359:018 > 2rem
+09:59:34 359:015 > 2rem1
+09:59:34 359:016 > 2rem10
+09:59:39 359:016 > 2rem105
+
+09:59:42 360:002 > m
+09:59:43 360:003 > ma
+09:59:43 360:004 > mar
+09:59:43 360:005 > marg
+09:59:43 360:006 > margi
+09:59:43 360:007 > margin
+09:59:46 360:002 > margin-top: ;
+09:59:50 360:014 > 1
+09:59:50 360:015 > 10
+09:59:50 360:016 > 10r
+09:59:50 360:017 > 10re
+09:59:50 360:018 > 10rem
+09:59:55 360:014 > 10rem5
+10:00:06 360:014 > 10rem54
+10:00:15 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+10:00:21 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+10:00:23 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+10:00:38 023:006 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'> <button className='reglas'> Reglas</button></a>
+10:00:46 005:000 > <section>
+10:00:47 024:000 > <div>
+        
+      </div>
+        
+    </section>
+10:00:48 024:008 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'> <button className='reglas'> Reglas</button></a>
+10:00:52 021:008 > <a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'> <button className='reglas'> Reglas</button></a>
+10:01:15 Document switched to: /home/fsoler/proyectos/experimentacion/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+10:01:19 359:016 > 3
+10:01:20 359:016 > 34
