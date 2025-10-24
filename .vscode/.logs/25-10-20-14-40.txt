@@ -1,0 +1,8 @@
+14:40:42 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+25-10-20 14:40 Session started
+----------------------------------------
+23:04:24 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+23:05:36 Document switched to: tasks
+----------------------------------------
