@@ -580,3 +580,133 @@
 ----------------------------------------
 20:03:29 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.css
 ----------------------------------------
+20:04:55 340:000 > position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+
+.rules-container {
+  display: flex;
+  justify-content: center;
+  top: 400px;
+  position: absolute;
+  width: 100% ;
+}
+
+.rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+20:06:41 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:06:56 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+20:06:58 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+20:07:11 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+20:07:25 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+20:07:44 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+20:08:44 000:000 > import astronautaX from '../assets/nueva-imagen-1.png';  // Ajusta la ruta según tu estructura
+import
+20:08:44 001:006 > astronautaO
+20:08:44 001:018 > from
+20:08:44 001:023 > '../assets/nueva
+
+20:08:44 001:040 > -
+20:08:44 001:041 > imagen
+20:08:44 001:047 > -
+20:08:44 001:048 > 2.png';
+20:08:44 001:055 > //
+20:08:44 001:059 > Ajusta
+20:08:44 001:066 > la
+20:08:44 001:069 > ruta
+20:08:44 001:074 > según
+20:08:44 001:080 > tu estructura
+20:08:45 001:094 > //
+20:08:45 003:002 > ...existing
+20:08:45 003:014 > code...
+<div
+20:08:45 004:004 > className
+
+20:08:45 004:014 > =
+20:08:45 004:015 > "friends">
+20:08:45 004:025 > <img src
+
+20:08:45 005:010 > =
+20:08:45 005:011 > {astronautaX}
+20:08:45 005:024 > alt
+20:08:45 005:028 > =
+20:08:45 005:029 > "Astronauta
+20:08:45 005:040 > X"
+20:08:45 005:043 > />
+20:08:45 005:046 > <img
+20:08:45 006:006 > src
+
+20:08:45 006:010 > =
+20:08:45 006:011 > {astronautaO}
+20:08:46 006:024 > alt
+20:08:46 006:028 > =
+20:08:46 006:029 > "Astronauta
+20:08:46 006:040 > O" />
+20:08:46 006:046 > </div>
+20:08:46 007:006 > //
+20:08:46 008:002 > ...existing
+20:08:46 008:014 > code...
+20:08:47 000:000 > .player-x {
+  background
+
+20:08:47 001:012 > -
+20:08:47 001:013 > image:
+20:08:47 001:019 > url('../assets/nueva
+20:08:47 001:040 > -
+20:08:47 001:041 > imagen
+20:08:47 001:047 > -
+20:08:47 001:048 > 1.png');
+20:08:47 001:056 > /*
+20:08:47 001:060 > Ajusta
+20:08:47 001:067 > la
+20:08:47 001:070 > ruta
+20:08:48 001:075 > según
+20:08:48 001:081 > tu
+20:08:48 001:084 > estructura
+20:08:48 001:095 > */
+20:08:48 001:098 > }
+20:08:48 002:001 > .player
+
+20:08:48 004:007 > -
+20:08:48 004:008 > o {
+  background-image: url('../assets/nueva-imagen-2.png');  /* Ajusta la ruta según tu estructura */
+}
+20:08:48 000:000 > .player-x {
+  background-image: url('../assets/nueva-imagen-1.png');  /* Ajusta la ruta según tu estructura */
+}
+
+.player-o {
+  background-image:
+20:08:48 005:019 > url('../assets/nueva-imagen-2.png');
+20:08:48 005:056 > /* Ajusta la ruta
+20:08:48 005:075 > según tu
+20:08:48 005:084 > estructura */
+}
+20:09:09 Document switched to: c:\Users\samue\Desktop\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+20:09:30 001:041 > l
+20:09:30 001:042 > lu
+20:09:31 001:043 > luc
+20:09:31 001:044 > luch
+20:09:31 001:045 > lucha
+20:09:31 001:046 > luchad
+20:09:31 001:041 > luchador.png
