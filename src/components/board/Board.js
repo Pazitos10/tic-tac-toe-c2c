@@ -26,6 +26,9 @@ const Board = ({ squares, onClick, jumpTo }) => {
       <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
         Restart the game
       </button>
+      <button data-c2c="Board.js|button#27"  className="rules" onClick={() => jumpTo(-1)}>
+        Reglas del juego
+      </button>
     </section>
   )
 }
