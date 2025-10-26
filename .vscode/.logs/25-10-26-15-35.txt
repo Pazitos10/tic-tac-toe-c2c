@@ -287,3 +287,17 @@
 16:07:45 001:066 > g
 16:07:45 001:067 > gt
 16:07:45 001:068 > gti
+16:07:50 001:000 > import Player2 from '../../assets/images/astronauta-2-naranja.webp'
+16:07:57 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:11:12 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:11:12 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:11:19 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/Ariel_Zerna_Rodriguez_46143403.bundle
+----------------------------------------
+16:11:58 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:11:59 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:12:07 001:000 > import Player2 from '../../assets/images/astronauta-2-naranja.webp'
