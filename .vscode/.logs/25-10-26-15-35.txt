@@ -42,3 +42,212 @@
 15:43:23 327:015 > ye
 15:43:23 327:016 > yel
 15:43:23 327:014 > yellow
+15:44:53 327:000 > background: yellow;
+15:45:04 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-02.txt
+----------------------------------------
+15:45:04 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+15:45:05 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-02.txt
+----------------------------------------
+15:45:27 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+15:46:04 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:47:08 019:006 > href="https://tu-link-aqui.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 px-6 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all text-center"
+        >
+15:47:13 020:006 > href="https://tu-link-aqui.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 px-6 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all text-center"
+        >
+
+15:47:17 020:006 > <
+15:47:18 020:006 > <<
+15:47:18 020:007 > <<d
+15:47:18 020:008 > <<di
+15:47:18 020:009 > <<div
+15:47:19 020:007 > div
+15:47:20 020:010 > >
+15:47:20 020:011 > </div>
+
+15:47:23 021:008 > <
+15:47:23 021:009 > <a
+15:47:24 021:011 > <a l
+15:47:24 021:012 > <a li
+15:47:24 021:013 > <a lin
+15:47:25 021:014 > <a link
+15:47:38 021:011 > <a link h
+15:47:38 021:012 > <a link hr
+15:47:39 021:011 > href=''
+15:48:23 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+15:48:23 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+15:48:24 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:48:33 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+15:48:50 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:48:55 021:008 > <a
+          href="https://tu-link-aqui.com"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 px-6 py-2 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all text-center"
+        >
+
+15:49:47 026:009 > a
+15:49:49 026:009 > a/
+15:49:49 026:010 > a/a
+15:49:51 026:009 > a/aa
+15:49:52 026:010 > a/aa/
+
+15:50:41 024:015 > b
+15:50:41 024:016 > bo
+15:50:41 024:017 > bot
+15:50:42 024:018 > boto
+15:50:42 024:019 > boton
+
+15:51:04 025:115 > >
+15:51:04 025:116 > </a>
+15:51:14 025:117 >  R
+15:51:14 025:118 >  Re
+15:51:14 025:119 >  Reg
+15:51:15 025:120 >  Regl
+15:51:15 025:121 >  Regla
+15:51:15 025:122 >  Reglas
+15:51:15 025:124 >  Reglas d
+15:51:15 025:125 >  Reglas de
+15:51:15 025:126 >  Reglas del
+15:51:15 025:128 >  Reglas del j
+15:51:15 025:129 >  Reglas del ju
+15:51:15 025:130 >  Reglas del jue
+15:51:16 025:131 >  Reglas del jueg
+15:51:16 025:132 >  Reglas del juego
+15:52:35 022:016 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+
+15:53:11 020:011 > s
+15:53:12 020:012 > st
+15:53:12 020:013 > sty
+15:53:13 020:011 > style={}
+15:53:30 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:53:46 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:53:51 020:011 >  c
+15:53:51 020:012 >  cl
+15:53:51 020:013 >  cla
+15:53:51 020:014 >  clas
+15:53:52 020:015 >  class
+15:53:53 020:016 >  classç
+15:53:56 020:016 >  classçN
+15:53:56 020:017 >  classçNa
+15:53:57 020:011 > className=''
+15:53:57 020:022 > .rules-container
+15:54:06 020:021 > ""
+15:54:11 020:038 > "
+15:54:33 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:54:34 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:55:02 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:55:08 020:038 > " '
+15:55:10 020:021 > ''
+15:55:45 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:55:53 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:56:02 020:011 > c
+15:56:02 020:012 > co
+15:56:02 020:013 > cos
+15:56:02 020:014 > cosa
+15:56:07 020:035 > cosa c
+15:56:07 020:036 > cosa cl
+15:56:07 020:037 > cosa cla
+15:56:08 020:038 > cosa clas
+15:56:08 020:035 > className=''
+15:56:10 020:046 > -
+15:56:10 020:047 > -r
+15:56:10 020:048 > -ru
+15:56:11 020:046 > -ru.
+15:56:11 020:047 > -ru.r
+15:56:12 020:048 > -ru.ru
+15:56:24 020:033 > -ru.ru1
+15:56:27 020:033 > -ru.ru1'
+15:56:35 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:57:12 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:57:17 020:012 > -ru.ru1'l
+15:57:17 020:013 > -ru.ru1'la
+15:57:17 020:014 > -ru.ru1'las
+15:57:17 020:015 > -ru.ru1'lass
+15:57:18 020:016 > -ru.ru1'lassN
+15:57:19 020:017 > -ru.ru1'lassNA
+15:57:19 020:018 > -ru.ru1'lassNAM
+15:57:19 020:019 > -ru.ru1'lassNAME
+15:57:20 020:017 > -ru.ru1'lassNAMEa
+15:57:20 020:018 > -ru.ru1'lassNAMEam
+15:57:20 020:019 > -ru.ru1'lassNAMEame
+15:57:21 020:020 > -ru.ru1'lassNAMEame?
+15:57:22 020:020 > -ru.ru1'lassNAMEame?=
+15:57:23 020:021 > -ru.ru1'lassNAMEame?=2
+15:57:25 020:021 > -ru.ru1'lassNAMEame?=2"
+15:57:28 020:037 > -ru.ru1'lassNAMEame?=2""
+15:57:39 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+15:57:44 347:014 > ç
+
+15:57:45 348:002 > b
+15:57:46 348:003 > ba
+15:57:47 348:002 > background-color: ;
+15:57:48 348:020 > b
+15:57:48 348:021 > bl
+15:57:49 348:022 > blu
+15:57:49 348:023 > blue
+15:57:51 348:020 > var(--light-blue)
+15:58:03 348:020 >  b
+15:58:04 348:021 >  bl
+15:58:04 348:020 > black
+15:58:06 348:020 >  b
+15:58:06 348:021 >  bl
+15:58:06 348:022 >  blu
+15:58:07 348:020 > blue
+16:00:00 348:002 > b
+16:00:00 348:003 > bo
+16:00:00 348:004 > bor
+16:00:01 348:005 > bord
+16:00:02 348:002 > border-radius: ;
+16:00:05 348:017 > 8
+16:00:05 348:018 > 8p
+16:00:06 348:019 > 8px
+16:00:06 348:017 > 8px
+16:00:14 348:017 > 8px
+16:00:15 348:002 > bord
+16:02:05 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+16:02:10 026:010 > c
+16:02:10 026:011 > cl
+16:02:10 026:012 > cla
+16:02:10 026:013 > clas
+16:02:10 026:014 > class
+16:02:12 026:010 > className
+16:02:14 026:019 > ?
+16:02:14 026:019 > ?=
+
+16:02:21 025:010 > c
+16:02:21 025:011 > cl
+16:02:21 025:012 > cla
+16:02:21 025:013 > clas
+16:02:21 025:010 > className=''
+16:02:23 025:021 > r
+16:02:23 025:022 > ru
+16:02:23 025:023 > rul
+16:02:23 025:024 > rule
+16:02:23 025:025 > rules
