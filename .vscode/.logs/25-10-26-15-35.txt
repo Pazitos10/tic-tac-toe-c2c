@@ -1,0 +1,44 @@
+25-10-26 15:35 Session started
+----------------------------------------
+15:35:40 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:36:50 066:000 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+15:37:05 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-02.txt
+----------------------------------------
+15:37:10 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:37:45 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:40:56 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:40:57 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:40:57 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:41:25 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+15:41:35 062:038 > 4
+15:41:35 062:039 > 40
+15:41:45 062:038 > 38
+15:42:17 062:038 > 4
+15:42:17 062:039 > 40
+15:42:33 062:038 > 405
+15:42:33 062:039 > 4050
+15:42:40 062:038 > 40
+15:42:40 062:038 > 38
+15:42:47 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+15:43:23 327:014 > y
+15:43:23 327:015 > ye
+15:43:23 327:016 > yel
+15:43:23 327:014 > yellow
