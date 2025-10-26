@@ -251,3 +251,39 @@
 16:02:23 025:023 > rul
 16:02:23 025:024 > rule
 16:02:23 025:025 > rules
+16:04:22 019:000 > <div className="rules-container">
+        <a
+          href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+          rel="boton"
+          className='rules'> Reglas del juego
+          </a>
+      </div>
+16:04:29 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:04:35 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:04:35 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:04:36 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+16:04:36 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:04:37 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-35.txt
+----------------------------------------
+16:05:51 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:06:19 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+16:06:38 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+16:06:43 001:053 > n
+16:06:43 001:054 > na
+16:06:44 001:055 > nar
+16:06:44 001:056 > nara
+16:06:44 001:057 > naran
+16:06:45 001:041 > astronauta-2-naranja.webp
+16:07:45 001:066 > g
+16:07:45 001:067 > gt
+16:07:45 001:068 > gti
