@@ -1,0 +1,43 @@
+15:23:19 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:23:21 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+15:23:23 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:23:31 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:23:31 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:23:33 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/reportWebVitals.js
+----------------------------------------
+15:23:33 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/setupTests.js
+----------------------------------------
+15:23:42 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:24:34 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/helpers/calculateWinner.js
+----------------------------------------
+15:24:37 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+15:24:45 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:25:13 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/helpers/calculateWinner.js
+----------------------------------------
+15:25:14 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+15:25:19 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+15:25:21 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+15:25:22 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+15:25:28 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+15:25:54 071:010 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
+15:26:17 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/.vscode/.logs/25-10-26-15-02.txt
+----------------------------------------
+15:26:23 Document switched to: /home/nirael/Probando vs/tic-tac-toe-c2c/src/index.js
+----------------------------------------
