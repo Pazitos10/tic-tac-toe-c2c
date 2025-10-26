@@ -5,7 +5,7 @@ const Board = ({ squares, onClick, jumpTo }) => {
     return <Square value={squares[i]} onClick={() => onClick(i)} />
   }
   return (
-    <section data-c2c="Board.js|section#21"  className="game-section">
+    <section data-c2c="Board.js|section#27"  className="game-section"> 
       <section data-c2c="Board.js|section#22"  className="game-board">
         <section data-c2c="Board.js|section#23"  className="board-row">
           {renderSquare(0)}
@@ -24,7 +24,7 @@ const Board = ({ squares, onClick, jumpTo }) => {
         </section>
       </section>
       <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
-        Restart the game
+        Restart the game    
       </button>
     </section>
   )

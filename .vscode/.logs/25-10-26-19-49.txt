@@ -1,0 +1,345 @@
+25-10-26 19:49 Session started
+----------------------------------------
+19:49:06 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:51:54 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:53:15 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/moves/Moves.js
+----------------------------------------
+19:53:25 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:54:30 006:006 > <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+19:55:21 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:56:00 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:56:05 000:000 > import Square from '../square/Square'
+
+const Board = ({ squares, onClick, jumpTo }) => {
+  const renderSquare = (i) => {
+    return <Square value={squares[i]} onClick={() => onClick(i)} />
+  }
+  return (
+    <section data-c2c="Board.js|section#27"  className="game-section"> 
+      <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+      </section>
+      <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Reset the game    
+      </button>
+    </section>
+  )
+}
+
+export default Board
+19:56:14 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:56:16 000:000 > import Player1 from '../../assets/images/astronauta-1.webp'
+import Player2 from '../../assets/images/astronauta-2.webp'
+
+const GameInfo = ({ status, winner, xIsNext }) => {
+  return (
+    <section data-c2c="GameInfo.js|section#27"  className="game-information">
+      <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+      {xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+      )}
+
+    </section>
+  )
+}
+
+export default GameInfo
+19:56:53 015:000 > <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+19:57:22 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:57:45 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+19:57:54 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:57:57 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+19:58:06 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:58:15 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:58:18 025:000 > import Square from '../square/Square'
+
+const Board = ({ squares, onClick, jumpTo }) => {
+  const renderSquare = (i) => {
+    return <Square value={squares[i]} onClick={() => onClick(i)} />
+  }
+  return (
+    <section data-c2c="Board.js|section#27"  className="game-section"> 
+      <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+      </section>
+      <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Reset the game    
+      </button>
+    </section>
+  )
+}
+
+export default Board
+19:58:24 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:58:28 000:000 > import Player1 from '../../assets/images/astronauta-1.webp'
+import Player2 from '../../assets/images/astronauta-2.webp'
+
+const GameInfo = ({ status, winner, xIsNext }) => {
+  return (
+    <section data-c2c="GameInfo.js|section#27"  className="game-information">
+      {xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+      )}
+      <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+    </section>
+  )
+}
+
+export default GameInfo
+19:58:31 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:59:53 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+19:59:56 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:59:58 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:00:01 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:00:06 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:00:13 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:00:46 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:01:12 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:01:13 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:01:15 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:01:20 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+20:01:39 026:011 > t
+20:01:39 026:012 > ta
+20:01:39 026:013 > tar
+20:01:39 026:014 > tarr
+20:01:41 026:014 > tarrt
+20:02:07 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:02:09 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:02:16 Document switched to: tasks
+----------------------------------------
+20:02:17 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:23:09 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:25:01 000:000 > import Square from '../square/Square'
+
+const Board = ({ squares, onClick, jumpTo }) => {
+  const renderSquare = (i) => {
+    return <Square value={squares[i]} onClick={() => onClick(i)} />
+  }
+  return (
+    <section data-c2c="Board.js|section#27"  className="game-section"> 
+      <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+      </section>
+      <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Reset the game    
+      </button>
+    </section>
+  )
+}
+
+export default Board
+20:25:02 034:000 > import Player1 from '../../assets/images/astronauta-1.webp'
+import Player2 from '../../assets/images/astronauta-2.webp'
+
+const GameInfo = ({ status, winner, xIsNext }) => {
+  return (
+    <section data-c2c="GameInfo.js|section#27"  className="game-information">
+      <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+      {xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#28"  className="player-x">It's your turn, player X</h3>
+      ) : !xIsNext && !winner ? (
+        <h3 data-c2c="GameInfo.js|h3#29"  className="player-o">Now you, player O! </h3>
+      ) : winner && status === 'Winner: X' ? (
+        <h3 data-c2c="GameInfo.js|h3#30"  className="player-x">Nice! I won! </h3>
+      ) : (
+        <h3 data-c2c="GameInfo.js|h3#31"  className="player-o">Wohoo! I made it!</h3>
+      )}
+
+    </section>
+  )
+}
+
+export default GameInfo
+20:25:04 015:000 > <div data-c2c="GameInfo.js|div#32"  className='friends'>    
+        <img src={Player1}/>
+        <img src={Player2}/>
+      </div>
+20:25:09 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:25:09 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:25:50 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:25:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:26:21 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:12 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:23 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:33 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:33 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:40 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:46 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:46 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:47 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:47 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:47 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:48 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:48 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:48 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:48 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:49 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:50 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:50 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:50 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:50 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:52 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:52 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:52 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:53 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:53 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:32:54 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:55 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:32:55 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:32:57 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:00 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:33:00 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:01 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+20:33:01 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:01 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:33:02 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+20:33:03 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+20:33:24 Document switched to: /workspaces/tic-tac-toe-c2c/.vscode/launch.json
+----------------------------------------

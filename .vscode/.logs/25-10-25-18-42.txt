@@ -1,0 +1,150 @@
+25-10-25 18:42 Session started
+----------------------------------------
+18:49:04 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+18:50:49 007:071 > /
+18:50:49 007:072 > //
+18:50:49 007:073 > //s
+18:50:50 007:074 > //sd
+18:50:52 007:073 > //sdc
+18:50:52 007:074 > //sdca
+18:50:52 007:075 > //sdcau
+18:50:54 007:073 > //sdcaut
+18:50:54 007:074 > //sdcauta
+18:50:54 007:075 > //sdcautat
+18:50:54 007:076 > //sdcautate
+18:50:54 007:077 > //sdcautatet
+18:50:55 007:078 > //sdcautateti
+18:51:15 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:52:02 015:066 > /
+18:52:02 015:067 > //
+18:52:03 015:068 > //a
+18:52:03 015:069 > //as
+18:52:04 015:070 > //ast
+18:52:04 015:071 > //astr
+18:52:04 015:072 > //astro
+18:52:04 015:073 > //astron
+18:52:04 015:074 > //astrona
+18:52:05 015:075 > //astronau
+18:52:05 015:076 > //astronaut
+18:52:05 015:077 > //astronauta
+18:52:05 015:078 > //astronautas
+18:52:42 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+18:52:50 026:028 > /
+18:52:50 026:029 > //
+18:52:53 026:030 > //b
+18:52:53 026:031 > //bo
+18:52:53 026:032 > //bot
+18:52:53 026:033 > //boto
+18:52:53 026:034 > //boton
+18:52:54 026:036 > //boton d
+18:52:54 026:037 > //boton de
+18:52:54 026:039 > //boton de r
+18:52:54 026:040 > //boton de re
+18:52:55 026:041 > //boton de res
+18:52:55 026:042 > //boton de rese
+18:52:55 026:043 > //boton de resea
+18:52:56 026:043 > //boton de reseat
+18:52:56 026:044 > //boton de reseate
+18:52:56 026:045 > //boton de reseatea
+18:52:56 026:046 > //boton de reseatear
+18:52:58 026:047 > //boton de reseatear*
+18:52:59 026:048 > //boton de reseatear*/
+18:53:02 026:029 > //boton de reseatear*/*
+18:53:04 026:028 > //boton de reseatear*/*(
+18:53:05 026:029 > //boton de reseatear*/*(*
+18:53:09 026:028 > //boton de reseatear*/*(*/
+18:53:09 026:029 > //boton de reseatear*/*(*//
+18:56:04 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+18:56:50 015:038 > 6
+18:56:59 015:038 > 62
+19:03:19 Document switched to: tasks
+----------------------------------------
+19:03:20 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:04:00 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+19:04:51 007:040 > 3
+19:04:51 007:041 > 31
+19:04:52 007:041 > 312
+19:05:12 007:040 > 3122
+19:05:12 007:041 > 31221
+
+19:05:15 008:042 > 3
+19:05:16 008:043 > 32
+19:05:25 008:042 > 22
+19:05:26 007:040 > 32
+
+19:05:28 007:040 > 2
+19:05:28 007:041 > 21
+19:05:30 007:040 > 32
+19:05:30 007:041 > 1
+19:05:31 007:040 > 21
+
+19:05:37 026:011 > e
+19:05:37 026:012 > et
+
+19:07:15 007:040 > 3
+19:07:15 007:041 > 32
+19:07:23 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+19:07:26 015:039 > 2
+19:07:26 015:040 > 21
+19:08:07 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:08:16 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:08:21 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+19:08:26 007:040 > 2
+19:08:26 007:041 > 21
+19:08:28 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+19:08:31 015:037 > 3
+19:08:31 015:038 > 32
+
+19:09:52 005:043 > 2
+19:09:52 005:044 > 21
+19:09:54 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:09:57 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:09:59 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+
+19:10:02 007:040 > 2
+19:10:02 007:041 > 27
+19:12:07 Document switched to: /workspaces/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+19:12:55 063:050 > o
+19:12:55 063:051 > ob
+19:12:55 063:052 > oba
+19:13:00 063:046 > obao
+19:13:00 063:047 > obaob
+19:13:00 063:048 > obaoba
+19:13:03 063:042 > obaobao
+19:13:03 063:043 > obaobaob
+19:13:03 063:044 > obaobaoba
+19:13:25 063:053 > obaobaobae
+19:13:29 063:047 > obaobaobaea
+19:13:29 063:048 > obaobaobaeac
+19:13:32 063:042 > obaobaobaeaci
+19:13:33 063:043 > obaobaobaeacic
+19:19:23 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+19:19:35 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+19:19:51 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
