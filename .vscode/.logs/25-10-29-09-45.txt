@@ -329,3 +329,9 @@
 10:41:48 001:041 > l
 10:41:49 001:042 > lu
 10:41:49 001:041 > luchador.png
+10:42:57 001:000 > import Player2 from '../../assets/images/luchador.png'
+10:43:35 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\.vscode\.logs\25-10-29-09-45.txt
+----------------------------------------
+10:43:48 331:000 > 10:42:57 001:000 > import Player2 from '../../assets/images/luchador.png'
+10:43:35 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\.vscode\.logs\25-10-29-09-45.txt
+----------------------------------------
