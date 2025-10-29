@@ -44,3 +44,271 @@
 10:07:40 327:014 > rgb(177, 42, 42)
 10:08:10 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
 ----------------------------------------
+10:11:02 076:010 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+10:11:19 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:11:21 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+10:11:53 018:045 > a
+10:12:01 018:044 > a/
+10:12:01 018:045 > </div>
+10:12:03 018:045 > >
+10:12:32 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+10:12:45 018:008 > b
+10:12:45 018:009 > bu
+10:12:45 018:010 > but
+10:12:46 018:011 > butt
+10:12:46 018:012 > butto
+10:12:46 018:013 > button
+10:12:47 018:008 > button<
+10:12:48 018:009 > button<b
+10:12:48 018:010 > button<bu
+10:12:48 018:011 > button<but
+10:12:48 018:012 > button<butt
+10:12:48 018:013 > button<butto
+10:12:48 018:014 > button<button
+10:12:49 018:015 > button<button>
+10:12:49 018:016 > </button>
+10:14:09 018:016 > <
+10:14:10 018:017 > <a
+10:14:10 018:018 > <a>
+10:14:10 018:019 > </a>
+10:14:20 018:019 >  h
+10:14:20 018:020 >  hr
+10:14:20 018:021 >  hre
+10:14:21 018:022 >  href
+10:14:22 018:019 > href=''
+10:15:33 018:025 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+10:15:37 018:079 > R
+10:15:38 018:080 > Re
+10:15:38 018:081 > Reg
+10:15:38 018:082 > Regl
+10:15:38 018:083 > Regla
+10:15:38 018:084 > Reglas
+10:15:39 018:086 > Reglas d
+10:15:39 018:087 > Reglas de
+10:15:39 018:088 > Reglas del
+10:15:39 018:090 > Reglas del g
+10:15:40 018:090 > Reglas del gj
+10:15:40 018:091 > Reglas del gju
+10:15:40 018:092 > Reglas del gjue
+10:15:40 018:093 > Reglas del gjueg
+10:15:40 018:094 > Reglas del gjuego
+10:15:42 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+
+10:16:27 076:010 > b
+10:16:27 076:011 > bu
+10:16:27 076:012 > but
+10:16:27 076:013 > butt
+10:16:28 076:010 > button
+10:16:29 076:010 > <
+10:16:30 076:011 > <b
+10:16:30 076:012 > <bu
+10:16:30 076:013 > <but
+10:16:30 076:014 > <butt
+10:16:31 076:015 > <butto
+10:16:31 076:016 > <button
+10:16:31 076:017 > <button>
+10:16:31 076:018 > </button>
+10:16:33 076:018 > R
+10:16:34 076:019 > Re
+10:16:34 076:020 > Reg
+10:16:34 076:021 > Regl
+10:16:34 076:022 > Regla
+10:16:34 076:023 > Reglas
+10:16:35 076:025 > Reglas d
+10:16:35 076:026 > Reglas de
+10:16:35 076:027 > Reglas del
+10:16:35 076:029 > Reglas del j
+10:16:35 076:030 > Reglas del ju
+10:16:35 076:031 > Reglas del jue
+10:16:36 076:032 > Reglas del jueg
+10:16:36 076:033 > Reglas del juego
+10:16:56 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:17:26 019:006 > d
+10:17:26 019:007 > di
+10:17:26 019:008 > div
+10:17:27 019:006 > div
+10:17:28 019:006 > z
+10:17:29 019:006 > z<
+10:17:29 019:007 > z<d
+10:17:29 019:008 > z<di
+10:17:30 019:009 > z<div
+10:17:30 019:010 > z<div>
+10:17:30 019:011 > </div>
+10:17:31 020:008 > <button><a href='https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea'></a>Reglas del juego</button>
+
+10:18:13 020:073 > <
+10:18:17 020:074 > <a
+10:18:17 020:075 > <a/
+10:18:18 020:076 > <a/>
+10:18:26 020:073 > Reglas del juego
+10:18:33 020:094 > .
+10:18:35 020:093 > ..
+10:18:45 020:093 > ...
+10:18:45 020:094 > ....
+10:18:45 020:077 > Reglas del juego
+10:18:47 020:073 > </a>
+10:18:55 020:075 > r
+10:18:56 020:076 > re
+10:18:56 020:077 > reg
+10:18:56 020:078 > regl
+10:18:56 020:079 > regla
+10:18:56 020:080 > reglas
+10:18:57 020:082 > reglas d
+10:18:57 020:083 > reglas de
+10:18:57 020:084 > reglas del
+10:18:58 020:086 > reglas del j
+10:18:58 020:087 > reglas del je
+10:18:58 020:088 > reglas del jeu
+10:18:58 020:089 > reglas del jeug
+10:18:58 020:090 > reglas del jeugo
+10:19:03 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:19:23 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:19:26 020:087 > reglas del jeugou
+10:19:26 020:088 > reglas del jeugoue
+10:19:27 020:089 > reglas del jeugoueg
+10:19:27 020:090 > reglas del jeugouego
+10:19:31 020:075 > reglas del jeugouegoR
+10:19:36 020:075 > reglas del jeugouegoR c
+10:19:36 020:076 > reglas del jeugouegoR cl
+10:19:37 020:077 > reglas del jeugouegoR cla
+10:19:37 020:078 > reglas del jeugouegoR clas
+10:19:37 020:075 > className=''
+10:19:44 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:20:01 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:20:09 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:20:11 020:086 > r
+10:20:11 020:087 > re
+10:20:11 020:088 > res
+10:20:11 020:089 > rest
+10:20:11 020:090 > resta
+10:20:11 020:091 > restar
+10:20:12 020:092 > restart
+10:20:14 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+10:20:21 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:20:36 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:20:38 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:20:48 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:20:54 019:011 > c
+10:20:54 019:012 > cl
+10:20:55 019:013 > cla
+10:20:55 019:014 > clas
+10:20:55 019:011 > className=''
+10:20:56 019:022 > f
+10:20:56 019:023 > fr
+10:20:56 019:024 > fri
+10:20:57 019:025 > frie
+10:20:57 019:026 > frien
+10:20:57 019:027 > friend
+10:20:57 019:028 > friends
+10:21:08 019:022 > friendsb
+10:21:08 019:023 > friendsbo
+10:21:08 019:024 > friendsbot
+10:21:08 019:025 > friendsboto
+10:21:08 019:026 > friendsboton
+10:21:08 019:027 > friendsboton-
+10:21:09 019:028 > friendsboton-r
+10:21:09 019:029 > friendsboton-re
+10:21:09 019:030 > friendsboton-reg
+10:21:09 019:031 > friendsboton-rega
+10:21:09 019:032 > friendsboton-regal
+10:21:10 019:031 > friendsboton-regall
+10:21:10 019:032 > friendsboton-regalla
+10:21:10 019:033 > friendsboton-regallas
+10:21:12 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:21:25 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:21:27 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:22:17 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:22:19 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+10:22:20 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+10:22:25 019:022 > friendsboton-regallasr
+10:22:25 019:023 > friendsboton-regallasru
+10:22:25 019:024 > friendsboton-regallasrul
+10:22:25 019:025 > friendsboton-regallasrule
+10:22:26 019:026 > friendsboton-regallasrules
+
+10:22:40 020:086 > r
+10:22:40 020:087 > ru
+10:22:40 020:088 > rul
+10:22:41 020:089 > rule
+10:22:41 020:090 > rules
+10:23:02 020:016 > rules c
+10:23:02 020:017 > rules cl
+10:23:02 020:018 > rules cla
+10:23:02 020:019 > rules clas
+10:23:02 020:016 > className=''
+10:23:03 020:027 > r
+10:23:03 020:028 > ru
+10:23:03 020:029 > rul
+10:23:03 020:030 > rule
+10:23:03 020:031 > rules
+10:23:28 020:026 > rules>
+10:23:28 020:027 > </div>
+10:23:30 020:026 > 'rules'
+
+10:23:39 019:011 > c
+10:23:39 019:012 > cl
+10:23:39 019:013 > cla
+10:23:40 019:011 > className=''
+10:23:40 019:022 > r
+10:23:41 019:023 > ru
+10:23:41 019:024 > rul
+10:23:41 019:025 > rule
+10:23:41 019:026 > rules
+
+10:23:54 020:075 > c
+10:23:54 020:076 > cl
+10:23:54 020:077 > cla
+10:23:54 020:078 > clas
+10:23:54 020:075 > className=''
+10:23:55 020:086 > r
+10:23:55 020:087 > ru
+10:23:55 020:088 > rul
+10:23:56 020:089 > rule
+10:23:56 020:090 > rules
+10:24:08 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+10:24:35 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+10:24:40 019:011 > c
+10:24:40 019:012 > ca
+10:24:40 019:013 > cal
+10:24:41 019:011 > className=''
+10:24:41 019:022 > g
+10:24:41 019:023 > ga
+10:24:41 019:024 > gam
+10:24:41 019:025 > game
+10:24:42 019:026 > game-
+10:24:43 019:027 > game-i
+10:24:43 019:028 > game-in
+10:24:43 019:029 > game-inf
+10:24:43 019:030 > game-info
+10:24:44 019:031 > game-infor
+10:24:44 019:032 > game-inform
+10:24:44 019:033 > game-informa
+10:24:44 019:034 > game-informat
+10:24:44 019:035 > game-informati
+10:24:44 019:036 > game-informatio
+10:24:44 019:037 > game-information
