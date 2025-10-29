@@ -1,0 +1,31 @@
+25-10-29 09:45 Session started
+----------------------------------------
+09:53:50 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:54:02 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:54:33 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:54:52 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:55:28 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+09:56:24 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:56:49 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\setupTests.js
+----------------------------------------
+09:56:50 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\reportWebVitals.js
+----------------------------------------
+09:56:51 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:57:03 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\public\index.html
+----------------------------------------
+09:57:10 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+09:57:51 Document switched to: c:\Users\monti\workspacePC\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+09:58:38 066:010 > <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
