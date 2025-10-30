@@ -153,11 +153,12 @@ h1 {
 
 .game {
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: repeat(2, 1fr); 
   max-width: 1200px;
   width: 100%;
-  align-items: center;
+  align-items: center; 
   justify-content: space-between;
+  gap: 2rem;
 }
 
 .friends {
