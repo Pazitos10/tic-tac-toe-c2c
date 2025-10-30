@@ -17,3 +17,42 @@
 03:17:17 073:014 > winner={winner}
 03:17:18 072:014 > status={status}
 03:17:18 071:014 > <GameInfo
+03:20:35 061:000 > <div data-c2c="index.js|div#37" className="title">
+          <div data-c2c="index.js|div#38" className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+        </div>
+        <section data-c2c="index.js|section#40" className="game">
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+03:20:54 061:000 > <div data-c2c="index.js|div#37" className="title">
+          <div data-c2c="index.js|div#38" className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39" >Tic Tac Toe</h1>
+        </div>
+        <section data-c2c="index.js|section#40" className="game">
+          <Board
+            squares={current.squares}
+            onClick={(i) => this.handleClick(i)}
+            jumpTo={(i) => this.jumpTo(i)}
+          />
+          <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+03:23:00 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:23:32 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:23:58 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:24:20 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:24:26 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:24:46 327:014 > rgb(255, 238, 0)
