@@ -4,3 +4,130 @@
 ----------------------------------------
 21:22:37 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
 ----------------------------------------
+21:26:35 006:010 > <section data-c2c="Board.js|section#27"  className="game-section"> 
+      <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+      </section>
+      <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game    
+      </button>
+    </section>
+  )
+}
+
+export default Board
+21:27:05 006:010 > <section data-c2c="Board.js|section#27"  className="game-section"> 
+      <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+      </section>
+      <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game    
+      </button>
+    </section>
+  )
+}
+
+export default Board
+21:28:32 Document switched to: /workspaces/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+
+22:14:45 062:054 > y
+22:14:45 062:055 > ye
+22:14:45 062:056 > yel
+22:14:45 062:057 > yell
+22:14:45 062:058 > yello
+22:14:45 062:059 > yellow
+22:16:16 062:054 > yellows
+22:16:16 062:055 > yellowsh
+22:16:16 062:056 > yellowsha
+22:16:16 062:057 > yellowshad
+22:16:17 062:058 > yellowshadw
+22:16:17 062:058 > yellowshadwo
+22:16:17 062:059 > yellowshadwow
+22:18:00 062:060 > yellowshadwow/
+22:18:01 062:061 > yellowshadwow/y
+22:18:01 062:062 > yellowshadwow/ye
+22:18:01 062:063 > yellowshadwow/yel
+22:18:01 062:064 > yellowshadwow/yell
+22:18:01 062:065 > yellowshadwow/yello
+22:18:02 062:066 > yellowshadwow/yellow
+22:18:22 062:061 > yellowshadwow/yellowc
+22:18:23 062:062 > yellowshadwow/yellowco
+22:18:23 062:063 > yellowshadwow/yellowcol
+22:18:23 062:064 > yellowshadwow/yellowcolo
+22:18:27 062:061 > color=''
+22:18:29 062:068 > y
+22:18:30 062:069 > ye
+22:18:30 062:070 > yel
+22:18:30 062:071 > yell
+22:18:30 062:072 > yello
+22:18:30 062:073 > yellow
+22:19:23 062:068 > yellowf
+22:19:24 062:068 > yellowfF
+22:19:24 062:069 > yellowfFF
+22:19:24 062:070 > yellowfFFF
+22:19:25 062:071 > yellowfFFFF
+22:19:29 062:072 > yellowfFFFF0
+22:19:29 062:073 > yellowfFFFF00
+22:19:58 062:070 > yellowfFFFF00d
+22:19:59 062:070 > yellowfFFFF00dD
+22:20:00 062:071 > yellowfFFFF00dD4
+22:20:40 062:068 > yellowfFFFF00dD4#
+22:21:20 062:067 > yellowfFFFF00dD4#  '
+22:21:23 062:074 > yellowfFFFF00dD4#  ''
+22:22:53 062:076 > yellowfFFFF00dD4#  '' c
+22:22:55 062:077 > yellowfFFFF00dD4#  '' co
+22:22:56 062:078 > yellowfFFFF00dD4#  '' col
+22:22:57 062:079 > yellowfFFFF00dD4#  '' colo
+22:23:00 062:080 > yellowfFFFF00dD4#  '' colou
+22:23:01 062:081 > yellowfFFFF00dD4#  '' colour
+22:23:02 062:079 > yellowfFFFF00dD4#  '' colourr
+22:23:03 062:079 > yellowfFFFF00dD4#  '' colourro
+22:23:03 062:080 > yellowfFFFF00dD4#  '' colourror
+22:23:10 062:060 > "color='#FFD40' color
+22:23:31 062:062 >  c
+22:23:32 062:063 >  co
+22:23:33 062:064 >  col
+22:23:33 062:065 >  colo
+22:23:36 062:062 > color=''
+22:23:40 062:069 > f
+22:23:40 062:070 > ff
+22:23:41 062:071 > ffd
+22:23:42 062:072 > ffd4
+22:23:42 062:073 > ffd40
+22:25:22 062:068 > rgb(255, 255, 0)
+22:25:24 062:084 > ''
+22:25:27 062:068 > '
+22:26:20 062:069 > rgba(255, 255, 0, 1)
+22:26:53 062:069 > rgba(255, 255, 106, 1)
+22:27:28 061:059 > color='rgba(255, 255, 106, 1)'
+22:28:25 063:040 > color='rgba(255, 255, 106, 1)'
+22:29:52 062:042 > color='rgba(255, 255, 106, 1)'
