@@ -56,3 +56,955 @@
 03:24:26 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
 ----------------------------------------
 03:24:46 327:014 > rgb(255, 238, 0)
+03:27:52 023:000 > html {
+  min-height: 100%;
+}
+
+body {
+  -ms-overflow-style: none;
+  /* for Internet Explorer, Edge */
+  scrollbar-width: none;
+  /* for Firefox */
+  overflow-y: scroll;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+  /* for Chrome, Safari, and Opera */
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  display: block;
+}
+
+ul,
+ol,
+li {
+  padding: 0;
+  margin: 0;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+main {
+  position: relative;
+  min-height: 100%;
+  background-color: var(--light-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+h1 {
+  font-family: var(--game-font);
+  color: var(--dark-purple);
+  font-size: 6vw;
+  letter-spacing: 1px;
+  padding: 1rem 1rem 6rem 1rem;
+}
+
+.game-board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--white);
+  transition:
+    margin-top 0.3s ease,
+    margin-left 0.3s ease,
+    box-shadow 0.3s ease;
+  background: var(--light-blue);
+}
+
+.game-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.restart,
+.rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+
+  50% {
+    transform: translatey(-5px);
+  }
+
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+
+  50% {
+    transform: translatey(-5px);
+  }
+
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+
+  55% {
+    transform: translatey(-20px);
+  }
+
+  60% {
+    line-height: 10px;
+  }
+
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+
+  55% {
+    transform: translatey(-5px);
+  }
+
+  60% {
+    line-height: 10px;
+  }
+
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+
+  .restart:hover,
+  .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow {
+  background: rgb(255, 238, 0);
+03:28:03 023:000 > html {
+  min-height: 100%;
+}
+
+body {
+  -ms-overflow-style: none;
+  /* for Internet Explorer, Edge */
+  scrollbar-width: none;
+  /* for Firefox */
+  overflow-y: scroll;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  height: 100vh;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+  /* for Chrome, Safari, and Opera */
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  display: block;
+}
+
+ul,
+ol,
+li {
+  padding: 0;
+  margin: 0;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  overflow-wrap: break-word;
+}
+
+#root,
+#__next {
+  isolation: isolate;
+}
+
+main {
+  position: relative;
+  min-height: 100%;
+  background-color: var(--light-blue);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+h1 {
+  font-family: var(--game-font);
+  color: var(--dark-purple);
+  font-size: 6vw;
+  letter-spacing: 1px;
+  padding: 1rem 1rem 6rem 1rem;
+}
+
+.game-board {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 25px;
+  font-size: 30px;
+  font-weight: bold;
+  color: var(--white);
+  transition:
+    margin-top 0.3s ease,
+    margin-left 0.3s ease,
+    box-shadow 0.3s ease;
+  background: var(--light-blue);
+}
+
+.game-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+
+.restart,
+.rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+.status {
+  margin-bottom: 10px;
+}
+
+.square {
+  background: var(--white);
+  border: 10px solid var(--dark-purple);
+  cursor: pointer;
+  float: left;
+  font-size: 6vw;
+  font-weight: bold;
+  line-height: 34px;
+  height: 8rem;
+  margin-right: -1px;
+  margin-top: -1px;
+  padding: 0;
+  text-align: center;
+  width: 8rem;
+  color: var(--dark-purple);
+  font-family: var(--game-font);
+}
+
+.square:focus {
+  outline: none;
+}
+
+.game {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  max-width: 1200px;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.friends {
+  display: flex;
+  justify-items: space-between;
+  max-width: 35rem;
+  width: 100%;
+  height: auto;
+}
+
+.friends img {
+  height: 22rem;
+  margin-right: 20px;
+}
+
+
+.game img {
+  max-width: 35rem;
+  width: 100%;
+  position: relative;
+  object-fit: contain;
+  min-width: 20rem;
+  margin: 0 auto;
+}
+
+.game-info {
+  position: absolute;
+}
+
+.game-information {
+  position: relative;
+}
+
+.player-x {
+  margin-left: 3rem;
+}
+
+.player-o {
+  margin-left: 23rem;
+  /* margin-top: -3rem; */
+}
+
+.player-x,
+.player-o {
+  position: absolute;
+  top: -152px;
+  transform: translatey(0px);
+  -webkit-animation: float 5s ease-in-out infinite;
+  animation: float 5s ease-in-out infinite;
+  mix-blend-mode: multiply;
+  text-align: center;
+  letter-spacing: 1px;
+  color: var(--dark-purple);
+  padding: 1rem 3rem;
+  border-radius: 11px;
+  width: max-content;
+  box-shadow: 10px 10px var(--dark-blue);
+  font-size: 2vw;
+  background-color: var(--light-grey);
+  font-family: var(--speech-font);
+}
+
+.player-x:after,
+.player-o:after {
+  transform: translatey(0px);
+  -webkit-animation: float2 5s ease-in-out infinite;
+  animation: float2 5s ease-in-out infinite;
+  content: ".";
+  text-align: left;
+  font-size: 4vw;
+  width: 55px;
+  height: 11px;
+  line-height: 10px;
+  border-radius: 11px;
+  background-color: var(--light-grey);
+  position: absolute;
+  display: block;
+  bottom: -20px;
+  left: 0;
+  box-shadow: 12px 12px var(--dark-blue);
+  z-index: -2;
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+
+  50% {
+    transform: translatey(-5px);
+  }
+
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float {
+  0% {
+    transform: translatey(0px);
+  }
+
+  50% {
+    transform: translatey(-5px);
+  }
+
+  100% {
+    transform: translatey(0px);
+  }
+}
+
+@-webkit-keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+
+  55% {
+    transform: translatey(-20px);
+  }
+
+  60% {
+    line-height: 10px;
+  }
+
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@keyframes float2 {
+  0% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+
+  55% {
+    transform: translatey(-5px);
+  }
+
+  60% {
+    line-height: 10px;
+  }
+
+  100% {
+    line-height: 30px;
+    transform: translatey(0px);
+  }
+}
+
+@media (hover: hover) {
+
+  .restart:hover,
+  .rules:hover {
+    transition: all ease-in-out 0.3s;
+    background-color: var(--dark-blue);
+    border-color: var(--dark-blue);
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .game {
+    grid-template-columns: 1fr;
+    margin-bottom: 3rem;
+  }
+}
+
+.title {
+  display: flex;
+  flex-direction: column;
+}
+
+.title h1 {
+  z-index: 1;
+  position: relative;
+  top: -150px;
+  padding-bottom: 20px;
+}
+
+.title .shadow {
+  background: rgb(255, 238, 0);
+03:29:29 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:30:15 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:30:42 018:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+
+03:31:12 018:016 > "
+03:31:16 018:043 > ""
+03:34:52 018:053 > ""R
+03:34:54 018:054 > ""Re
+03:34:54 018:055 > ""Reg
+03:34:55 018:056 > ""Regl
+03:34:55 018:057 > ""Regla
+03:34:56 018:058 > ""Reglas
+03:34:58 018:060 > ""Reglas d
+03:34:58 018:061 > ""Reglas de
+03:34:58 018:062 > ""Reglas del
+03:34:58 018:064 > ""Reglas del j
+03:34:59 018:065 > ""Reglas del ju
+03:34:59 018:066 > ""Reglas del jue
+03:34:59 018:067 > ""Reglas del jueg
+03:34:59 018:068 > ""Reglas del juego
+03:35:11 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:35:27 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:36:31 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:36:42 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:37:24 018:000 > </div>
+03:42:35 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:42:38 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:42:45 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:42:51 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:43:11 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:43:13 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:43:17 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:43:19 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+03:43:37 019:051 > c
+03:43:37 019:052 > cl
+03:43:37 019:053 > cla
+03:43:37 019:054 > clas
+03:43:37 019:055 > class
+03:43:41 019:056 > classn
+03:43:41 019:057 > classna
+03:43:42 019:051 > className=''
+03:43:45 019:062 > b
+03:43:45 019:063 > bo
+03:43:45 019:064 > bot
+03:43:46 019:065 > boto
+03:43:46 019:066 > boton
+03:43:48 019:068 > boton c
+03:43:48 019:069 > boton ce
+03:43:49 019:070 > boton cel
+03:43:49 019:071 > boton cele
+03:43:49 019:072 > boton celes
+03:43:49 019:073 > boton celest
+03:43:49 019:074 > boton celeste
+03:43:54 019:067 > boton celeste-
+03:43:59 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+03:44:06 384:000 > .
+03:44:07 384:001 > .b
+03:44:07 384:002 > .bo
+03:44:07 384:003 > .bot
+03:44:07 384:004 > .boto
+03:44:08 384:005 > .boton
+03:44:09 384:006 > .boton-
+03:44:09 384:007 > .boton-c
+03:44:10 384:008 > .boton-ce
+03:44:11 384:009 > .boton-cel
+03:44:11 384:010 > .boton-cele
+03:44:11 384:011 > .boton-celes
+03:44:11 384:012 > .boton-celest
+03:44:11 384:013 > .boton-celeste
+03:44:12 384:014 > {}
+03:44:20 385:000 > background-color: #00d8ff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 12px;
+  font-family: var(--speech-font);
+  font-weight: 400;
+  transition: all ease-in-out 0.3s;
+03:44:32 385:020 > #007bff
+03:45:05 398:035 > background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+03:46:06 385:002 > background-color: #007bff;
+03:46:07 387:001 > color: white;
+03:46:08 403:002 > background-color: var(--dark-purple);
+
+03:46:12 403:031 > b
+03:46:12 403:032 > bl
+03:46:13 403:033 > blu
+03:46:13 403:034 > blue
+
+03:46:18 402:031 > b
+03:46:19 402:032 > bl
+03:46:19 402:033 > blu
+03:46:20 402:034 > blue
+
+03:47:44 393:010 > 2
+03:47:45 393:011 > 20
+03:47:54 393:012 > 200
+03:48:26 393:010 > 2000
+03:48:27 393:012 > 2000 a
+03:48:28 393:013 > 2000 au
+03:48:28 393:014 > 2000 aut
+03:48:29 393:015 > 2000 auto
+03:49:25 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:49:30 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:49:50 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:49:52 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:49:54 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:51:07 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+03:51:31 396:002 > j
+03:51:32 396:003 > ju
+03:51:32 396:004 > jus
+03:51:32 396:005 > just
+03:51:35 396:002 > justify-content: ;
+03:51:36 396:000 > justify-content: center;
+03:52:09 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:52:28 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+03:52:40 385:002 > a
+03:52:41 385:003 > al
+03:52:43 385:006 > align
+03:52:42 385:005 > alig
+03:52:42 385:004 > ali
+03:52:43 385:002 > align-items: ;
+03:52:44 385:000 > align-items: center;
+03:52:51 385:021 > ;
+  display: flex
+03:52:53 386:000 > display: flex;
+
+03:53:12 387:002 > a
+03:53:13 387:003 > al
+03:53:13 387:004 > ali
+03:53:15 387:005 > alig
+03:53:15 387:006 > align
+03:53:18 387:002 > align-self: ;
+03:53:19 387:000 > align-self: center;
+03:53:30 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:53:40 019:008 > className='boton-celeste'
+03:53:46 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:54:08 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:54:17 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:54:19 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:54:23 019:052 > className='boton-celeste'
+03:54:28 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:54:41 386:000 > background-color: transparent;
+03:55:06 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:55:29 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+03:55:52 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:56:02 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:56:13 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:56:21 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:56:27 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+03:56:54 019:009 > c
+03:56:54 019:010 > cl
+03:56:55 019:011 > cla
+03:56:55 019:012 > clas
+03:56:56 019:009 > className
+03:57:00 019:018 >  =
+03:57:02 019:019 > ""
+03:57:04 019:020 > c
+03:57:04 019:021 > ce
+03:57:05 019:022 > cen
+03:57:05 019:023 > cent
+03:57:05 019:024 > centr
+03:57:05 019:025 > centra
+03:57:05 019:026 > centrar
+03:57:11 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+
+03:57:19 384:000 > .
+03:57:19 384:001 > .c
+03:57:20 384:002 > .ce
+03:57:20 384:003 > .cew
+03:57:21 384:004 > .cewn
+03:57:21 384:003 > .cewnn
+03:57:21 384:004 > .cewnnt
+03:57:22 384:005 > .cewnntr
+03:57:22 384:006 > .cewnntra
+03:57:22 384:007 > .cewnntrar
+03:57:23 384:009 > {}
+03:57:25 385:000 > display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+03:58:03 403:002 > t
+03:58:03 403:003 > te
+03:58:05 403:004 > tex
+03:58:05 403:005 > text
+03:58:07 403:006 > text-
+03:58:28 403:000 > text-decoration: none;
+
+03:58:29 389:002 > t
+03:58:29 389:003 > te
+03:58:29 389:004 > tex
+03:58:29 389:005 > text
+03:58:29 389:006 > text-
+03:58:30 389:007 > text-d
+03:58:30 389:008 > text-de
+03:58:30 389:009 > text-dec
+03:58:30 389:010 > text-deco
+03:58:31 389:011 > text-decor
+03:58:31 389:012 > text-decora
+03:58:31 389:013 > text-decorat
+03:58:31 389:014 > text-decorati
+03:58:31 389:015 > text-decoratio
+03:58:31 389:016 > text-decoration
+03:58:32 389:017 > text-decoration:
+03:58:32 389:019 > text-decoration: n
+03:58:32 389:020 > text-decoration: no
+03:58:32 389:021 > text-decoration: non
+03:58:32 389:022 > text-decoration: none
+03:58:33 389:023 > text-decoration: none;
+
+03:58:44 390:002 > g
+03:58:45 390:003 > ga
+03:58:45 390:004 > gap
+03:58:57 390:002 > gapm
+03:58:57 390:003 > gapma
+03:58:57 390:004 > gapmar
+03:58:58 390:005 > gapmarg
+03:58:58 390:007 > gapmargin
+03:58:58 390:006 > gapmargi
+03:59:01 390:000 > margin-top: 20px;
+03:59:09 390:014 > 4
+03:59:16 390:014 > 42
+03:59:17 390:015 > 420
+03:59:24 390:014 > 4205
+03:59:24 390:015 > 42050
+03:59:31 390:014 > 420508
+03:59:48 390:014 > 4205082
+04:00:00 390:014 > 42050824
