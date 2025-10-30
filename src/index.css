@@ -167,6 +167,7 @@ h1 {
   max-width: 35rem;
   width: 100%;
   height: auto;
+  align-items: center; /**/
 }
 
 .friends img {
@@ -345,7 +346,7 @@ h1 {
   display: flex;
   justify-content: center;
   margin-top: 30px;
-  /* position: relative;
+  /*position: relative;
   top: -10px; */
 }
 
