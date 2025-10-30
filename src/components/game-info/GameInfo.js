@@ -17,7 +17,19 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <div className="rules-container">
+        <button
+          data-c2c="Board.js|button#26"
+          className="restart"
+          onClick={() =>
+            window.open("https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas", "_blank")
+          }
+        >
+          Reglas del juego
+        </button>
+      </div>
     </section>
+
   )
 }
 
