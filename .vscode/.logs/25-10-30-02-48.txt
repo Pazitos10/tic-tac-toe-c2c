@@ -1,0 +1,19 @@
+25-10-30 02:48 Session started
+----------------------------------------
+03:12:15 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:13:54 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:14:59 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:15:09 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+03:15:24 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+03:17:11 Document switched to: d:\CarpetasPersonales\Escritorio\PORTFOLIO\Proyectos para GitHub\experimentacion-UNPSJB\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+03:17:17 075:012 > />
+03:17:17 074:012 > xIsNext={this.state.xIsNext}
+03:17:17 073:014 > winner={winner}
+03:17:18 072:014 > status={status}
+03:17:18 071:014 > <GameInfo
