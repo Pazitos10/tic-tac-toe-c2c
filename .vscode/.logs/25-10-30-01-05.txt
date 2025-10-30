@@ -6,3 +6,36 @@
             color
           }
 01:06:40 062:042 > color
+01:09:52 062:000 > <div data-c2c="index.js|div#38" color='rgba(255, 255, 106, 1)' className="shadow"></div>
+          <h1 data-c2c="index.js|h1#39">Tic Tac Toe</h1>
+01:12:00 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+01:12:41 019:006 > z
+01:12:42 019:006 > z<
+01:12:43 019:007 > z<>
+01:12:44 019:008 > </>
+01:12:45 019:007 > d
+01:12:46 019:008 > di
+01:12:47 019:009 > div
+01:12:51 019:007 > div
+01:12:53 019:011 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+01:13:07 019:006 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+01:13:19 019:006 >  <
+01:13:20 019:007 >  </
+01:13:21 019:008 >  </d
+01:13:21 019:009 >  </di
+01:13:21 019:010 >  </div
+01:13:24 019:084 >  </div>
+01:14:16 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+01:14:26 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+01:14:28 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+01:14:30 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+01:14:35 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+01:14:40 Document switched to: /workspaces/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
