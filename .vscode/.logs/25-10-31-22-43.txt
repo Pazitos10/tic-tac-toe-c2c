@@ -1,0 +1,41 @@
+25-10-31 22:43 Session started
+----------------------------------------
+22:47:13 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:48:01 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:48:05 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:49:44 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:49:51 019:006 > <section data-c2c="Board.js|section#22"  className="game-board">
+        <section data-c2c="Board.js|section#23"  className="board-row">
+          {renderSquare(0)}
+          {renderSquare(1)}
+          {renderSquare(2)}
+        </section>
+        <section data-c2c="Board.js|section#24"  className="board-row">
+          {renderSquare(3)}
+          {renderSquare(4)}
+          {renderSquare(5)}
+        </section>
+        <section data-c2c="Board.js|section#25"  className="board-row">
+          {renderSquare(6)}
+          {renderSquare(7)}
+          {renderSquare(8)}
+        </section>
+22:50:07 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:50:15 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:50:36 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+22:50:51 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+22:50:57 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+22:51:09 075:012 > <GameInfo
+            status={status}
+            winner={winner}
+            xIsNext={this.state.xIsNext}
+          />
