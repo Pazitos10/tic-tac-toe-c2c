@@ -75,6 +75,19 @@ class Game extends React.Component {
             winner={winner}
             xIsNext={this.state.xIsNext}
           />
+          <button
+          /* Botón para redirigir a Wikipedia */
+    onClick={() => window.location.href = "https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"}
+    style={{
+      marginTop: "20px",
+      padding: "10px 20px",
+      fontSize: "16px",
+      cursor: "pointer"
+    }}
+>
+  REGLAS DEL JUEGO
+</button>
+
         </section>
       </React.Fragment>
     )
