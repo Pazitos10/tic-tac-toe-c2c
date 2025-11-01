@@ -184,7 +184,12 @@ h1 {
 }
 
 .game-info {
-  position: absolute;
+  {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
 }
 
 .game-information {

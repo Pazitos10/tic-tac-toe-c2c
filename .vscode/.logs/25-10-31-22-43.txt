@@ -74,3 +74,357 @@
 22:58:37 327:016 > gre
 22:58:37 327:017 > gree
 22:58:38 327:014 > greenyellow
+22:59:11 327:000 > background: greenyellow;
+23:00:27 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:01:09 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:02:14 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:02:17 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+23:02:38 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+23:02:45 019:006 > ,
+23:02:46 019:006 > ,;
+23:02:48 019:006 > ,;b
+23:02:48 019:007 > ,;bu
+23:02:48 019:008 > ,;but
+23:02:48 019:009 > ,;butt
+23:02:48 019:010 > ,;butto
+23:02:48 019:011 > ,;button
+23:02:49 019:006 > button
+23:02:52 019:006 > button
+23:02:58 019:006 > <
+23:02:59 019:007 > <b
+23:02:59 019:008 > <bv
+23:03:00 019:007 > <bvb
+23:03:00 019:008 > <bvbu
+23:03:00 019:009 > <bvbut
+23:03:00 019:010 > <bvbutt
+23:03:01 019:007 > button
+23:03:02 019:013 > >
+23:03:02 019:014 > </button>
+23:03:09 019:015 >  l
+23:03:09 019:016 >  li
+23:03:09 019:017 >  lin
+23:03:09 019:018 >  link
+23:03:10 019:020 >  link d
+23:03:10 019:021 >  link de
+23:03:10 019:023 >  link de w
+23:03:10 019:024 >  link de wi
+23:03:11 019:025 >  link de wip
+23:03:11 019:025 >  link de wipk
+23:03:11 019:026 >  link de wipki
+23:03:28 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:03:39 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:03:41 019:008 > <button data-c2c="Board.js|button#26"
+23:03:43 019:045 > >
+23:03:43 019:046 > </button>
+23:04:07 019:044 > button
+23:04:08 019:043 > ><
+23:04:08 019:006 > <b
+23:04:10 019:008 > utton> link de wiki</button>
+23:04:11 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:04:12 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:04:23 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:04:23 019:008 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+23:04:43 019:045 > className="restart" onClick={() => jumpTo(0)}
+23:04:57 Document switched to: /home/coria/.cache/typescript/5.9/node_modules/@types/react/index.d.ts
+----------------------------------------
+23:05:01 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+23:05:23 020:009 > e
+23:05:23 020:010 > eg
+23:05:23 020:011 > egl
+23:05:23 020:012 > egla
+23:05:23 020:013 > eglas
+23:05:23 020:015 > eglas d
+23:05:23 020:016 > eglas de
+23:05:23 020:017 > eglas del
+23:05:24 020:019 > eglas del j
+23:05:24 020:020 > eglas del ju
+23:05:24 020:021 > eglas del jue
+23:05:24 020:022 > eglas del jueg
+23:05:24 020:023 > eglas del juego
+
+23:05:34 019:056 > r
+23:05:34 019:057 > re
+23:05:34 019:058 > rec
+23:05:34 019:059 > recl
+23:05:34 019:060 > recla
+23:05:34 019:061 > reclas
+23:05:40 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+
+23:05:49 115:017 > .
+23:05:52 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+23:05:54 019:056 > r
+23:05:54 019:057 > ru
+23:05:54 019:058 > rul
+23:05:55 019:059 > rule
+23:05:55 019:060 > rules
+23:06:25 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:06:30 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:06:43 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:06:46 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:06:55 186:002 > {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+}
+23:07:21 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:07:34 023:014 > <button data-c2c="Board.js|button#26"  className="rules" >
+        Reglas del juego
+      </button>
+23:07:40 019:006 > <button data-c2c="Board.js|button#26"  className="rules" >
+        Reglas del juego
+      </button>
+23:07:59 019:006 > <
+23:08:00 019:007 > <d
+23:08:00 019:008 > <di
+23:08:00 019:009 > <div
+23:08:01 019:010 > <div>
+23:08:01 019:011 > </div>
+23:08:12 020:000 > <button data-c2c="Board.js|button#26"  className="rules" >
+        Reglas del juego
+      </button>
+23:08:49 015:006 > <div>
+23:09:06 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:09:12 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+23:09:17 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:09:35 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:10:50 023:016 > >
+        </a
+23:10:50 022:010 > rel="noopener noreferrer"
+          className="rules"
+        >
+23:10:50 022:008 > <a
+          href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+23:12:18 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:15:26 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:15:35 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:15:40 027:026 > </button>
+23:15:40 021:010 > rd.js|button#26"  className="rules" >
+        <a
+23:15:40 021:009 > button data-c2c="Bo
+23:15:45 019:006 > <div>
+23:15:51 023:006 > <button data-c2c="Board.js|button#26"  className="rules" >
+        Reglas del juego
+      </button>
+23:15:55 019:056 > reclas
+23:16:09 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+23:16:16 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:16:18 028:006 > <button data-c2c="Board.js|button#26"  className="reclas" >
+        Reglas del juego
+      </button>
+23:17:20 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+23:17:26 005:064 > g
+23:17:26 005:065 > ga
+23:17:26 005:066 > gam
+23:17:27 005:067 > game
+23:17:27 005:068 > game/
+23:17:27 005:069 > game/s
+23:17:28 005:064 > game/ss
+23:17:29 005:065 > game/sse
+23:17:29 005:066 > game/ssec
+23:17:29 005:067 > game/ssect
+23:17:29 005:068 > game/ssecti
+23:17:29 005:069 > game/ssectio
+23:17:29 005:070 > game/ssection
+23:17:36 005:064 > game/s
+23:17:37 005:064 > information
+23:17:44 019:000 > <button data-c2c="Board.js|button#26"  className="reclas" >
+        Reglas del juego
+      </button>
+
+23:17:51 019:056 > r
+23:17:52 019:057 > ru
+23:17:52 019:058 > rul
+23:17:52 019:059 > rule
+23:17:52 019:060 > rules
+23:17:52 019:061 > rulesd
+23:17:58 019:014 > rulesdh
+23:17:59 019:015 > rulesdhr
+23:17:59 019:016 > rulesdhre
+23:17:59 019:017 > rulesdhred
+23:17:59 019:017 > rulesdhredf
+23:18:01 019:018 > rulesdhredf+
+23:18:02 019:018 > rulesdhredf+_
+23:18:03 019:018 > rulesdhredf+_0
+23:18:03 019:018 > rulesdhredf+_00
+23:18:03 019:019 > rulesdhredf+_00-
+23:18:04 019:019 > rulesdhredf+_00--
+23:18:05 019:018 > rulesdhredf+_00--=
+23:18:06 019:019 > rulesdhredf+_00--=@
+23:18:07 019:020 > rulesdhredf+_00--=@@
+23:18:08 019:019 > ""
+23:18:08 019:020 > "
+23:18:21 019:020 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+23:19:33 019:007 > a
+23:19:33 019:008 > a>
+23:19:33 019:009 > a>?
+23:19:36 019:008 > a>?c
+23:19:36 019:009 > a>?cl
+23:19:36 019:010 > a>?cla
+23:19:36 019:011 > a>?clas
+23:19:36 019:012 > a>?class
+23:19:37 019:013 > a>?class@
+23:19:38 019:010 > a>?class@ c
+23:19:40 019:009 > a>?class@ c c
+23:19:40 019:010 > a>?class@ c cl
+23:19:40 019:011 > a>?class@ c cla
+23:19:40 019:012 > a>?class@ c clas
+23:19:40 019:013 > a>?class@ c class
+23:19:41 019:014 > a>?class@ c class+
+23:19:43 019:015 > ""
+23:19:45 019:014 > =
+23:19:45 019:015 > ""
+23:19:46 019:016 > "
+23:19:47 019:016 > "b
+23:19:47 019:017 > "bt
+23:19:47 019:018 > "btn
+23:19:49 019:021 > "btn h
+23:19:49 019:022 > "btn hr
+23:19:50 019:023 > "btn hre
+23:19:50 019:024 > "btn hred
+23:19:51 019:025 > "btn hred+
+23:19:53 019:025 > "btn hred+=
+23:19:54 019:026 > ""
+23:19:56 019:027 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea
+23:20:03 019:077 > r
+23:20:03 019:078 > re
+23:20:03 019:079 > reg
+23:20:03 019:080 > regl
+23:20:04 019:081 > regla
+23:20:04 019:082 > reglas
+23:20:04 019:084 > reglas d
+23:20:04 019:085 > reglas de
+23:20:04 019:086 > reglas del
+23:20:04 019:088 > reglas del j
+23:20:04 019:089 > reglas del ju
+23:20:05 019:090 > reglas del jue
+23:20:05 019:091 > reglas del jueg
+23:20:05 019:092 > reglas del juego
+23:20:06 019:093 > reglas del juego<
+23:20:09 019:094 > reglas del juego</
+23:20:09 019:095 > a>
+23:21:55 019:006 > a
+23:21:56 019:006 > a?
+23:21:56 019:007 > a?<
+23:21:57 019:006 > a?<<
+23:21:57 019:007 > a?<<a
+23:21:58 019:007 > a?<<aa
+23:22:01 019:008 > a?<<aa>
+23:22:01 019:009 > </a>
+23:22:17 019:009 > href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rules"
+        >
+
+23:22:25 023:010 > R
+23:22:26 023:011 > Re
+23:22:26 023:012 > Reg
+23:22:26 023:013 > Regl
+23:22:26 023:014 > Regla
+23:22:26 023:015 > Reglas
+23:22:26 023:017 > Reglas d
+23:22:26 023:018 > Reglas de
+23:22:27 023:019 > Reglas del
+23:22:27 023:021 > Reglas del j
+23:22:27 023:022 > Reglas del ju
+23:22:27 023:023 > Reglas del jue
+23:22:27 023:024 > Reglas del jueg
+23:22:27 023:025 > Reglas del juego
+23:22:30 023:026 > Reglas del juego<
+23:24:14 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+23:24:15 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:24:26 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:24:29 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:24:38 025:004 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rules"
+        >Reglas del juego</a>
+23:24:48 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:24:50 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/square/Square.js
+----------------------------------------
+23:24:52 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+23:25:04 077:010 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rules"
+        >Reglas del juego</a>
+23:25:19 076:012 > <a href="https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="rules"
+        >Reglas del juego</a>
+23:26:19 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:26:25 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:26:42 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:26:47 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:26:58 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/node_modules/react-scripts/lib/react-app.d.ts
+----------------------------------------
+23:27:06 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+23:27:11 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:27:17 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+23:27:19 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/index.css
+----------------------------------------
+23:27:20 Document switched to: /home/coria/tictac/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+
+23:27:39 001:041 > a
+23:27:39 001:042 > as
+23:27:40 001:043 > ast
+23:27:40 001:044 > astr
+23:27:40 001:045 > astro
+23:27:40 001:046 > astron
+23:27:40 001:047 > astrona
+23:27:41 001:048 > astronau
+23:27:41 001:049 > astronaut
+23:27:41 001:050 > astronauta
+23:27:42 001:041 > astronauta-2-naranja.webp
