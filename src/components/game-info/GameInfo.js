@@ -17,6 +17,11 @@ const GameInfo = ({ status, winner, xIsNext }) => {
         <img src={Player1}/>
         <img src={Player2}/>
       </div>
+      <div className="rules-container">
+        <a href="https://en.wikipedia.org/wiki/Tic-tac-toe" target="_blank" rel="noopener noreferrer">
+          <button className="rules">Reglas en Wikipedia</button>
+        </a>
+      </div>
     </section>
   )
 }
