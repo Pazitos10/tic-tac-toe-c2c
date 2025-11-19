@@ -3609,3 +3609,18 @@ const GameInfo = ({ status, winner, xIsNext }) => {
 }
 
 export default GameInfo
+10:50:53 019:000 > <div className="rules-container">
+        <a href="https://en.wikipedia.org/wiki/Tic-tac-toe" target="_blank" rel="noopener noreferrer">
+          <button className="rules">Reglas en Wikipedia</button>
+        </a>
+      </div>
+11:02:39 Document switched to: /Users/stanislavgatin/Documents/codigos_python/experimento/tic-tac-toe-c2c/src/index.js
+----------------------------------------
+11:02:42 Document switched to: /Users/stanislavgatin/Documents/codigos_python/experimento/tic-tac-toe-c2c/src/components/board/Board.js
+----------------------------------------
+11:02:43 Document switched to: /Users/stanislavgatin/Documents/codigos_python/experimento/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+11:02:56 Document switched to: /Users/stanislavgatin/Documents/codigos_python/experimento/tic-tac-toe-c2c/src/components/game-info/GameInfo.js
+----------------------------------------
+11:03:01 001:041 > astronauta-2-naranja.webp
+11:03:01 001:041 > astronauta-2-naranja.webp
