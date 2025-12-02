@@ -351,3 +351,49 @@ h1 {
 .rules {
   text-decoration: none;
 }
+
+/* Estilos para el botón AZUL */
+.rules-button {
+  background: linear-gradient(135deg, #2196F3, #1976D2); /* Gradiente azul */
+  color: white;
+  border: none;
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 180px;
+  letter-spacing: 0.5px;
+}
+
+.rules-button:hover {
+  background: linear-gradient(135deg, #1976D2, #0D47A1); /* Azul más oscuro al hover */
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(33, 150, 243, 0.4);
+}
+
+.rules-button:active {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 8px rgba(33, 150, 243, 0.3);
+}
+
+/* Opcional: Añadir un icono de libro al botón */
+.rules-button::before {
+  content: "📖";
+  font-size: 18px;
+}
+
+/* Asegurar que el contenedor de game-information esté centrado */
+.game-information {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  min-width: 250px;
+}
