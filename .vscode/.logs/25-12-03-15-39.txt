@@ -27068,3 +27068,223 @@
 16:03:39 327:017 > yell
 16:03:39 327:018 > yello
 16:03:39 327:019 > yellow
+16:03:44 327:000 > background: yellow;
+16:04:48 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\index.js
+----------------------------------------
+16:05:19 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:05:29 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:05:38 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:05:39 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:05:51 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:05:58 020:004 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+    </section>
+16:06:04 019:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+    </section>
+16:06:11 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:06:41 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:06:45 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:07:08 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:07:11 019:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+16:07:17 020:010 > g
+16:07:17 020:011 > gl
+16:07:17 020:012 > gla
+16:07:17 020:013 > glas
+16:07:17 020:015 > glas d
+16:07:18 020:016 > glas de
+16:07:18 020:017 > glas del
+16:07:18 020:019 > glas del j
+16:07:18 020:020 > glas del ju
+16:07:18 020:021 > glas del jue
+16:07:19 020:022 > glas del jueg
+16:07:19 020:023 > glas del juego
+16:08:04 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:08:14 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+16:08:18 003:043 > ,
+16:08:18 003:045 > , j
+16:08:19 003:046 > , ju
+16:08:19 003:047 > , jum
+16:08:19 003:045 > jumpTo
+16:09:23 021:008 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:10:38 019:087 > ""
+
+16:10:38 019:088 > "
+16:10:39 019:088 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+16:11:08 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:11:15 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:11:17 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:11:24 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:11:29 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:11:36 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:11:43 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:11:46 004:002 > const renderSquare = (i) => {
+    return <Square value={squares[i]} onClick={() => onClick(i)} />
+  }
+16:12:01 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:12:03 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:12:08 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:12:28 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:12:54 020:000 > <a href=”http://una_url_valida_aqui”><button>Texto_del_boton</button></a>
+16:13:15 020:015 > https://es.wikipedia.org/wiki/Tres_en_l%C3%ADnea#Reglas
+
+16:13:18 020:014 > "
+16:13:22 020:070 > ""
+16:13:39 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:13:53 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:13:58 020:079 > button data-c2c="Board.js|button#26"
+16:13:58 020:133 > buttonbutton
+16:14:01 020:132 > buttonbuttondata-c2c=
+16:14:01 020:131 > buttonbuttodata-c2c=
+16:14:01 020:130 > buttonbuttdata-c2c=
+16:14:01 020:129 > buttonbutdata-c2c=
+16:14:02 020:128 > buttonbudata-c2c=
+16:14:02 020:127 > buttonbdata-c2c=
+16:14:02 020:126 > buttondata-c2c=
+16:14:03 020:127 > button
+16:14:12 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:17 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:19 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:20 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:22 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:26 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:28 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:30 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:43 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:14:45 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:46 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:14:51 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:14:55 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:14:57 021:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+16:15:05 021:006 > <button data-c2c="Board.js|button#26">Texto_del_boton</button></a>
+16:15:17 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:15:20 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:15:28 022:006 > src/components/board/Board.js
+16:15:31 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:15:34 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:15:35 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\Board.js
+----------------------------------------
+16:15:42 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:15:44 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:15:48 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:15:49 022:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+
+16:16:09 021:044 > R
+16:16:09 021:045 > Re
+16:16:09 021:046 > Reg
+16:16:09 021:047 > Regl
+16:16:10 021:048 > Regla
+16:16:10 021:049 > Reglas
+16:16:10 021:051 > Reglas d
+16:16:10 021:052 > Reglas de
+16:16:10 021:053 > Reglas del
+16:16:11 021:055 > Reglas del j
+16:16:11 021:056 > Reglas del ju
+16:16:11 021:057 > Reglas del jue
+16:16:11 021:058 > Reglas del jueg
+16:16:11 021:059 > Reglas del juego
+16:16:31 022:006 > <button data-c2c="Board.js|button#26"  className="restart" onClick={() => jumpTo(0)}>
+        Restart the game
+      </button>
+16:16:48 021:044 > className="restart"
+16:17:18 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:17:28 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:17:28 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\moves\Moves.js
+----------------------------------------
+16:17:30 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:17:32 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:17:47 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:18:03 021:055 > r
+16:18:03 021:056 > ru
+16:18:03 021:057 > rul
+16:18:03 021:058 > rule
+16:18:03 021:059 > rules
+16:18:52 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:19:04 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:21:09 021:073 > rulesJ
+16:21:17 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:21:24 128:000 > url(index.css)
+16:21:34 128:000 > .rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+16:22:46 132:031 > b
+16:22:47 132:032 > bl
+16:22:47 132:033 > blu
+16:22:47 132:034 > blue
+
+16:22:50 133:031 > b
+16:22:51 133:032 > bl
+16:22:51 133:033 > blu
+16:22:51 133:034 > blue
