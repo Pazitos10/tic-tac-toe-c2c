@@ -27288,3 +27288,60 @@
 16:22:51 133:032 > bl
 16:22:51 133:033 > blu
 16:22:51 133:034 > blue
+16:24:58 115:000 > .restart{
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-purple);
+  background-color: var(--dark-purple);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+
+.rules {
+  background-color: transparent;
+  padding: 0.5rem 4rem;
+  cursor: pointer;
+  border: 1px solid var(--dark-blue);
+  background-color: var(--dark-blue);
+  color: var(--white);
+  font-family: var(--speech-font);
+  font-weight: 400;
+  border-radius: 5px;
+  transition: all ease-in-out 0.3s;
+}
+16:26:41 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+
+16:26:48 018:018 > l
+16:26:48 018:019 > lu
+16:26:48 018:020 > luc
+16:26:48 018:021 > luch
+16:26:48 018:022 > lucha
+16:26:49 018:023 > luchad
+16:26:49 018:024 > luchado
+16:26:49 018:025 > luchador
+16:27:21 018:018 > Player2
+
+16:27:27 001:041 > p
+16:27:27 001:042 > pl
+16:27:29 001:041 > pll
+16:27:29 001:042 > pllu
+16:27:29 001:043 > plluc
+16:27:30 001:044 > plluch
+16:27:30 001:045 > pllucha
+16:27:30 001:046 > plluchad
+16:27:30 001:047 > plluchado
+16:27:30 001:048 > plluchador
+16:27:31 001:041 > luchador.png
+16:27:55 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
+16:28:01 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\square\Square.js
+----------------------------------------
+16:28:08 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\game-info\GameInfo.js
+----------------------------------------
+16:28:09 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\components\board\Board.js
+----------------------------------------
