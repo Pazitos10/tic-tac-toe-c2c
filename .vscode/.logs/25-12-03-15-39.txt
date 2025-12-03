@@ -27041,3 +27041,16 @@
             status={status}
             winner={winner}
             xIsNext={this.state.xIsNext}
+15:59:40 Document switched to: c:\Users\Admin\Desktop\Universidad\pruebas\tic-tac-toe-c2c\src\index.css
+----------------------------------------
+16:00:10 327:014 > rgb(255, 238, 0)
+16:00:11 327:014 > rgb(230, 215, 19)
+16:00:11 327:014 > rgb(238, 223, 13)
+
+16:00:23 327:014 > y
+16:00:23 327:015 > ye
+16:00:24 327:016 > yel
+16:00:24 327:017 > yell
+16:00:24 327:018 > yello
+16:00:24 327:019 > yellow
+16:00:28 327:020 > yellow;
